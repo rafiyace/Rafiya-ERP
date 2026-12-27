@@ -1,15 +1,357 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="bn">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>রাফিয়া কনস্ট্রাকশন ও ইঞ্জিনিয়ারিং</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং — ERP</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #13294b;
+      --primary: #8d5535;
+      --bg: #f3f4f6;
+    }
+    body {
+      font-family: 'Noto Sans Bengali', 'Outfit', system-ui, sans-serif;
+      background-color: var(--bg);
+      color: #111827;
+    }
+    .cad-grid-dark {
+      background-color: var(--navy);
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .tab-btn.active {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-30 bg-[#13294b] text-white border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-full bg-[#8d5535] text-white font-bold flex items-center justify-center tracking-wider ring-2 ring-white/20">
+          RCE
+        </div>
+        <div>
+          <p class="text-sm sm:text-base font-bold tracking-wide leading-tight">রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং</p>
+          <p class="text-[11px] text-white/70">কাশিনাথপুর, পাবনা · প্রজেক্ট ও হিসাব ব্যবস্থাপনা</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="exportData()" class="px-3 py-1.5 text-xs font-semibold rounded bg-white/10 hover:bg-white/20 border border-white/15">
+          JSON ব্যাকআপ
+        </button>
+        <label class="px-3 py-1.5 text-xs font-semibold rounded bg-white/10 hover:bg-white/20 border border-white/15 cursor-pointer">
+          ইমপোর্ট
+          <input type="file" accept=".json" class="hidden" onchange="importData(event)" />
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <div class="flex-1 flex flex-col md:flex-row max-w-7xl w-full mx-auto">
+    <!-- Sidebar / Nav -->
+    <aside class="md:w-60 shrink-0 bg-[#0e2230] text-white/80 p-3 md:min-h-[calc(100vh-4rem)] flex md:flex-col gap-1.5 overflow-x-auto">
+      <button data-tab="dashboard" class="tab-btn active whitespace-nowrap text-left px-3.5 py-2.5 rounded-md text-sm font-semibold transition" onclick="switchTab('dashboard')">ড্যাশবোর্ড</button>
+      <button data-tab="clients" class="tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-md text-sm font-semibold transition hover:bg-white/10" onclick="switchTab('clients')">ক্লায়েন্ট</button>
+      <button data-tab="projects" class="tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-md text-sm font-semibold transition hover:bg-white/10" onclick="switchTab('projects')">প্রকল্প</button>
+      <button data-tab="work-items" class="tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-md text-sm font-semibold transition hover:bg-white/10" onclick="switchTab('work-items')">কাজের আইটেম</button>
+      <button data-tab="ledger" class="tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-md text-sm font-semibold transition hover:bg-white/10" onclick="switchTab('ledger')">লেজার</button>
+      <button data-tab="rod-bills" class="tab-btn whitespace-nowrap text-left px-3.5 py-2.5 rounded-md text-sm font-semibold transition hover:bg-white/10" onclick="switchTab('rod-bills')">রড বিল</button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-4 md:p-6 space-y-6">
+      <!-- DASHBOARD -->
+      <section id="view-dashboard" class="space-y-6">
+        <div class="cad-grid-dark rounded-lg p-6 text-white border border-white/10">
+          <p class="text-[11px] uppercase tracking-[0.25em] text-white/60">কন্ট্রোল প্যানেল</p>
+          <h1 class="text-2xl md:text-3xl font-bold mt-1">রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং</h1>
+          <p class="text-sm text-white/75 mt-1">প্রকল্প, ক্লায়েন্ট, কাজের অগ্রগতি, আয়-ব্যয় লেজার এবং মডার্ন বাংলা রড বেন্ডিং বিল।</p>
+        </div>
+        <div id="dash-kpis" class="grid grid-cols-2 lg:grid-cols-4 gap-3"></div>
+        <div class="grid md:grid-cols-2 gap-4">
+          <div class="bg-white rounded-lg border border-gray-200 p-4">
+            <h2 class="font-bold text-base mb-3">চলমান প্রকল্পসমূহ</h2>
+            <div id="dash-projects" class="space-y-2.5 text-sm"></div>
+          </div>
+          <div class="bg-white rounded-lg border border-gray-200 p-4">
+            <h2 class="font-bold text-base mb-3">সাম্প্রতিক লেজার এন্ট্রি</h2>
+            <div id="dash-ledger" class="space-y-2.5 text-sm"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLIENTS -->
+      <section id="view-clients" class="hidden space-y-4">
+        <div class="bg-white rounded-lg border border-gray-200 p-4">
+          <h2 class="font-bold text-lg mb-3">নতুন ক্লায়েন্ট যোগ করুন</h2>
+          <form onsubmit="addClient(event)" class="grid sm:grid-cols-4 gap-3">
+            <input id="c-name" required placeholder="ক্লায়েন্টের নাম" class="border rounded px-3 py-2 text-sm" />
+            <input id="c-phone" placeholder="মোবাইল নম্বর" class="border rounded px-3 py-2 text-sm" />
+            <input id="c-address" placeholder="ঠিকানা" class="border rounded px-3 py-2 text-sm" />
+            <button class="bg-[#8d5535] text-white font-semibold rounded px-4 py-2 text-sm">সংরক্ষণ</button>
+          </form>
+        </div>
+        <div class="bg-white rounded-lg border border-gray-200 overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="bg-gray-50 border-b text-xs uppercase text-gray-500">
+              <tr><th class="p-3">নাম</th><th class="p-3">মোবাইল</th><th class="p-3">ঠিকানা</th><th class="p-3 text-right">অ্যাকশন</th></tr>
+            </thead>
+            <tbody id="clients-tbody" class="divide-y"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="view-projects" class="hidden space-y-4">
+        <div class="bg-white rounded-lg border border-gray-200 p-4">
+          <h2 class="font-bold text-lg mb-3">নতুন প্রকল্প যোগ করুন</h2>
+          <form onsubmit="addProject(event)" class="grid sm:grid-cols-5 gap-3">
+            <input id="p-code" placeholder="কোড (#2134-12-26)" class="border rounded px-3 py-2 text-sm" />
+            <input id="p-name" required placeholder="প্রকল্পের নাম" class="border rounded px-3 py-2 text-sm" />
+            <input id="p-agreed" type="number" placeholder="চুক্তি মূল্য (৳)" class="border rounded px-3 py-2 text-sm" />
+            <select id="p-status" class="border rounded px-3 py-2 text-sm">
+              <option value="active">চলমান</option>
+              <option value="on_hold">স্থগিত</option>
+              <option value="completed">সম্পন্ন</option>
+            </select>
+            <button class="bg-[#8d5535] text-white font-semibold rounded px-4 py-2 text-sm">যোগ করুন</button>
+          </form>
+        </div>
+        <div id="projects-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </section>
+
+      <!-- WORK ITEMS -->
+      <section id="view-work-items" class="hidden space-y-4">
+        <div class="bg-white rounded-lg border border-gray-200 p-4">
+          <h2 class="font-bold text-lg mb-3">নতুন কাজের আইটেম</h2>
+          <form onsubmit="addWorkItem(event)" class="grid sm:grid-cols-4 gap-3">
+            <select id="w-task" class="border rounded px-3 py-2 text-sm">
+              <option>Floor Plan</option>
+              <option>Soil Test</option>
+              <option>3D Exterior</option>
+              <option>ASPE</option>
+              <option>AASPE</option>
+              <option>Approval Sheet</option>
+            </select>
+            <input id="w-provider" placeholder="সার্ভিস প্রোভাইডার" class="border rounded px-3 py-2 text-sm" />
+            <select id="w-status" class="border rounded px-3 py-2 text-sm">
+              <option value="not_started">শুরু হয়নি</option>
+              <option value="in_progress">চলমান</option>
+              <option value="done">সম্পন্ন</option>
+            </select>
+            <button class="bg-[#8d5535] text-white font-semibold rounded px-4 py-2 text-sm">যোগ করুন</button>
+          </form>
+        </div>
+        <div class="bg-white rounded-lg border border-gray-200 overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="bg-gray-50 border-b text-xs uppercase text-gray-500">
+              <tr><th class="p-3">কাজ</th><th class="p-3">প্রোভাইডার</th><th class="p-3">অবস্থা</th><th class="p-3 text-right">অ্যাকশন</th></tr>
+            </thead>
+            <tbody id="work-tbody" class="divide-y"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- LEDGER -->
+      <section id="view-ledger" class="hidden space-y-4">
+        <div class="bg-white rounded-lg border border-gray-200 p-4">
+          <h2 class="font-bold text-lg mb-3">নতুন লেজার এন্ট্রি</h2>
+          <form onsubmit="addLedger(event)" class="grid sm:grid-cols-5 gap-3">
+            <select id="l-type" class="border rounded px-3 py-2 text-sm">
+              <option value="income">আয়</option>
+              <option value="expense">ব্যয়</option>
+            </select>
+            <input id="l-cat" required placeholder="খাত / প্রোভাইডার" class="border rounded px-3 py-2 text-sm" />
+            <select id="l-acc" class="border rounded px-3 py-2 text-sm">
+              <option value="bank">ব্যাংক</option>
+              <option value="hand_cash">হাতের ক্যাশ</option>
+            </select>
+            <input id="l-amount" type="number" required placeholder="টাকার পরিমাণ" class="border rounded px-3 py-2 text-sm" />
+            <button class="bg-[#8d5535] text-white font-semibold rounded px-4 py-2 text-sm">যোগ করুন</button>
+          </form>
+        </div>
+        <div class="bg-white rounded-lg border border-gray-200 overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="bg-gray-50 border-b text-xs uppercase text-gray-500">
+              <tr><th class="p-3">তারিখ</th><th class="p-3">ধরন</th><th class="p-3">খাত</th><th class="p-3">অ্যাকাউন্ট</th><th class="p-3 text-right">পরিমাণ</th><th class="p-3 text-right">অ্যাকশন</th></tr>
+            </thead>
+            <tbody id="ledger-tbody" class="divide-y"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ROD BILLS -->
+      <section id="view-rod-bills" class="hidden space-y-4">
+        <div class="bg-white rounded-lg border border-gray-200 p-4">
+          <h2 class="font-bold text-lg mb-3">মডার্ন বাংলা রড বেন্ডিং — নতুন বিল</h2>
+          <form onsubmit="addRodBill(event)" class="grid sm:grid-cols-5 gap-3">
+            <input id="r-client" required placeholder="ক্লায়েন্ট / ঠিকাদার" class="border rounded px-3 py-2 text-sm" />
+            <input id="r-qty" type="number" required placeholder="রিং সংখ্যা" class="border rounded px-3 py-2 text-sm" />
+            <input id="r-amount" type="number" required placeholder="মোট বিল (৳)" class="border rounded px-3 py-2 text-sm" />
+            <input id="r-paid" type="number" placeholder="আদায় (৳)" class="border rounded px-3 py-2 text-sm" />
+            <button class="bg-[#8d5535] text-white font-semibold rounded px-4 py-2 text-sm">যোগ করুন</button>
+          </form>
+        </div>
+        <div class="bg-white rounded-lg border border-gray-200 overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="bg-gray-50 border-b text-xs uppercase text-gray-500">
+              <tr><th class="p-3">ক্লায়েন্ট</th><th class="p-3">রিং</th><th class="p-3">বিল</th><th class="p-3">আদায়</th><th class="p-3">বকেয়া</th><th class="p-3 text-right">অ্যাকশন</th></tr>
+            </thead>
+            <tbody id="rod-tbody" class="divide-y"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "rafiya_erp_data_v1";
+    const defaultData = {
+      clients: [
+        { id: 1, name: "মোঃ আলমগীর হোসেন মোল্লা", phone: "01700000000", address: "কাশিনাথপুর, পাবনা" }
+      ],
+      projects: [
+        { id: 1, code: "#2131-07-26", name: "আন্নি-শিশির টাওয়ার", agreed: 450000, received: 320000, expenses: 140000, status: "active" }
+      ],
+      workItems: [
+        { id: 1, task: "Floor Plan", provider: "Rafiya CAD Desk", status: "done" },
+        { id: 2, task: "Soil Test", provider: "GeoStructure Lab", status: "in_progress" }
+      ],
+      ledger: [
+        { id: 1, date: "2026-12-20", type: "income", category: "ডিজাইন", account: "bank", amount: 120000 },
+        { id: 2, date: "2026-12-22", type: "expense", category: "অফিস খরচ", account: "hand_cash", amount: 18500 }
+      ],
+      rodBills: [
+        { id: 1, client: "আন্নি-শিশির টাওয়ার", quantity: 1450, amount: 43500, received: 30000 }
+      ]
+    };
+
+    let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null") || defaultData;
+    const save = () => { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); render(); };
+    const money = (n) => "৳" + Number(n || 0).toLocaleString("en-US");
+
+    function switchTab(tab) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+      document.querySelectorAll("main > section").forEach(s => s.classList.add("hidden"));
+      document.getElementById("view-" + tab).classList.remove("hidden");
+    }
+
+    function addClient(e) {
+      e.preventDefault();
+      state.clients.push({ id: Date.now(), name: c_name().value, phone: c_phone().value, address: c_address().value });
+      e.target.reset(); save();
+    }
+    function addProject(e) {
+      e.preventDefault();
+      const agreed = Number(p_agreed().value || 0);
+      state.projects.push({ id: Date.now(), code: p_code().value || "#NEW", name: p_name().value, agreed, received: 0, expenses: 0, status: p_status().value });
+      e.target.reset(); save();
+    }
+    function addWorkItem(e) {
+      e.preventDefault();
+      state.workItems.push({ id: Date.now(), task: w_task().value, provider: w_provider().value || "—", status: w_status().value });
+      e.target.reset(); save();
+    }
+    function addLedger(e) {
+      e.preventDefault();
+      state.ledger.unshift({ id: Date.now(), date: new Date().toISOString().slice(0,10), type: l_type().value, category: l_cat().value, account: l_acc().value, amount: Number(l_amount().value || 0) });
+      e.target.reset(); save();
+    }
+    function addRodBill(e) {
+      e.preventDefault();
+      state.rodBills.unshift({ id: Date.now(), client: r_client().value, quantity: Number(r_qty().value || 0), amount: Number(r_amount().value || 0), received: Number(r_paid().value || 0) });
+      e.target.reset(); save();
+    }
+    const del = (key, id) => { state[key] = state[key].filter(x => x.id !== id); save(); };
+
+    const c_name = () => document.getElementById("c-name");
+    const c_phone = () => document.getElementById("c-phone");
+    const c_address = () => document.getElementById("c-address");
+    const p_code = () => document.getElementById("p-code");
+    const p_name = () => document.getElementById("p-name");
+    const p_agreed = () => document.getElementById("p-agreed");
+    const p_status = () => document.getElementById("p-status");
+    const w_task = () => document.getElementById("w-task");
+    const w_provider = () => document.getElementById("w-provider");
+    const w_status = () => document.getElementById("w-status");
+    const l_type = () => document.getElementById("l-type");
+    const l_cat = () => document.getElementById("l-cat");
+    const l_acc = () => document.getElementById("l-acc");
+    const l_amount = () => document.getElementById("l-amount");
+    const r_client = () => document.getElementById("r-client");
+    const r_qty = () => document.getElementById("r-qty");
+    const r_amount = () => document.getElementById("r-amount");
+    const r_paid = () => document.getElementById("r-paid");
+
+    function render() {
+      const income = state.ledger.filter(x => x.type === "income").reduce((a,b) => a + b.amount, 0);
+      const expense = state.ledger.filter(x => x.type === "expense").reduce((a,b) => a + b.amount, 0);
+      const rodDue = state.rodBills.reduce((a,b) => a + Math.max(0, b.amount - b.received), 0);
+
+      document.getElementById("dash-kpis").innerHTML = [
+        ["মোট প্রকল্প", state.projects.length, "text-[#13294b]"],
+        ["মোট আয়", money(income), "text-emerald-600"],
+        ["মোট ব্যয়", money(expense), "text-red-600"],
+        ["রড বিল বকেয়া", money(rodDue), "text-amber-600"],
+      ].map(([l,v,c]) => `<div class="bg-white rounded-lg border p-4"><p class="text-xs text-gray-500">${l}</p><p class="text-xl font-bold mt-1 ${c}">${v}</p></div>`).join("");
+
+      document.getElementById("dash-projects").innerHTML = state.projects.map(p =>
+        `<div class="flex items-center justify-between border-b pb-2"><div><p class="font-semibold">${p.name}</p><p class="text-xs text-gray-500">${p.code}</p></div><span class="font-semibold">${money(p.agreed)}</span></div>`
+      ).join("") || "<p class='text-gray-400'>কোনো প্রকল্প নেই</p>";
+
+      document.getElementById("dash-ledger").innerHTML = state.ledger.slice(0,5).map(x =>
+        `<div class="flex items-center justify-between border-b pb-2"><div><p class="font-semibold">${x.category}</p><p class="text-xs text-gray-500">${x.date} · ${x.account === "bank" ? "ব্যাংক" : "হাতের ক্যাশ"}</p></div><span class="font-semibold ${x.type === "income" ? "text-emerald-600" : "text-red-600"}">${x.type === "income" ? "+" : "-"}${money(x.amount)}</span></div>`
+      ).join("") || "<p class='text-gray-400'>কোনো এন্ট্রি নেই</p>";
+
+      document.getElementById("clients-tbody").innerHTML = state.clients.map(c =>
+        `<tr><td class="p-3 font-medium">${c.name}</td><td class="p-3">${c.phone || "—"}</td><td class="p-3">${c.address || "—"}</td><td class="p-3 text-right"><button onclick="del('clients',${c.id})" class="text-red-600 text-xs font-semibold">মুছুন</button></td></tr>`
+      ).join("");
+
+      document.getElementById("projects-grid").innerHTML = state.projects.map(p =>
+        `<div class="bg-white rounded-lg border p-4 space-y-2"><div class="flex justify-between"><span class="text-xs font-mono text-gray-500">${p.code}</span><span class="text-xs px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">${p.status}</span></div><h3 class="font-bold">${p.name}</h3><p class="text-sm text-gray-600">চুক্তি: <b>${money(p.agreed)}</b></p><button onclick="del('projects',${p.id})" class="text-xs text-red-600 font-semibold">মুছুন</button></div>`
+      ).join("");
+
+      document.getElementById("work-tbody").innerHTML = state.workItems.map(w =>
+        `<tr><td class="p-3 font-medium">${w.task}</td><td class="p-3">${w.provider}</td><td class="p-3">${w.status}</td><td class="p-3 text-right"><button onclick="del('workItems',${w.id})" class="text-red-600 text-xs font-semibold">মুছুন</button></td></tr>`
+      ).join("");
+
+      document.getElementById("ledger-tbody").innerHTML = state.ledger.map(x =>
+        `<tr><td class="p-3">${x.date}</td><td class="p-3">${x.type === "income" ? "আয়" : "ব্যয়"}</td><td class="p-3 font-medium">${x.category}</td><td class="p-3">${x.account === "bank" ? "ব্যাংক" : "হাতের ক্যাশ"}</td><td class="p-3 text-right font-semibold ${x.type === "income" ? "text-emerald-600" : "text-red-600"}">${money(x.amount)}</td><td class="p-3 text-right"><button onclick="del('ledger',${x.id})" class="text-red-600 text-xs font-semibold">মুছুন</button></td></tr>`
+      ).join("");
+
+      document.getElementById("rod-tbody").innerHTML = state.rodBills.map(r =>
+        `<tr><td class="p-3 font-medium">${r.client}</td><td class="p-3">${r.quantity}</td><td class="p-3">${money(r.amount)}</td><td class="p-3 text-emerald-600">${money(r.received)}</td><td class="p-3 text-red-600">${money(Math.max(0, r.amount - r.received))}</td><td class="p-3 text-right"><button onclick="del('rodBills',${r.id})" class="text-red-600 text-xs font-semibold">মুছুন</button></td></tr>`
+      ).join("");
+    }
+
+    function exportData() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "rafiya-erp-backup.json";
+      a.click();
+    }
+    function importData(e) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try { state = JSON.parse(reader.result); save(); } catch { alert("সঠিক JSON ফাইল দিন"); }
+      };
+      reader.readAsText(file);
+    }
+
+    render();
+  </script>
+</body>
 </html>
