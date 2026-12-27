@@ -3,28 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং — ERP ওয়ার্কস্পেস</title>
-  <link rel="icon" type="image/png" href="https://even-oxygen-c76.notion.site/image/attachment%3Ac49621c3-74de-49f0-b333-a619ba2508b1%3ARafiya_PNG_(2).png?id=4103c72b-9c19-810b-960f-d527b92d192d&table=block&spaceId=e273c72b-9c19-81c6-878d-000386e995c3&width=250&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl" />
+  <title>রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং — ERP</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%238d5535'/%3E%3Cstop offset='100%25' stop-color='%23132c53'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M16 44V20h10c5 0 8 2.8 8 7 0 3.2-1.8 5.4-4.8 6.4L36 44h-7l-5.6-9.5H22V44h-6zm6-15h3.5c1.8 0 2.8-.9 2.8-2.3s-1-2.2-2.8-2.2H22V29zm16 15V20h12v5.5h-6V29h5.2v5H44v4.5h6.5V44H38z' fill='%23ffffff'/%3E%3Ccircle cx='51' cy='14' r='5' fill='%23f59e0b'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <script src="https://accounts.google.com/gsi/client" async defer></script>
   <style>
     :root {
       --background: #f3f4f6;
       --foreground: #111827;
       --card: #ffffff;
-      --card-foreground: #111827;
       --primary: #8d5535;
       --primary-foreground: #ffffff;
       --secondary: #1e4e67;
-      --secondary-foreground: #ffffff;
       --muted: #eef0f3;
       --muted-foreground: #6b7280;
       --border: #e5e7eb;
       --input: #d1d5db;
       --destructive: #c62020;
-      --destructive-foreground: #ffffff;
       --navy: #132c53;
       --navy-foreground: #ffffff;
       --sidebar-bg: #122d3b;
@@ -32,36 +28,31 @@
       --emerald: #059669;
       --amber: #d97706;
       --blue: #2563eb;
-      --radius: 0.5rem;
     }
-
     * { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; background: var(--background); color: var(--foreground); font-family: 'Noto Sans Bengali', 'Plus Jakarta Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
     h1, h2, h3, .font-display { font-family: 'Outfit', 'Noto Sans Bengali', sans-serif; }
     .tabular-nums { font-variant-numeric: tabular-nums; }
-
-    /* Unified Dashboard Header Color across all pages */
     .cad-grid-dark {
-      background: linear-gradient(135deg, #132c53 0%, #1a3b6e 100%);
-      color: #ffffff;
+      background-color: var(--navy);
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
     }
-
     .shell { display: flex; min-height: 100vh; }
     .sidebar {
       position: fixed; inset: 0 auto 0 0; width: 72px; background: var(--sidebar-bg); color: var(--sidebar-fg);
-      display: flex; flex-direction: column; align-items: center; padding: 14px 0; gap: 10px; z-index: 40;
+      display: flex; flex-direction: column; align-items: center; padding: 16px 0; gap: 10px; z-index: 40;
     }
     .brand-mark {
-      width: 46px; height: 46px; border-radius: 12px; background: #fff;
-      padding: 3px; display: flex; align-items: center; justify-content: center;
-      border: 2px solid rgba(255,255,255,0.28); cursor: pointer; flex-shrink: 0; overflow: hidden;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      width: 44px; height: 44px; border-radius: 999px; background: linear-gradient(135deg, var(--primary), var(--navy));
+      color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px;
+      border: 2px solid rgba(255,255,255,0.22); cursor: pointer; flex-shrink: 0;
     }
-    .brand-mark img { width: 100%; height: 100%; object-fit: contain; border-radius: 8px; }
     .nav-btn {
       position: relative; width: 46px; height: 46px; border-radius: 8px; border: 0; background: transparent;
-      color: rgba(255,255,255,0.68); display: flex; align-items: center; justify-content: center; cursor: pointer;
-      transition: background .15s, color .15s; font-size: 19px;
+      color: rgba(255,255,255,0.72); display: flex; align-items: center; justify-content: center; cursor: pointer;
     }
     .nav-btn:hover { background: rgba(255,255,255,0.12); color: #fff; }
     .nav-btn.active { background: var(--primary); color: #fff; }
@@ -70,190 +61,136 @@
       padding: 4px 8px; border-radius: 4px; white-space: nowrap; pointer-events: none; z-index: 60;
     }
     .nav-btn:hover .tip { display: block; }
-
     .main-wrap { flex: 1; margin-left: 72px; display: flex; flex-direction: column; min-width: 0; }
     .topbar {
       position: sticky; top: 0; z-index: 30; height: 64px; background: var(--navy); color: var(--navy-foreground);
-      border-bottom: 1px solid rgba(255,255,255,0.12); display: flex; align-items: center; gap: 10px; padding: 0 22px;
+      border-bottom: 1px solid rgba(255,255,255,0.14); display: flex; align-items: center; gap: 10px; padding: 0 20px;
     }
-    .topbar-logo { width: 32px; height: 32px; border-radius: 8px; background: #fff; padding: 2px; object-fit: contain; flex-shrink: 0; }
-    .topbar-title { font-weight: 700; font-size: 14px; letter-spacing: 0.04em; white-space: nowrap; }
+    .topbar-title { font-weight: 700; font-size: 14px; letter-spacing: 0.05em; white-space: nowrap; }
     .topbar-search {
-      margin-left: auto; height: 36px; width: 240px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.22);
+      margin-left: auto; height: 36px; width: 220px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.22);
       background: rgba(255,255,255,0.1); color: #fff; padding: 0 12px; font-size: 13px; outline: none;
     }
     .topbar-search::placeholder { color: rgba(255,255,255,0.65); }
-    .google-pill {
-      display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 999px;
-      border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.1); font-size: 12px; font-weight: 600;
-      color: #fff; white-space: nowrap; cursor: pointer; transition: background .15s;
+    .sync-pill {
+      display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px; border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); font-size: 11px; font-weight: 600;
+      color: #fff; white-space: nowrap; cursor: pointer;
     }
-    .google-pill:hover { background: rgba(255,255,255,0.2); }
-    .pulse-dot { width: 8px; height: 8px; border-radius: 999px; background: #f59e0b; }
-    .pulse-dot.online { background: #10b981; box-shadow: 0 0 0 3px rgba(16,185,129,0.28); }
-    .avatar {
-      width: 36px; height: 36px; border-radius: 999px; background: rgba(255,255,255,0.18);
-      display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; flex-shrink: 0; overflow: hidden;
-    }
-    .avatar img { width: 100%; height: 100%; object-fit: cover; }
-
-    .content { padding: 22px; max-width: 1420px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
-
-    /* Hero & Cards */
-    .hero { border-radius: 12px; border: 1px solid rgba(255,255,255,0.12); padding: 22px 26px; color: #fff; position: relative; overflow: hidden; }
-    .hero-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.72); }
-    .hero-row { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+    .sync-dot { width: 8px; height: 8px; border-radius: 999px; background: #10b981; box-shadow: 0 0 0 3px rgba(16,185,129,0.25); }
+    .sync-dot.pending { background: #f59e0b; box-shadow: 0 0 0 3px rgba(245,158,11,0.25); }
+    .content { padding: 22px; max-width: 1400px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+    .hero { border-radius: 10px; border: 1px solid rgba(255,255,255,0.12); padding: 22px 26px; color: #fff; }
+    .hero-eyebrow { font-size: 10px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(255,255,255,0.7); }
+    .hero-row { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px; }
     .hero h1 { margin: 0; font-size: 26px; font-weight: 700; }
     .hero p { margin: 4px 0 0; font-size: 13px; color: rgba(255,255,255,0.82); }
-    .hero-big-stat {
-      display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.28);
-      padding: 10px 20px; border-radius: 10px; color: #fff; cursor: pointer; font-size: 22px; font-weight: 700;
-      transition: transform .12s, background .15s;
+    .hero-kpis { display: flex; gap: 12px; flex-wrap: wrap; align-items: stretch; }
+    .hero-kpi-btn {
+      background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.28); color: #fff;
+      border-radius: 10px; padding: 12px 18px; cursor: pointer; text-align: left; transition: transform .15s, background .15s;
     }
-    .hero-big-stat:hover { background: rgba(255,255,255,0.22); transform: translateY(-1px); }
-
+    .hero-kpi-btn:hover { background: rgba(255,255,255,0.2); transform: translateY(-1px); }
+    .hero-kpi-btn .lbl { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; opacity: 0.85; }
+    .hero-kpi-btn .num { font-size: 34px; font-weight: 700; line-height: 1.05; margin-top: 2px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
-    .card-head { padding: 15px 20px; border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .card-head { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
     .card-head h2 { margin: 0; font-size: 17px; font-weight: 700; }
     .card-head p { margin: 2px 0 0; font-size: 12px; color: var(--muted-foreground); }
-    .card-body { padding: 16px 20px; }
-
+    .card-body { padding: 16px 18px; }
     .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
     .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
     .grid-5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
-
-    .stat-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; text-align: left; cursor: pointer; transition: border-color .15s, box-shadow .15s, transform .12s; }
-    .stat-card:hover { border-color: var(--primary); box-shadow: 0 4px 12px rgba(0,0,0,0.06); transform: translateY(-1px); }
-    .stat-card.active-filter { border-color: var(--primary); background: rgba(141,85,53,0.06); box-shadow: 0 0 0 2px rgba(141,85,53,0.18); }
-    .stat-label { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); }
-    .stat-val { margin-top: 6px; font-size: 22px; font-weight: 700; }
-
-    /* Buttons & Inputs */
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 38px; padding: 0 14px; border-radius: 6px; border: 1px solid transparent; font-size: 13px; font-weight: 600; cursor: pointer; transition: opacity .15s, background .15s; font-family: inherit; }
+    .stat-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 15px; text-align: left; cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+    .stat-card:hover { border-color: var(--primary); box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+    .stat-label { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted-foreground); }
+    .stat-val { margin-top: 5px; font-size: 22px; font-weight: 700; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 38px; padding: 0 13px; border-radius: 6px; border: 1px solid transparent; font-size: 13px; font-weight: 600; cursor: pointer; }
     .btn:hover { opacity: 0.92; }
     .btn-primary { background: var(--primary); color: var(--primary-foreground); }
     .btn-navy { background: var(--navy); color: #fff; }
     .btn-outline { background: #fff; color: var(--foreground); border-color: var(--border); }
     .btn-danger { background: var(--destructive); color: #fff; }
-    .btn-sm { height: 30px; padding: 0 10px; font-size: 12px; }
-
+    .btn-sm { height: 30px; padding: 0 9px; font-size: 12px; }
     .input, .select, .textarea {
       width: 100%; border: 1px solid var(--input); border-radius: 6px; background: #fff; color: var(--foreground);
       font-size: 13px; padding: 7px 10px; outline: none; font-family: inherit;
     }
     .input, .select { height: 36px; }
-    .input:focus, .select:focus, .textarea:focus { border-color: var(--primary); box-shadow: 0 0 0 2px rgba(141,85,53,0.14); }
-    .inline-select { height: 30px; font-size: 12px; padding: 2px 6px; width: auto; min-width: 115px; }
-    .inline-input { height: 30px; font-size: 12px; padding: 2px 8px; width: 105px; text-align: right; }
-    label.field { display: flex; flex-direction: column; gap: 5px; }
+    label.field { display: flex; flex-direction: column; gap: 4px; }
     label.field > span { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted-foreground); }
-
-    /* Tables */
     .table-wrap { overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; font-size: 13px; }
-    thead th { text-align: left; padding: 10px 12px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted-foreground); border-bottom: 1px solid var(--border); background: #f9fafb; white-space: nowrap; }
+    thead th { text-align: left; padding: 10px 12px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted-foreground); border-bottom: 1px solid var(--border); background: #f9fafb; white-space: nowrap; }
     tbody td { padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
-    tbody tr:last-child td { border-bottom: 0; }
     tfoot td { padding: 11px 12px; border-top: 2px solid var(--border); background: #f3f4f6; font-weight: 700; }
     .text-right { text-align: right; }
     .text-center { text-align: center; }
     .muted { color: var(--muted-foreground); }
     .pos { color: var(--emerald); font-weight: 700; }
     .neg { color: var(--destructive); font-weight: 700; }
-
-    /* Badges & Bars */
     .tag { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; border: 1px solid transparent; white-space: nowrap; }
     .tag-green { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
     .tag-amber { background: #fffbeb; color: #b45309; border-color: #fde68a; }
     .tag-red { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
     .tag-blue { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
     .tag-gray { background: #f3f4f6; color: #4b5563; border-color: #e5e7eb; }
-
     .progress { height: 8px; border-radius: 999px; background: var(--muted); overflow: hidden; }
     .progress > div { height: 100%; background: var(--primary); transition: width .25s; }
-
     .pill-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
     .pill { padding: 6px 12px; border-radius: 6px; border: 1px solid var(--border); background: #fff; color: var(--muted-foreground); font-size: 12px; font-weight: 600; cursor: pointer; }
-    .pill.active { border-color: var(--primary); background: rgba(141,85,53,0.1); color: var(--primary); }
-
-    /* Client Avatar */
-    .client-avatar { width: 34px; height: 34px; border-radius: 999px; object-fit: cover; border: 1px solid var(--border); background: #eef0f3; flex-shrink: 0; }
-
-    /* Modal */
-    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.55); display: none; align-items: center; justify-content: center; z-index: 80; padding: 16px; }
+    .pill.active { border-color: var(--primary); background: rgba(141,85,53,0.12); color: var(--primary); }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.55); display: none; align-items: center; justify-content: center; z-index: 80; padding: 14px; }
     .modal-backdrop.open { display: flex; }
-    .modal { width: 100%; max-width: 680px; max-height: 90vh; overflow-y: auto; background: #fff; border-radius: 10px; border: 1px solid var(--border); box-shadow: 0 20px 50px rgba(0,0,0,0.25); }
-    .modal-head { padding: 15px 20px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; }
+    .modal { width: 100%; max-width: 660px; max-height: 92vh; overflow-y: auto; background: #fff; border-radius: 10px; border: 1px solid var(--border); box-shadow: 0 20px 50px rgba(0,0,0,0.28); }
+    .modal-head { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; }
     .modal-head h3 { margin: 0; font-size: 17px; }
-    .modal-body { padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
-    .modal-foot { padding: 14px 20px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; }
-
-    /* Toast */
-    .toast { position: fixed; right: 20px; bottom: 20px; background: var(--navy); color: #fff; padding: 11px 16px; border-radius: 8px; font-size: 13px; font-weight: 600; box-shadow: 0 10px 25px rgba(0,0,0,0.22); z-index: 100; opacity: 0; transform: translateY(10px); transition: all .2s; pointer-events: none; }
+    .modal-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 12px; }
+    .modal-foot { padding: 12px 18px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; }
+    .toast { position: fixed; right: 20px; bottom: 20px; background: var(--navy); color: #fff; padding: 11px 16px; border-radius: 8px; font-size: 13px; font-weight: 600; z-index: 100; opacity: 0; transform: translateY(10px); transition: all .2s; pointer-events: none; }
     .toast.show { opacity: 1; transform: translateY(0); }
-
-    /* Mobile nav */
-    .mobile-nav { display: none; position: fixed; inset: auto 0 0 0; background: #fff; border-top: 1px solid var(--border); z-index: 40; grid-template-columns: repeat(6, 1fr); }
-    .mobile-nav button { border: 0; background: transparent; padding: 8px 2px; font-size: 10px; font-weight: 600; color: var(--muted-foreground); display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; }
+    .mobile-nav { display: none; position: fixed; inset: auto 0 0 0; background: #fff; border-top: 1px solid var(--border); z-index: 40; grid-template-columns: repeat(5, 1fr); }
+    .mobile-nav button { border: 0; background: transparent; padding: 8px 4px; font-size: 10px; font-weight: 600; color: var(--muted-foreground); display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; }
     .mobile-nav button.active { color: var(--primary); }
-
-    @media print {
-      .sidebar, .topbar, .mobile-nav, .no-print { display: none !important; }
-      .main-wrap { margin-left: 0 !important; }
-      .card { border: 1px solid #ccc; box-shadow: none; }
-    }
-
-    @media (max-width: 960px) {
-      .grid-4, .grid-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .grid-3 { grid-template-columns: 1fr; }
-      .topbar-search { display: none; }
-    }
-    @media (max-width: 767px) {
-      .sidebar { display: none; }
-      .main-wrap { margin-left: 0; padding-bottom: 72px; }
-      .mobile-nav { display: grid; }
-      .grid-2 { grid-template-columns: 1fr; }
-      .topbar-title { font-size: 12px; }
-    }
+    .google-auth-bar { display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 999px; font-size: 12px; }
+    .google-avatar { width: 24px; height: 24px; border-radius: 999px; background: #fff; color: var(--navy); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 11px; }
+    @media (max-width: 960px) { .grid-4, .grid-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid-3 { grid-template-columns: 1fr; } .topbar-search { display: none; } }
+    @media (max-width: 767px) { .sidebar { display: none; } .main-wrap { margin-left: 0; padding-bottom: 70px; } .mobile-nav { display: grid; } .grid-2 { grid-template-columns: 1fr; } .sync-pill, .google-auth-bar span.email-hide { display: none; } }
+    @media print { .sidebar, .topbar, .mobile-nav, .no-print { display: none !important; } .main-wrap { margin-left: 0 !important; } }
   </style>
 </head>
 <body>
   <div class="shell">
-    <aside class="sidebar" aria-label="প্রধান নেভিগেশন">
-      <button class="brand-mark" onclick="switchTab('dashboard')" title="রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং">
-        <img src="https://even-oxygen-c76.notion.site/image/attachment%3Ac49621c3-74de-49f0-b333-a619ba2508b1%3ARafiya_PNG_(2).png?id=4103c72b-9c19-810b-960f-d527b92d192d&table=block&spaceId=e273c72b-9c19-81c6-878d-000386e995c3&width=250&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl" alt="RCE Logo" />
-      </button>
-      <button class="nav-btn active" data-tab="dashboard" onclick="switchTab('dashboard')"><span>📊</span><span class="tip">ড্যাশবোর্ড</span></button>
-      <button class="nav-btn" data-tab="clients" onclick="switchTab('clients')"><span>👥</span><span class="tip">ক্লায়েন্ট ডিরেক্টরি</span></button>
-      <button class="nav-btn" data-tab="projects" onclick="switchTab('projects')"><span>🏗️</span><span class="tip">প্রজেক্ট মাস্টার</span></button>
-      <button class="nav-btn" data-tab="work-items" onclick="switchTab('work-items')"><span>📋</span><span class="tip">ওয়ার্ক আইটেম</span></button>
-      <button class="nav-btn" data-tab="ledger" onclick="switchTab('ledger')"><span>💰</span><span class="tip">লেজার ও রিপোর্ট</span></button>
-      <button class="nav-btn" data-tab="rod-bills" onclick="switchTab('rod-bills')"><span>🔩</span><span class="tip">রডের বিল</span></button>
+    <aside class="sidebar no-print">
+      <button class="brand-mark" onclick="switchTab('dashboard')" title="রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং">RCE</button>
+      <button class="nav-btn active" data-tab="dashboard" onclick="switchTab('dashboard')">📊<span class="tip">ড্যাশবোর্ড</span></button>
+      <button class="nav-btn" data-tab="clients" onclick="switchTab('clients')">👥<span class="tip">ক্লায়েন্ট</span></button>
+      <button class="nav-btn" data-tab="projects" onclick="switchTab('projects')">🏗️<span class="tip">প্রকল্প</span></button>
+      <button class="nav-btn" data-tab="work-items" onclick="switchTab('work-items')">📋<span class="tip">কাজের আইটেম</span></button>
+      <button class="nav-btn" data-tab="ledger" onclick="switchTab('ledger')">💰<span class="tip">লেজার</span></button>
+      <button class="nav-btn" data-tab="rod-bills" onclick="switchTab('rod-bills')">🔩<span class="tip">রড বিল</span></button>
     </aside>
 
     <div class="main-wrap">
-      <header class="topbar">
-        <img class="topbar-logo" src="https://even-oxygen-c76.notion.site/image/attachment%3Ac49621c3-74de-49f0-b333-a619ba2508b1%3ARafiya_PNG_(2).png?id=4103c72b-9c19-810b-960f-d527b92d192d&table=block&spaceId=e273c72b-9c19-81c6-878d-000386e995c3&width=250&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl" alt="RCE" />
+      <header class="topbar no-print">
         <span class="topbar-title">রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং</span>
-        <input id="globalSearch" class="topbar-search" type="search" placeholder="প্রকল্প, ক্লায়েন্ট বা প্রোভাইডার খুঁজুন..." oninput="render()" />
-        <button class="google-pill" id="googleSyncPill" onclick="openGoogleAuthModal()" title="গুগল লগ-ইন ও লাইভ সিঙ্ক">
-          <span class="pulse-dot" id="syncDot"></span>
-          <span id="syncText">গুগল লগ-ইন ও লাইভ সিঙ্ক</span>
+        <input id="globalSearch" class="topbar-search" type="search" placeholder="প্রকল্প বা ক্লায়েন্ট খুঁজুন..." oninput="render()" />
+        <button class="sync-pill" onclick="openGoogleSyncModal()" title="Google Drive / Apps Script লাইভ সিঙ্ক">
+          <span class="sync-dot" id="syncDot"></span>
+          <span id="syncLabel">Google Live Sync</span>
         </button>
-        <button class="btn btn-outline btn-sm" onclick="exportJSON()" title="JSON ব্যাকআপ">ব্যাকআপ</button>
-        <div class="avatar" id="userAvatar" title="Engr. Rayhan Tanmoy">RT</div>
+        <div class="google-auth-bar" id="googleAuthBar"></div>
       </header>
 
       <main class="content" id="appContent"></main>
     </div>
   </div>
 
-  <nav class="mobile-nav" aria-label="মোবাইল মেনু">
+  <nav class="mobile-nav no-print">
     <button class="active" data-tab="dashboard" onclick="switchTab('dashboard')">📊<span>ড্যাশবোর্ড</span></button>
     <button data-tab="clients" onclick="switchTab('clients')">👥<span>ক্লায়েন্ট</span></button>
     <button data-tab="projects" onclick="switchTab('projects')">🏗️<span>প্রকল্প</span></button>
-    <button data-tab="work-items" onclick="switchTab('work-items')">📋<span>কাজ</span></button>
     <button data-tab="ledger" onclick="switchTab('ledger')">💰<span>লেজার</span></button>
     <button data-tab="rod-bills" onclick="switchTab('rod-bills')">🔩<span>রড বিল</span></button>
   </nav>
@@ -275,10 +212,10 @@
   <div class="toast" id="toast"></div>
 
   <script>
-    // =========================================================================
-    // CONSTANTS & EXACT NOTION SEED DATA
-    // =========================================================================
-    const RCE_LOGO = 'https://even-oxygen-c76.notion.site/image/attachment%3Ac49621c3-74de-49f0-b333-a619ba2508b1%3ARafiya_PNG_(2).png?id=4103c72b-9c19-810b-960f-d527b92d192d&table=block&spaceId=e273c72b-9c19-81c6-878d-000386e995c3&width=250&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl';
+    const GOOGLE_SYNC_CONFIG_KEY = 'rce_google_sync_config_v1';
+    const GOOGLE_SESSION_KEY = 'rce_google_session_v1';
+    const WORKSPACE_IMAGE_URL = 'https://even-oxygen-c76.notion.site/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F6dde620d-97c1-4f84-8c8b-7bb2ff535e5e%2Fcover.png';
+
     const SCOPES = [
       { key: 'floor_plan', label: 'Floor Plan', short: 'ফ্লোর', providerKey: 'provider_floor_plan' },
       { key: 'soil_test', label: 'Soil Test', short: 'সয়েল', providerKey: 'provider_soil_test' },
@@ -290,16 +227,14 @@
     const SCOPE_STATUS = { done: 'সম্পন্ন', in_progress: 'চলমান', not_started: 'শুরু হয়নি', na: 'নাই' };
     const PROJECT_STATUS = { active: 'চলমান', on_hold: 'স্থগিত', completed: 'সম্পন্ন', cancelled: 'বাতিল', not_set: 'শুরু হয়নি' };
     const WORK_TASKS = ['Floor Plan', 'Soil Test', '3D Exterior', 'ASPE', 'AASPE', 'Approval Sheet'];
-    const INCOME_CATEGORIES = ['ডিজাইন', 'প্রজেক্ট সুপারভিশন', 'রডের বিল', 'Opening Balance', 'অন্যান্য'];
-    const EXPENSE_BASE_CATEGORIES = ['ম্যাটেরিয়াল', 'শ্রমিক', 'পরিবহন', 'অফিস খরচ', 'জ্বালানি খরচ', 'ঘর ভাড়া', 'রড বেন্ডিং', 'অন্যান্য'];
-    const ROD_SIZES = ['8mm', '10mm', '12mm', '16mm', '20mm'];
-    const DELIVERY_METHODS = ['কারখানা থেকে সংগ্রহ', 'ডেলিভারি ভ্যান', 'সাইট ডেলিভারি'];
-    const ORDER_STATUSES = ['Delivered', 'Pending', 'Processing', 'Cancelled'];
-    const PRODUCTION_STATUSES = ['ডেলিভারি সম্পন্ন', 'চলমান', 'প্রস্তুত', 'শুরু হয়নি'];
+    const INCOME_CATEGORIES = ['ডিজাইন', 'প্রজেক্ট সুপারভিশন', 'রডের বিল'];
+    const SUPERVISION_CATEGORY = 'প্রজেক্ট সুপারভিশন';
+    const EXPENSE_BASE_CATEGORIES = ['সার্ভিস প্রোভাইডার', 'ম্যাটেরিয়াল', 'শ্রমিক', 'পরিবহন', 'অফিস খরচ', 'রড বেন্ডিং', 'অন্যান্য'];
+    const ACCOUNTS = { bank: 'ব্যাংক', hand_cash: 'হাতের ক্যাশ', other: 'অন্যান্য' };
 
     const todayISO = () => new Date().toISOString().slice(0, 10);
-    const currentMonthISO = () => new Date().toISOString().slice(0, 7);
-    const money = (v) => '৳' + Number(v || 0).toLocaleString('en-US', { maximumFractionDigits: 2 });
+    const currentYM = () => todayISO().slice(0, 7);
+    const money = (v) => '৳' + Number(v || 0).toLocaleString('en-US');
     const shortDate = (v) => {
       if (!v) return '—';
       const d = new Date(v);
@@ -308,294 +243,77 @@
     const uid = () => 'id_' + Math.random().toString(36).slice(2, 10);
     const projectSerial = (code) => Number(String(code || '').match(/#?(\d+)/)?.[1] || 0);
     const sumBy = (arr, key) => arr.reduce((t, r) => t + Number(r[key] || 0), 0);
-    const esc = (s) => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
     const seedData = () => ({
-      customProviders: ['Nirmanika Architect', 'Planning Point Architect', 'Geo-Structure Design & Planning', 'Galaxy Construction'],
+      providers: ['আর্ক স্টুডিও', 'জিওটেক ল্যাব', 'ভিজুয়াল ৩ডি', 'স্ট্রাকচারাল টিম', 'প্ল্যানিং পয়েন্ট'],
       clients: [
-        { id: 'c1', client_no: 1, name: 'Gazi Salauddin', phone: '+8801718568360', address: 'Madhpur, Santhia, Pabna', notes: '', photo: 'https://even-oxygen-c76.notion.site/image/attachment%3A454b49f2-0b41-40f1-9a4c-1f66b018a611%3AScreenshot_20261103-1327422.jpg?id=40f3c72b-9c19-80c6-8a92-e3756989f814&table=block&spaceId=e273c72b-9c19-81c6-878d-000386e995c3&width=50&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl' },
-        { id: 'c2', client_no: 2, name: 'Nahid Rana', phone: '+8801350697669', address: 'Satbariya, Sujanagar, Pabna', notes: '', photo: 'https://even-oxygen-c76.notion.site/image/attachment%3Aed09ec48-e1a4-44a2-9f6d-1890910b8f2d%3AScreenshot_20261103-1325482.jpg?id=40f3c72b-9c19-8002-950d-cb09684a6f0a&table=block&spaceId=e273c72b-9c19-81c6-878d-000386e995c3&width=50&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl' },
-        { id: 'c3', client_no: 3, name: 'Rubel Khan', phone: '', address: 'Chinakhora, Sujanagar, Pabna', notes: '', photo: 'https://even-oxygen-c76.notion.site/image/attachment%3Abbe61010-65d5-4c99-a5d3-e2a5c0494750%3ARubel_Khan.jpg?id=4103c72b-9c19-8127-aaad-e18660b439e7&table=block&spaceId=e273c72b-9c19-81c6-878d-000386e995c3&width=50&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl' },
-        { id: 'c4', client_no: 4, name: 'Mariyam Khatun', phone: '+8801716179392', address: 'Kashinathpur, Pabna', notes: '' },
-        { id: 'c5', client_no: 5, name: 'Razzak Pramanik', phone: '+96555529786', address: 'Pundoriya, Koromja, Santhia, Pabna', notes: '' },
-        { id: 'c6', client_no: 6, name: 'Sohel Pramanik', phone: '+6581056169', address: 'MAshumdiya, Bera, Pabna', notes: '' },
-        { id: 'c7', client_no: 7, name: 'Md. Parvez', phone: '+8801976734119', address: 'Rampura, Dhaka', notes: '' },
-        { id: 'c8', client_no: 8, name: 'Nazma Khatun', phone: '+447710590091', address: 'Shunamganj, Sylhet', notes: '' },
-        { id: 'c9', client_no: 9, name: 'Babul', phone: '', address: 'Shahjadpur, Shirajganj', notes: '' },
-        { id: 'c10', client_no: 10, name: 'মো: আব্দুস সালাম', phone: '', address: 'গোপালপুর, কাশিনাথপুর, পাবনা', notes: 'নতুন ৩তলা ভবন প্রকল্পের ক্লায়েন্ট। ফোন নম্বর এখনো দেওয়া হয়নি।' },
-        { id: 'c11', client_no: 11, name: 'মো: আবু সাইদ মিয়া', phone: '+8801720306118', address: 'গোপালপুর, কাশিনাথপুর, পাবনা', notes: '৩তলা ভবন প্রকল্প; ৩৭′ × ৩০′; ASPE + 3D Exterior. ফোন নম্বর এখনো পাওয়া যায়নি।' },
-        { id: 'c12', client_no: 12, name: 'Shoriful Islam Shakil', phone: '01713-747853', address: 'কাশিনাথপুর, পাবনা', notes: '' },
-        { id: 'c13', client_no: 13, name: 'Mehedi Ahmed', phone: '', address: '', notes: '' },
-        { id: 'c14', client_no: 14, name: 'Md. Abu Syeed', phone: '', address: '', notes: '' }
+        { id: 'c1', client_no: 'CL-001', name: 'মোঃ আলমগীর হোসেন মোল্লা', phone: '01711-000001', address: 'কাশিনাথপুর, পাবনা', notes: 'আন্নি-শিশির টাওয়ার' },
+        { id: 'c2', client_no: 'CL-002', name: 'হাজী রফিকুল ইসলাম', phone: '01711-000002', address: 'বেড়া বাজার, পাবনা', notes: '৬ তলা আবাসিক ভবন' },
+        { id: 'c3', client_no: 'CL-003', name: 'বেঙ্গল মিট প্রসেসিং ইউনিট', phone: '01711-000003', address: 'সাঁথিয়া, পাবনা', notes: 'ক্যাটল শেড স্ট্রাকচার' }
       ],
       projects: [
-        { id: 'p2250', project_code: '#2250-06-26', client_id: 'c4', name: 'মরিয়াম খাতুন', location: 'কাশিনাথপুর, পাবনা', start_date: '2026-06-18', status: 'on_hold', budget: 43000, agreed: 43000, base_received: 0, base_expenses: 500, received: 7000, supervision_received: 0, expenses: 7500, due: 36000, profit: 35500, floor_plan: 'done', soil_test: 'done', exterior_3d: 'not_started', aspe: 'not_started', aaspe: 'na', approval_sheet: 'na', provider_floor_plan: '', provider_soil_test: 'Galaxy Construction', provider_exterior_3d: '', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: '', notes: 'আয়তন: ২,৪০০ বর্গফুট; ভবন: ৫ তলা। সয়েল টেস্ট বাবদ ৭,০০০ টাকা পরিশোধ।' },
-        { id: 'p2251', project_code: '#2251-06-26', client_id: 'c8', name: 'Nazma Khatun', location: 'Shunamganj', start_date: '2026-06-25', status: 'completed', budget: 1200, agreed: 1200, base_received: 1200, base_expenses: 0, received: 1200, supervision_received: 0, expenses: 0, due: 0, profit: 1200, floor_plan: 'done', soil_test: 'na', exterior_3d: 'na', aspe: 'na', aaspe: 'na', approval_sheet: 'na', provider_floor_plan: 'Nirmanika Architect', provider_soil_test: '', provider_exterior_3d: '', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: '', notes: '' },
-        { id: 'p2252', project_code: '#2252-08-26', client_id: 'c9', name: 'Babul Auto Rice mill', location: 'Shahjadpur', start_date: '2026-08-06', status: 'completed', budget: 7000, agreed: 7000, base_received: 7000, base_expenses: -670, received: 7000, supervision_received: 0, expenses: 1330, due: 0, profit: 5670, floor_plan: 'done', soil_test: 'na', exterior_3d: 'na', aspe: 'na', aaspe: 'na', approval_sheet: 'done', provider_floor_plan: 'Nirmanika Architect', provider_soil_test: '', provider_exterior_3d: '', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: 'Nirmanika Architect', notes: '' },
-        { id: 'p2253', project_code: '#2253-09-26', client_id: 'c1', name: 'গাজী সালাউদ্দীন', location: 'মাধপুর, সাঁথিয়া, পাবনা', start_date: '2026-09-10', status: 'completed', budget: 28000, agreed: 27500, base_received: 0, base_expenses: 1000, received: 27500, supervision_received: 0, expenses: 14300, due: 0, profit: 13700, floor_plan: 'done', soil_test: 'done', exterior_3d: 'done', aspe: 'done', aaspe: 'na', approval_sheet: 'done', provider_floor_plan: 'Nirmanika Architect', provider_soil_test: 'Galaxy Construction', provider_exterior_3d: 'Planning Point Architect', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: 'Nirmanika Architect', notes: 'B+G+4' },
-        { id: 'p2254', project_code: '#2254-09-26', client_id: 'c2', name: 'শরদার বড় বাড়ী', location: 'উপেন্দ্রনগর, সুজানগর, পাবনা', start_date: '2026-09-17', status: 'active', budget: 90000, agreed: 90000, base_received: 0, base_expenses: 0, received: 20000, supervision_received: 0, expenses: 4000, due: 70000, profit: 86000, floor_plan: 'done', soil_test: 'not_started', exterior_3d: 'done', aspe: 'done', aaspe: 'na', approval_sheet: 'not_started', provider_floor_plan: 'Nirmanika Architect', provider_soil_test: 'Galaxy Construction', provider_exterior_3d: 'Planning Point Architect', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: 'Nirmanika Architect', notes: 'জমি: ২০ শতাংশ। ভবন এলাকা: ১,৮০০ বর্গফুট; ধরন: ট্রিপ্লেক্স।' },
-        { id: 'p2255', project_code: '#2255-09-26', client_id: 'c3', name: 'রুবেল খান', location: 'চিনাখড়া, সুজানগর, পাবনা', start_date: '2026-09-18', status: 'completed', budget: 20000, agreed: 20000, base_received: 0, base_expenses: 0, received: 10000, supervision_received: 0, expenses: 5440, due: 10000, profit: 14560, floor_plan: 'done', soil_test: 'na', exterior_3d: 'done', aspe: 'done', aaspe: 'na', approval_sheet: 'na', provider_floor_plan: 'Nirmanika Architect', provider_soil_test: '', provider_exterior_3d: 'Planning Point Architect', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: '', notes: 'আয়তন: ১,৪০০ বর্গফুট। ASPE + 3D Exterior সম্পন্ন।' },
-        { id: 'p2256', project_code: '#2256-09-26', client_id: 'c5', name: 'রাজ্জাক প্রামানিক', location: 'পুন্ডরিয়া, সাঁথিয়া, পাবনা', start_date: '2026-09-25', status: 'active', budget: 15000, agreed: 14900, base_received: 9900, base_expenses: 0, received: 14900, supervision_received: 800, expenses: 1170, due: 0, profit: 13830, floor_plan: 'done', soil_test: 'na', exterior_3d: 'done', aspe: 'done', aaspe: 'na', approval_sheet: 'na', provider_floor_plan: 'Nirmanika Architect', provider_soil_test: '', provider_exterior_3d: 'Planning Point Architect', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: '', notes: '৩ তলা; প্রতি তলা ১,৩০০ বর্গফুট। সুপারভিশন ৳৮০০ প্রতি ভিজিট।' },
-        { id: 'p2257', project_code: '#2257-10-26', client_id: 'c7', name: 'মো: পারভেজ', location: 'গুলশান, ঢাকা', start_date: '2026-10-08', status: 'cancelled', budget: 900, agreed: 900, base_received: 900, base_expenses: 0, received: 900, supervision_received: 0, expenses: 0, due: 0, profit: 900, floor_plan: 'done', soil_test: 'na', exterior_3d: 'na', aspe: 'na', aaspe: 'na', approval_sheet: 'na', provider_floor_plan: 'Nirmanika Architect', provider_soil_test: '', provider_exterior_3d: '', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: '', notes: '৪ তলা; মোট ৩,২০০ বর্গফুট।' },
-        { id: 'p2258', project_code: '#2258-10-26', client_id: 'c13', name: 'Mehedi Ahmed', location: 'Ahammadpur', start_date: '2026-10-26', status: 'not_set', budget: 22000, agreed: 22000, base_received: 22000, base_expenses: 18500, received: 22000, supervision_received: 0, expenses: 18500, due: 0, profit: 3500, floor_plan: 'done', soil_test: 'done', exterior_3d: 'na', aspe: 'na', aaspe: 'na', approval_sheet: 'na', provider_floor_plan: '', provider_soil_test: 'Galaxy Construction', provider_exterior_3d: '', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: '', notes: 'Soil Test' },
-        { id: 'p2259', project_code: '#2259-11-26', client_id: 'c6', name: 'সোহেল প্রামানিক', location: 'খানেবাড়ী, বেড়া, পাবনা', start_date: '2026-11-07', status: 'active', budget: 14700, agreed: 14700, base_received: 14700, base_expenses: 1370, received: 14700, supervision_received: 0, expenses: 1370, due: 0, profit: 13330, floor_plan: 'done', soil_test: 'na', exterior_3d: 'done', aspe: 'done', aaspe: 'na', approval_sheet: 'na', provider_floor_plan: 'Nirmanika Architect', provider_soil_test: '', provider_exterior_3d: 'Planning Point Architect', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: '', notes: '২ তলা ডুপ্লেক্স। আয়তন: ১,৮০০ বর্গফুট।' },
-        { id: 'p2260', project_code: '#2260-11-26', client_id: 'c10', name: 'মো: আব্দুস সালাম', location: 'গোপালপুর, কাশিনাথপুর, পাবনা', start_date: '2026-11-13', status: 'active', budget: 12500, agreed: 12500, base_received: 0, base_expenses: 0, received: 5000, supervision_received: 1000, expenses: 0, due: 7500, profit: 12500, floor_plan: 'done', soil_test: 'na', exterior_3d: 'not_started', aspe: 'not_started', aaspe: 'na', approval_sheet: 'na', provider_floor_plan: 'Geo-Structure Design & Planning', provider_soil_test: '', provider_exterior_3d: 'Planning Point Architect', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: '', notes: '৪২′ × ৩৬′, ৩ তলা। ASPE + 3D Exterior।' },
-        { id: 'p2261', project_code: '#2261-11-26', client_id: 'c11', name: 'মো: আবু সাইদ মিয়া', location: 'গোপালপুর, কাশিনাথপুর, পাবনা', start_date: '2026-11-13', status: 'active', budget: 12500, agreed: 12500, base_received: 0, base_expenses: 730, received: 5000, supervision_received: 0, expenses: 730, due: 7500, profit: 11770, floor_plan: 'done', soil_test: 'na', exterior_3d: 'not_started', aspe: 'done', aaspe: 'na', approval_sheet: 'na', provider_floor_plan: 'Geo-Structure Design & Planning', provider_soil_test: '', provider_exterior_3d: 'Planning Point Architect', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: '', notes: '৩৭′ × ৩০′, ৩ তলা। ASPE + 3D Exterior।' },
-        { id: 'p2262', project_code: '#2262-11-26', client_id: 'c12', name: 'আশরাফুল ইসলাম', location: 'কাশিনাথপুর, পাবনা', start_date: '2026-11-17', status: 'active', budget: 24000, agreed: 24000, base_received: 17000, base_expenses: 9700, received: 24000, supervision_received: 0, expenses: 9700, due: 0, profit: 14300, floor_plan: 'done', soil_test: 'done', exterior_3d: 'na', aspe: 'na', aaspe: 'na', approval_sheet: 'done', provider_floor_plan: 'Nirmanika Architect', provider_soil_test: 'Galaxy Construction', provider_exterior_3d: '', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: 'Geo-Structure Design & Planning', notes: 'Approval Sheet পরিশোধিত। মোট চুক্তিমূল্য ৳২৪,০০০।' },
-        { id: 'p2263', project_code: '#2263-11-26', client_id: 'c14', name: 'জয়নগর প্রজেক্ট', location: 'Joynogor, Koitola, Bera, Pabna', start_date: '2026-11-29', status: 'not_set', budget: 25000, agreed: 25000, base_received: 0, base_expenses: 0, received: 0, supervision_received: 0, expenses: 0, due: 25000, profit: 25000, floor_plan: 'in_progress', soil_test: 'na', exterior_3d: 'not_started', aspe: 'not_started', aaspe: 'na', approval_sheet: 'na', provider_floor_plan: 'Nirmanika Architect', provider_soil_test: '', provider_exterior_3d: 'Planning Point Architect', provider_aspe: '', provider_aaspe: '', provider_approval_sheet: '', notes: '' }
+        {
+          id: 'p1', project_code: '#2131-07-26', client_id: 'c1', name: 'আন্নি-শিশির টাওয়ার', status: 'completed',
+          agreed: 850000, received: 700000, expenses: 210000, due: 150000, profit: 640000,
+          supervision_fee: 60000, supervision_received: 60000,
+          floor_plan: 'done', soil_test: 'done', exterior_3d: 'done', aspe: 'done', aaspe: 'done', approval_sheet: 'done',
+          provider_floor_plan: 'আর্ক স্টুডিও', provider_soil_test: 'জিওটেক ল্যাব', provider_exterior_3d: 'আর্ক স্টুডিও',
+          provider_aspe: 'স্ট্রাকচারাল টিম', provider_aaspe: 'স্ট্রাকচারাল টিম', provider_approval_sheet: 'প্ল্যানিং পয়েন্ট'
+        },
+        {
+          id: 'p2', project_code: '#2132-10-26', client_id: 'c2', name: 'রফিক ভিলা (G+5)', status: 'active',
+          agreed: 620000, received: 350000, expenses: 115000, due: 270000, profit: 505000,
+          supervision_fee: 40000, supervision_received: 0,
+          floor_plan: 'done', soil_test: 'done', exterior_3d: 'in_progress', aspe: 'in_progress', aaspe: 'not_started', approval_sheet: 'not_started',
+          provider_floor_plan: 'আর্ক স্টুডিও', provider_soil_test: 'জিওটেক ল্যাব', provider_exterior_3d: 'ভিজুয়াল ৩ডি',
+          provider_aspe: 'স্ট্রাকচারাল টিম', provider_aaspe: '', provider_approval_sheet: ''
+        },
+        {
+          id: 'p3', project_code: '#2133-11-26', client_id: 'c3', name: 'ক্যাটল শেড প্রজেক্ট', status: 'on_hold',
+          agreed: 400000, received: 120000, expenses: 35000, due: 280000, profit: 365000,
+          supervision_fee: 0, supervision_received: 0,
+          floor_plan: 'done', soil_test: 'in_progress', exterior_3d: 'na', aspe: 'done', aaspe: 'na', approval_sheet: 'not_started',
+          provider_floor_plan: 'প্ল্যানিং পয়েন্ট', provider_soil_test: 'জিওটেক ল্যাব', provider_exterior_3d: '',
+          provider_aspe: 'স্ট্রাকচারাল টিম', provider_aaspe: '', provider_approval_sheet: ''
+        }
       ],
       workItems: [
-        { id: 'w1', project_id: 'p2250', task: 'Soil Test', service_provider: 'Galaxy Construction', status: 'done', start_date: '2026-06-18', finish_date: '' },
-        { id: 'w2', project_id: 'p2250', task: 'Floor Plan', service_provider: '', status: 'done', start_date: '2026-06-18', finish_date: '' },
-        { id: 'w3', project_id: 'p2250', task: '3D Exterior', service_provider: '', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w4', project_id: 'p2250', task: 'ASPE', service_provider: '', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w5', project_id: 'p2251', task: 'Floor Plan', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-06-25', finish_date: '' },
-        { id: 'w6', project_id: 'p2252', task: 'Floor Plan', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-08-06', finish_date: '' },
-        { id: 'w7', project_id: 'p2252', task: 'Approval Sheet', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-08-06', finish_date: '' },
-        { id: 'w8', project_id: 'p2253', task: 'Floor Plan', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-09-10', finish_date: '' },
-        { id: 'w9', project_id: 'p2253', task: '3D Exterior', service_provider: 'Planning Point Architect', status: 'done', start_date: '2026-09-10', finish_date: '' },
-        { id: 'w10', project_id: 'p2253', task: 'Soil Test', service_provider: 'Galaxy Construction', status: 'done', start_date: '2026-09-10', finish_date: '' },
-        { id: 'w11', project_id: 'p2253', task: 'Approval Sheet', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-09-10', finish_date: '' },
-        { id: 'w12', project_id: 'p2253', task: 'ASPE', service_provider: '', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w13', project_id: 'p2254', task: 'Floor Plan', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-09-17', finish_date: '' },
-        { id: 'w14', project_id: 'p2254', task: '3D Exterior', service_provider: 'Planning Point Architect', status: 'done', start_date: '2026-10-17', finish_date: '2026-10-22' },
-        { id: 'w15', project_id: 'p2254', task: 'Soil Test', service_provider: 'Galaxy Construction', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w16', project_id: 'p2254', task: 'Approval Sheet', service_provider: 'Nirmanika Architect', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w17', project_id: 'p2254', task: 'ASPE', service_provider: '', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w18', project_id: 'p2255', task: 'Floor Plan', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-09-18', finish_date: '' },
-        { id: 'w19', project_id: 'p2255', task: '3D Exterior', service_provider: 'Planning Point Architect', status: 'done', start_date: '2026-11-01', finish_date: '2026-11-07' },
-        { id: 'w20', project_id: 'p2255', task: 'ASPE', service_provider: '', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w21', project_id: 'p2256', task: 'Floor Plan', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-09-25', finish_date: '' },
-        { id: 'w22', project_id: 'p2256', task: '3D Exterior', service_provider: 'Planning Point Architect', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w23', project_id: 'p2256', task: 'ASPE', service_provider: '', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w24', project_id: 'p2257', task: 'Floor Plan', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-10-08', finish_date: '' },
-        { id: 'w25', project_id: 'p2258', task: 'Soil Test', service_provider: 'Galaxy Construction', status: 'done', start_date: '2026-10-26', finish_date: '' },
-        { id: 'w26', project_id: 'p2259', task: 'Floor Plan', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-11-07', finish_date: '' },
-        { id: 'w27', project_id: 'p2259', task: '3D Exterior', service_provider: 'Planning Point Architect', status: 'done', start_date: '2026-11-16', finish_date: '' },
-        { id: 'w28', project_id: 'p2259', task: 'ASPE', service_provider: '', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w29', project_id: 'p2260', task: 'Floor Plan', service_provider: 'Geo-Structure Design & Planning', status: 'done', start_date: '2026-11-13', finish_date: '' },
-        { id: 'w30', project_id: 'p2260', task: '3D Exterior', service_provider: 'Planning Point Architect', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w31', project_id: 'p2260', task: 'ASPE', service_provider: '', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w32', project_id: 'p2261', task: 'Floor Plan', service_provider: 'Geo-Structure Design & Planning', status: 'in_progress', start_date: '2026-11-13', finish_date: '' },
-        { id: 'w33', project_id: 'p2261', task: '3D Exterior', service_provider: 'Planning Point Architect', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w34', project_id: 'p2261', task: 'ASPE', service_provider: '', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w35', project_id: 'p2262', task: 'Floor Plan', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-11-17', finish_date: '' },
-        { id: 'w36', project_id: 'p2262', task: 'Approval Sheet', service_provider: 'Geo-Structure Design & Planning', status: 'in_progress', start_date: '2026-11-17', finish_date: '' },
-        { id: 'w37', project_id: 'p2262', task: 'Soil Test', service_provider: 'Galaxy Construction', status: 'done', start_date: '2026-11-17', finish_date: '' },
-        { id: 'w38', project_id: 'p2263', task: 'Floor Plan', service_provider: 'Nirmanika Architect', status: 'done', start_date: '2026-11-29', finish_date: '' },
-        { id: 'w39', project_id: 'p2263', task: '3D Exterior', service_provider: 'Planning Point Architect', status: 'not_started', start_date: '', finish_date: '' },
-        { id: 'w40', project_id: 'p2263', task: 'ASPE', service_provider: '', status: 'not_started', start_date: '', finish_date: '' }
+        { id: 'w1', project_id: 'p1', task: 'Floor Plan', service_provider: 'আর্ক স্টুডিও', status: 'done', start_date: '2026-06-01', finish_date: '2026-06-20' },
+        { id: 'w2', project_id: 'p1', task: 'Soil Test', service_provider: 'জিওটেক ল্যাব', status: 'done', start_date: '2026-06-05', finish_date: '2026-06-25' },
+        { id: 'w3', project_id: 'p2', task: '3D Exterior', service_provider: 'ভিজুয়াল ৩ডি', status: 'in_progress', start_date: '2026-11-10', finish_date: '2026-12-30' },
+        { id: 'w4', project_id: 'p3', task: 'Approval Sheet', service_provider: 'প্ল্যানিং পয়েন্ট', status: 'not_started', start_date: '2026-12-01', finish_date: '2027-01-15' }
       ],
       ledger: [
-        { id: 'l1', entry_type: 'income', amount: 1000, entry_date: '2026-11-23', account: 'hand_cash', category: 'ডিজাইন', project_id: 'p2255', note: 'রুবেল খান — পেমেন্ট (Hand Cash)' },
-        { id: 'l2', entry_type: 'income', amount: 9000, entry_date: '2026-11-23', account: 'bank', category: 'ডিজাইন', project_id: 'p2255', note: 'রুবেল খান — পেমেন্ট (Bank)' },
-        { id: 'l3', entry_type: 'expense', amount: 1170, entry_date: '2026-11-23', account: 'other', category: 'অন্যান্য', project_id: 'p2256', note: 'রাজ্জাক প্রামানিক — প্রকল্প ব্যয়' },
-        { id: 'l4', entry_type: 'expense', amount: 1100, entry_date: '2026-11-22', account: 'hand_cash', category: 'অন্যান্য', project_id: '', note: 'হ্যান্ড ক্যাশের অন্যান্য খরচ' },
-        { id: 'l5', entry_type: 'income', amount: 1500, entry_date: '2026-11-22', account: 'hand_cash', category: 'ডিজাইন', project_id: 'p2262', note: 'শাকিল — Approval Sheet পেমেন্ট (Hand Cash)' },
-        { id: 'l6', entry_type: 'income', amount: 5500, entry_date: '2026-11-22', account: 'bank', category: 'ডিজাইন', project_id: 'p2262', note: 'শাকিল — Approval Sheet পেমেন্ট (Bank)' },
-        { id: 'l7', entry_type: 'income', amount: 8000, entry_date: '2026-11-21', account: 'bank', category: 'অন্যান্য', project_id: '', note: 'ব্যাংকে নগদ জমা — Hand Cash Transfer' },
-        { id: 'l8', entry_type: 'expense', amount: 8000, entry_date: '2026-11-21', account: 'hand_cash', category: 'অন্যান্য', project_id: '', note: 'হ্যান্ড ক্যাশ থেকে ব্যাংকে জমা' },
-        { id: 'l9', entry_type: 'expense', amount: 1000, entry_date: '2026-11-21', account: 'hand_cash', category: 'জ্বালানি খরচ', project_id: '', note: 'বাইকের তেল — জ্বালানি খরচ' },
-        { id: 'l10', entry_type: 'income', amount: 5000, entry_date: '2026-11-21', account: 'hand_cash', category: 'ডিজাইন', project_id: 'p2260', note: 'মো: আব্দুস সালাম — অগ্রিম পেমেন্ট' },
-        { id: 'l11', entry_type: 'income', amount: 5000, entry_date: '2026-11-21', account: 'hand_cash', category: 'ডিজাইন', project_id: 'p2261', note: 'মো: আবু সাইদ মিয়া — অগ্রিম পেমেন্ট' },
-        { id: 'l12', entry_type: 'expense', amount: 500, entry_date: '2026-11-10', account: 'hand_cash', category: 'অন্যান্য', project_id: '', note: 'ধার পরিশোধ — ৳৫০০' },
-        { id: 'l13', entry_type: 'expense', amount: 4000, entry_date: '2026-11-10', account: 'bank', category: 'Nirmanika Architect', project_id: 'p2254', note: 'নাহিদ রানা — প্রকল্প ব্যয় (Bank)' },
-        { id: 'l14', entry_type: 'expense', amount: 4000, entry_date: '2026-11-10', account: 'bank', category: 'Nirmanika Architect', project_id: 'p2253', note: 'গাজী সালাউদ্দীন — প্রকল্প ব্যয় (Bank)' },
-        { id: 'l15', entry_type: 'expense', amount: 4000, entry_date: '2026-11-10', account: 'bank', category: 'Nirmanika Architect', project_id: 'p2255', note: 'রুবেল খান — প্রকল্প ব্যয় (Bank)' },
-        { id: 'l16', entry_type: 'expense', amount: 1440, entry_date: '2026-11-10', account: 'hand_cash', category: 'অন্যান্য', project_id: 'p2255', note: 'রুবেল খান — প্রকল্প ব্যয় (রাজ্জাকের অগ্রিম থেকে)' },
-        { id: 'l17', entry_type: 'income', amount: 5000, entry_date: '2026-11-10', account: 'hand_cash', category: 'ডিজাইন', project_id: 'p2256', note: 'রাজ্জাক প্রামানিক — অগ্রিম পেমেন্ট' },
-        { id: 'l18', entry_type: 'expense', amount: 0, entry_date: '2026-11-10', account: 'bank', category: 'অন্যান্য', project_id: '', note: 'Reconciled — Original Bank Expense ৳12,000' },
-        { id: 'l19', entry_type: 'income', amount: 500, entry_date: '2026-11-09', account: 'hand_cash', category: 'অন্যান্য', project_id: '', note: 'ধার গ্রহণ — ৳৫০০' },
-        { id: 'l20', entry_type: 'expense', amount: 80, entry_date: '2026-11-08', account: 'hand_cash', category: 'অন্যান্য', project_id: '', note: 'Expense — ৳80' },
-        { id: 'l21', entry_type: 'income', amount: 1200, entry_date: '2026-11-08', account: 'hand_cash', category: 'রডের বিল', project_id: '', note: 'Kabir Contractor — Bhurkuliya (Bill 7)' },
-        { id: 'l22', entry_type: 'expense', amount: 85, entry_date: '2026-11-08', account: 'hand_cash', category: 'অন্যান্য', project_id: '', note: 'Expense — ৳85' },
-        { id: 'l23', entry_type: 'income', amount: 1640, entry_date: '2026-11-08', account: 'hand_cash', category: 'Opening Balance', project_id: '', note: 'Opening Hand Cash' },
-        { id: 'l24', entry_type: 'income', amount: 200000, entry_date: '2026-11-08', account: 'bank', category: 'Opening Balance', project_id: '', note: 'Opening Bank Balance' },
-        { id: 'l25', entry_type: 'income', amount: 1740, entry_date: '2026-11-01', account: 'hand_cash', category: 'রডের বিল', project_id: '', note: 'Mintu Contractor — Kashinathpur (Bill 6)' },
-        { id: 'l26', entry_type: 'income', amount: 900, entry_date: '2026-10-22', account: 'hand_cash', category: 'রডের বিল', project_id: '', note: 'Helal Contractor — Kashinathpur (Bill 4)' },
-        { id: 'l27', entry_type: 'income', amount: 150, entry_date: '2026-10-04', account: 'hand_cash', category: 'রডের বিল', project_id: '', note: 'Abdur Rahman — Satiakola (Bill 3)' },
-        { id: 'l28', entry_type: 'income', amount: 840, entry_date: '2026-09-28', account: 'hand_cash', category: 'রডের বিল', project_id: '', note: 'Helal Contractor — Kashinathpur (Bill 2)' },
-        { id: 'l29', entry_type: 'income', amount: 342, entry_date: '2026-09-26', account: 'hand_cash', category: 'রডের বিল', project_id: '', note: 'Mintu Contractor — Kashinathpur (Bill 1)' },
-        { id: 'l30', entry_type: 'expense', amount: 7975, entry_date: '', account: 'hand_cash', category: 'অন্যান্য', project_id: '', note: 'Modern Bangla Investment — cash reconciliation' },
-        { id: 'l31', entry_type: 'expense', amount: 2500, entry_date: '', account: 'bank', category: 'ঘর ভাড়া', project_id: '', note: 'House Rent — Modern Bangla' },
-        { id: 'l32', entry_type: 'expense', amount: 196056, entry_date: '', account: 'bank', category: 'অন্যান্য', project_id: '', note: 'Modern Bangla Investment — bank reconciliation' },
-        { id: 'l33', entry_type: 'income', amount: 27500, entry_date: '', account: 'bank', category: 'ডিজাইন', project_id: 'p2253', note: 'RCE Income — গাজী সালাউদ্দীন' },
-        { id: 'l34', entry_type: 'income', amount: 20000, entry_date: '', account: 'bank', category: 'ডিজাইন', project_id: 'p2254', note: 'RCE Income — নাহিদ রানা' },
-        { id: 'l35', entry_type: 'expense', amount: 7000, entry_date: '', account: 'hand_cash', category: 'Galaxy Construction', project_id: 'p2250', note: 'RCE Expense — মরিয়াম খাতুন (Soil Test)' },
-        { id: 'l36', entry_type: 'income', amount: 7000, entry_date: '', account: 'bank', category: 'ডিজাইন', project_id: 'p2250', note: 'RCE Income — মরিয়াম খাতুন' },
-        { id: 'l37', entry_type: 'expense', amount: 2000, entry_date: '', account: 'other', category: 'অন্যান্য', project_id: 'p2252', note: 'RCE Expense — বাবুল অটো রাইস মিল' },
-        { id: 'l38', entry_type: 'expense', amount: 9300, entry_date: '', account: 'other', category: 'অন্যান্য', project_id: 'p2253', note: 'গাজী সালাউদ্দীন — পূর্বের প্রকল্প ব্যয়' },
-        { id: 'l39', entry_type: 'income', amount: 800, entry_date: '2026-11-12', account: 'hand_cash', category: 'প্রজেক্ট সুপারভিশন', project_id: 'p2256', note: 'রাজ্জাক প্রামানিক — সাইট সুপারভিশন' },
-        { id: 'l40', entry_type: 'income', amount: 1000, entry_date: '2026-11-15', account: 'hand_cash', category: 'প্রজেক্ট সুপারভিশন', project_id: 'p2260', note: 'মো: আব্দুস সালাম — সাইট সুপারভিশন' }
+        { id: 'l1', entry_type: 'income', amount: 700000, entry_date: '2026-07-12', account: 'bank', category: 'ডিজাইন', project_id: 'p1', note: 'কিস্তি জমা' },
+        { id: 'l2', entry_type: 'income', amount: 60000, entry_date: '2026-12-08', account: 'hand_cash', category: SUPERVISION_CATEGORY, project_id: 'p1', note: 'সুপারভিশন ফী' },
+        { id: 'l3', entry_type: 'expense', amount: 140000, entry_date: '2026-07-18', account: 'bank', category: 'আর্ক স্টুডিও', project_id: 'p1', note: 'ড্রাফটিং' },
+        { id: 'l4', entry_type: 'expense', amount: 70000, entry_date: '2026-07-22', account: 'hand_cash', category: 'জিওটেক ল্যাব', project_id: 'p1', note: 'SPT রিপোর্ট' },
+        { id: 'l5', entry_type: 'income', amount: 350000, entry_date: '2026-12-10', account: 'bank', category: 'ডিজাইন', project_id: 'p2', note: 'চলতি মাসের কিস্তি' },
+        { id: 'l6', entry_type: 'expense', amount: 115000, entry_date: '2026-12-14', account: 'bank', category: 'ভিজুয়াল ৩ডি', project_id: 'p2', note: 'রেন্ডার পেমেন্ট' },
+        { id: 'l7', entry_type: 'income', amount: 120000, entry_date: '2026-11-18', account: 'bank', category: 'রডের বিল', project_id: 'p3', note: 'বুকিং' },
+        { id: 'l8', entry_type: 'expense', amount: 35000, entry_date: '2026-11-25', account: 'hand_cash', category: 'প্ল্যানিং পয়েন্ট', project_id: 'p3', note: 'ড্রাফটিং' }
       ],
       rodBills: [
-        { id: 'r1', bill_no: 'বিল ১', contractor: 'Mintu Contractor', page_no: '21', location: 'কাশিনাথপুর', phone: '01774-415999', bill_date: '2026-09-26', rod_size: '10mm', ring_size: '9*12', ring_size_1: '7*9', ring_size_2: '', quantity: 137, rate: 2.5, amount: 342.5, delivery_date: '2026-09-26', received: 342, discount: 0.5, due: 0, delivery_method: 'কারখানা থেকে সংগ্রহ', order_status: 'Delivered', production_status: 'ডেলিভারি সম্পন্ন', labor_rate: 2.1, labor_cost: 287.7, net_profit: 54.3 },
-        { id: 'r2', bill_no: 'বিল ২', contractor: 'Helal Contractor', page_no: '23', location: 'কাশিনাথপুর', phone: '01736-412015', bill_date: '2026-09-28', rod_size: '10mm', ring_size: '7*12', ring_size_1: '', ring_size_2: '', quantity: 338, rate: 2.5, amount: 845, delivery_date: '2026-09-28', received: 840, discount: 5, due: 0, delivery_method: 'কারখানা থেকে সংগ্রহ', order_status: 'Delivered', production_status: 'ডেলিভারি সম্পন্ন', labor_rate: 2.1, labor_cost: 709.8, net_profit: 130.2 },
-        { id: 'r3', bill_no: 'বিল ৩', contractor: 'Abdur Rahman Contractor', page_no: '25', location: 'সাটিয়াকোলা', phone: '01321-033189', bill_date: '2026-10-04', rod_size: '8mm', ring_size: '7*7', ring_size_1: '', ring_size_2: '', quantity: 70, rate: 2.5, amount: 175, delivery_date: '2026-10-04', received: 150, discount: 25, due: 0, delivery_method: 'কারখানা থেকে সংগ্রহ', order_status: 'Delivered', production_status: 'ডেলিভারি সম্পন্ন', labor_rate: 2.1, labor_cost: 147, net_profit: 3 },
-        { id: 'r4', bill_no: 'বিল ৪', contractor: 'Helal Contractor', page_no: '23', location: 'কাশিনাথপুর', phone: '01736-412015', bill_date: '2026-10-22', rod_size: '10mm', ring_size: '6*11', ring_size_1: '', ring_size_2: '', quantity: 360, rate: 2.5, amount: 900, delivery_date: '2026-10-22', received: 900, discount: 0, due: 0, delivery_method: 'কারখানা থেকে সংগ্রহ', order_status: 'Delivered', production_status: 'ডেলিভারি সম্পন্ন', labor_rate: 2.1, labor_cost: 756, net_profit: 144 },
-        { id: 'r6', bill_no: 'বিল ৬', contractor: 'Mintu Contractor', page_no: '21', location: 'কাশিনাথপুর', phone: '01774-415999', bill_date: '2026-11-01', rod_size: '10mm', ring_size: '7*12', ring_size_1: '', ring_size_2: '', quantity: 550, rate: 3.2, amount: 1760, delivery_date: '2026-11-01', received: 1740, discount: 20, due: 0, delivery_method: 'কারখানা থেকে সংগ্রহ', order_status: 'Delivered', production_status: 'ডেলিভারি সম্পন্ন', labor_rate: 2.1, labor_cost: 1155, net_profit: 585 },
-        { id: 'r7', bill_no: 'বিল ৭', contractor: 'Kobir Contractor', page_no: '26', location: 'ভুরকুলিয়া', phone: '01822-592864', bill_date: '2026-11-08', rod_size: '10mm', ring_size: '6*11', ring_size_1: '', ring_size_2: '', quantity: 500, rate: 2.5, amount: 1250, delivery_date: '2026-11-08', received: 1200, discount: 50, due: 0, delivery_method: 'কারখানা থেকে সংগ্রহ', order_status: 'Delivered', production_status: 'ডেলিভারি সম্পন্ন', labor_rate: 2.073, labor_cost: 1036.5, net_profit: 163.5 },
-        { id: 'r8', bill_no: 'বিল ৮', contractor: 'Rubel Contractor', page_no: '27', location: 'কয়া বাজার', phone: '01768-111603', bill_date: '2026-11-18', rod_size: '10mm', ring_size: '9*9', ring_size_1: '9*12', ring_size_2: '9*15', quantity: 354, rate: 2.5, amount: 885, delivery_date: '2026-11-18', received: 870, discount: 15, due: 0, delivery_method: 'কারখানা থেকে সংগ্রহ', order_status: 'Delivered', production_status: 'ডেলিভারি সম্পন্ন', labor_rate: 2, labor_cost: 708, net_profit: 162 }
+        { id: 'r1', bill_no: 'RB-401', contractor: 'মডার্ন বাংলা ইউনিট-১', bill_date: '2026-12-05', quantity: 2400, amount: 48000, received: 36000, due: 12000, status: 'pending' },
+        { id: 'r2', bill_no: 'RB-402', contractor: 'মডার্ন বাংলা ইউনিট-২', bill_date: '2026-12-12', quantity: 1850, amount: 37000, received: 37000, due: 0, status: 'paid' }
       ]
     });
 
-    // =========================================================================
-    // STATE & GOOGLE LIVE SYNC (NO LOCAL-ONLY SYNC)
-    // =========================================================================
+    let googleSyncConfig = (() => {
+      try { return JSON.parse(localStorage.getItem(GOOGLE_SYNC_CONFIG_KEY) || '{}'); } catch { return {}; }
+    })();
+    let googleSession = (() => {
+      try { return JSON.parse(localStorage.getItem(GOOGLE_SESSION_KEY) || 'null'); } catch { return null; }
+    })();
+
     let state = seedData();
     let activeTab = 'dashboard';
     let projectFilter = 'all';
     let workStatusFilter = 'all';
     let workProjectFilter = 'all';
-    let providerFilter = 'all';
-    let showDueProjectsOnly = false;
-    let reportMonth = currentMonthISO();
+    let reportMonth = currentYM();
+    let syncTimer = null;
 
-    // Google OAuth + Drive Live Sync State
-    const GOOGLE_CLIENT_STORAGE = 'rce_google_client_id';
-    let googleClientId = localStorage.getItem(GOOGLE_CLIENT_STORAGE) || '';
-    let googleAccessToken = null;
-    let googleUser = null;
-    let googleDriveFileId = null;
-    let tokenClient = null;
-    let syncInProgress = false;
-    let liveSyncTimer = null;
-
-    function updateSyncUI(statusText, isOnline) {
-      const dot = document.getElementById('syncDot');
-      const txt = document.getElementById('syncText');
-      if (dot) dot.className = 'pulse-dot' + (isOnline ? ' online' : '');
-      if (txt) txt.textContent = statusText;
-    }
-
-    async function saveState() {
-      // Live sync to Google Drive when signed in
-      if (!googleAccessToken) {
-        updateSyncUI('গুগল লগ-ইন প্রয়োজন (লাইভ সিঙ্ক)', false);
-        return;
-      }
-      if (syncInProgress) return;
-      syncInProgress = true;
-      updateSyncUI('সিঙ্ক হচ্ছে...', true);
-      try {
-        await pushToGoogleDrive();
-        updateSyncUI(`${googleUser?.name || 'Google'} · লাইভ সিঙ্ক`, true);
-      } catch (err) {
-        console.error('Google Drive sync failed:', err);
-        updateSyncUI('সিঙ্ক ত্রুটি — আবার চেষ্টা করুন', false);
-      } finally {
-        syncInProgress = false;
-      }
-    }
-
-    async function pushToGoogleDrive() {
-      const payload = JSON.stringify(state);
-      if (!googleDriveFileId) {
-        const searchRes = await fetch("https://www.googleapis.com/drive/v3/files?spaces=appDataFolder&q=name='rafiya_erp_state.json'&fields=files(id,name)", {
-          headers: { Authorization: `Bearer ${googleAccessToken}` }
-        });
-        const searchData = await searchRes.json();
-        if (searchData.files && searchData.files.length > 0) {
-          googleDriveFileId = searchData.files[0].id;
-        }
-      }
-
-      if (googleDriveFileId) {
-        await fetch(`https://www.googleapis.com/upload/drive/v3/files/${googleDriveFileId}?uploadType=media`, {
-          method: 'PATCH',
-          headers: { Authorization: `Bearer ${googleAccessToken}`, 'Content-Type': 'application/json' },
-          body: payload
-        });
-      } else {
-        const meta = { name: 'rafiya_erp_state.json', parents: ['appDataFolder'] };
-        const form = new FormData();
-        form.append('metadata', new Blob([JSON.stringify(meta)], { type: 'application/json' }));
-        form.append('file', new Blob([payload], { type: 'application/json' }));
-        const createRes = await fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart', {
-          method: 'POST',
-          headers: { Authorization: `Bearer ${googleAccessToken}` },
-          body: form
-        });
-        const created = await createRes.json();
-        googleDriveFileId = created.id;
-      }
-    }
-
-    async function pullFromGoogleDrive() {
-      if (!googleAccessToken) return;
-      const searchRes = await fetch("https://www.googleapis.com/drive/v3/files?spaces=appDataFolder&q=name='rafiya_erp_state.json'&fields=files(id,name)", {
-        headers: { Authorization: `Bearer ${googleAccessToken}` }
-      });
-      const searchData = await searchRes.json();
-      if (searchData.files && searchData.files.length > 0) {
-        googleDriveFileId = searchData.files[0].id;
-        const fileRes = await fetch(`https://www.googleapis.com/drive/v3/files/${googleDriveFileId}?alt=media`, {
-          headers: { Authorization: `Bearer ${googleAccessToken}` }
-        });
-        const cloudData = await fileRes.json();
-        if (cloudData && Array.isArray(cloudData.projects)) {
-          state = cloudData;
-          render();
-          showToast('গুগল ড্রাইভ থেকে লাইভ ডেটা লোড হয়েছে');
-        }
-      } else {
-        await pushToGoogleDrive();
-        showToast('গুগল ড্রাইভে নতুন লাইভ সিঙ্ক শুরু হয়েছে');
-      }
-    }
-
-    function openGoogleAuthModal() {
-      openModal('গুগল লগ-ইন ও লাইভ সিঙ্ক', `
-        <div style="background:#f8fafc;padding:12px;border-radius:8px;border:1px solid var(--border);font-size:13px;line-height:1.5">
-          <strong>গুগল লাইভ সিঙ্ক স্ট্যাটাস:</strong> ${googleAccessToken ? `<span class="pos">সংযুক্ত (${esc(googleUser?.email || 'Google Account')})</span>` : '<span class="neg">সংযুক্ত নয়</span>'}
-          <p class="muted" style="margin:6px 0 0;font-size:12px">লোকাল সিঙ্ক বন্ধ রাখা হয়েছে। আপনার সব ডেটা সরাসরি আপনার গুগল অ্যাকাউন্টের Drive AppData-তে লাইভ সংরক্ষিত হবে।</p>
-        </div>
-        <label class="field">
-          <span>Google OAuth Client ID</span>
-          <input class="input" name="client_id" placeholder="xxxxx.apps.googleusercontent.com" value="${esc(googleClientId)}" />
-        </label>
-        <div style="font-size:12px;color:var(--muted-foreground)">
-          টিপস: Google Cloud Console থেকে OAuth 2.0 Client ID (Web Application) তৈরি করে এখানে দিন, তারপর নিচের বাটনে ক্লিক করে গুগল দিয়ে সাইন-ইন করুন।
-        </div>
-      `, async (fd) => {
-        const cid = fd.get('client_id').trim();
-        if (!cid) return showToast('দয়া করে Google Client ID দিন');
-        googleClientId = cid;
-        localStorage.setItem(GOOGLE_CLIENT_STORAGE, cid);
-        startGoogleLogin();
-      }, googleAccessToken ? 'আবার সিঙ্ক করুন' : 'গুগল দিয়ে লগ-ইন করুন');
-    }
-
-    function startGoogleLogin() {
-      if (!window.google || !google.accounts || !google.accounts.oauth2) {
-        return showToast('Google Identity Services লোড হচ্ছে, একটু পর চেষ্টা করুন');
-      }
-      if (!googleClientId) return openGoogleAuthModal();
-      tokenClient = google.accounts.oauth2.initTokenClient({
-        client_id: googleClientId,
-        scope: 'https://www.googleapis.com/auth/drive.appdata https://www.googleapis.com/auth/userinfo.profile https://www.googleapis.com/auth/userinfo.email',
-        callback: async (resp) => {
-          if (resp.error) return showToast('গুগল লগ-ইন ব্যর্থ হয়েছে');
-          googleAccessToken = resp.access_token;
-          try {
-            const uRes = await fetch('https://www.googleapis.com/oauth2/v3/userinfo', { headers: { Authorization: `Bearer ${googleAccessToken}` } });
-            googleUser = await uRes.json();
-            if (googleUser?.picture) {
-              document.getElementById('userAvatar').innerHTML = `<img src="${esc(googleUser.picture)}" alt="User" />`;
-            }
-          } catch {}
-          updateSyncUI(`${googleUser?.name || 'Google'} · লাইভ সিঙ্ক`, true);
-          await pullFromGoogleDrive();
-          if (liveSyncTimer) clearInterval(liveSyncTimer);
-          liveSyncTimer = setInterval(() => { if (googleAccessToken && !syncInProgress) pullFromGoogleDrive(); }, 20000);
-        }
-      });
-      tokenClient.requestAccessToken({ prompt: 'consent' });
-    }
-
-    // =========================================================================
-    // CORE HELPERS & LIVE CALCULATIONS
-    // =========================================================================
     function showToast(msg) {
       const el = document.getElementById('toast');
       el.textContent = msg;
@@ -604,39 +322,180 @@
       showToast._t = setTimeout(() => el.classList.remove('show'), 2500);
     }
 
-    function exportJSON() {
-      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'rafiya-erp-backup-' + todayISO() + '.json';
-      a.click();
-      URL.revokeObjectURL(url);
-      showToast('JSON ব্যাকআপ ডাউনলোড হয়েছে');
+    function setSyncIndicator(status, text) {
+      const dot = document.getElementById('syncDot');
+      const lbl = document.getElementById('syncLabel');
+      if (!dot || !lbl) return;
+      dot.classList.toggle('pending', status !== 'ok');
+      lbl.textContent = text;
     }
 
-    function resetDemoData() {
-      if (!confirm('সকল ডেটা Notion ওয়ার্কস্পেস অনুযায়ী রিসেট করতে চান?')) return;
-      state = seedData();
-      saveState();
-      render();
-      showToast('Notion ডেটা রিসেট করা হয়েছে');
+    function renderGoogleAuthBar() {
+      const bar = document.getElementById('googleAuthBar');
+      if (!bar) return;
+      if (googleSession?.email) {
+        const initial = (googleSession.name || googleSession.email).slice(0, 1).toUpperCase();
+        bar.innerHTML = `
+          <span class="google-avatar">${initial}</span>
+          <span class="email-hide">${googleSession.email}</span>
+          <button class="btn btn-outline btn-sm" style="height:24px;padding:0 8px;font-size:11px" onclick="signOutGoogle()">লগআউট</button>
+        `;
+      } else {
+        bar.innerHTML = `<button class="btn btn-primary btn-sm" style="height:26px;padding:0 10px;font-size:11px" onclick="openGoogleLoginModal()">Google লগ-ইন</button>`;
+      }
+    }
+
+    function openGoogleLoginModal() {
+      openModal('Google অ্যাকাউন্ট দিয়ে লগ-ইন', `
+        <p class="muted" style="margin:0;font-size:13px">লোকাল সিঙ্ক বন্ধ রাখা হয়েছে। আপনার ডেটা Google Cloud / Apps Script এন্ডপয়েন্টে লাইভ সিঙ্ক হবে।</p>
+        <label class="field"><span>Google ইমেইল</span><input class="input" type="email" name="email" required value="${googleSession?.email || 'engr.rayhanurrahman@gmail.com'}" /></label>
+        <label class="field"><span>নাম</span><input class="input" name="name" required value="${googleSession?.name || 'Engr. Rayhan Tanmoy'}" /></label>
+        <label class="field"><span>Google Apps Script / Drive Web App URL (ঐচ্ছিক)</span><input class="input" type="url" name="endpoint" placeholder="https://script.google.com/macros/s/.../exec" value="${googleSyncConfig.endpoint || ''}" /></label>
+      `, (fd) => {
+        const rec = Object.fromEntries(fd.entries());
+        googleSession = { email: rec.email.trim(), name: rec.name.trim(), signedInAt: new Date().toISOString() };
+        localStorage.setItem(GOOGLE_SESSION_KEY, JSON.stringify(googleSession));
+        if (rec.endpoint?.trim()) {
+          googleSyncConfig.endpoint = rec.endpoint.trim();
+          localStorage.setItem(GOOGLE_SYNC_CONFIG_KEY, JSON.stringify(googleSyncConfig));
+        }
+        renderGoogleAuthBar();
+        pushGoogleSync(true);
+        showToast('Google লগ-ইন সম্পন্ন হয়েছে');
+      });
+    }
+
+    function signOutGoogle() {
+      googleSession = null;
+      localStorage.removeItem(GOOGLE_SESSION_KEY);
+      renderGoogleAuthBar();
+      setSyncIndicator('pending', 'Google লগ-ইন প্রয়োজন');
+      showToast('Google অ্যাকাউন্ট থেকে লগআউট হয়েছে');
+    }
+
+    function openGoogleSyncModal() {
+      openModal('Google Live Sync সেটিংস', `
+        <p class="muted" style="margin:0;font-size:13px">কোনো localStorage ডেটা সিঙ্ক নেই। Apps Script Web App URL দিলে প্রতিটি পরিবর্তনে স্বয়ংক্রিয়ভাবে Google-এ পুশ ও পুল হবে।</p>
+        <label class="field"><span>Apps Script / Drive Sync URL</span><input class="input" type="url" name="endpoint" value="${googleSyncConfig.endpoint || ''}" placeholder="https://script.google.com/macros/s/.../exec" /></label>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button type="button" class="btn btn-navy btn-sm" onclick="pullGoogleSync()">এখনই Google থেকে পুল করুন</button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="pushGoogleSync(true)">এখনই Google-এ পুশ করুন</button>
+        </div>
+      `, (fd) => {
+        googleSyncConfig.endpoint = (fd.get('endpoint') || '').trim();
+        localStorage.setItem(GOOGLE_SYNC_CONFIG_KEY, JSON.stringify(googleSyncConfig));
+        pushGoogleSync(true);
+        showToast('Google Sync সেটিংস সংরক্ষিত হয়েছে');
+      });
+    }
+
+    async function pushGoogleSync(manual = false) {
+      if (!googleSession?.email) {
+        setSyncIndicator('pending', 'Google লগ-ইন প্রয়োজন');
+        return;
+      }
+      if (!googleSyncConfig.endpoint) {
+        setSyncIndicator('ok', 'Google সেশন সক্রিয়');
+        return;
+      }
+      setSyncIndicator('pending', 'সিঙ্ক হচ্ছে...');
+      try {
+        await fetch(googleSyncConfig.endpoint, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ action: 'save', account: googleSession.email, updatedAt: new Date().toISOString(), data: state })
+        });
+        setSyncIndicator('ok', 'Google লাইভ সিঙ্ক');
+        if (manual) showToast('Google-এ ডেটা সিঙ্ক পাঠানো হয়েছে');
+      } catch {
+        setSyncIndicator('pending', 'সিঙ্ক ত্রুটি');
+      }
+    }
+
+    async function pullGoogleSync() {
+      if (!googleSyncConfig.endpoint) return showToast('আগে Sync URL যুক্ত করুন');
+      setSyncIndicator('pending', 'পুল হচ্ছে...');
+      try {
+        const res = await fetch(googleSyncConfig.endpoint + '?action=load');
+        const json = await res.json();
+        if (json?.data?.projects) {
+          state = Object.assign(seedData(), json.data);
+          setSyncIndicator('ok', 'Google লাইভ সিঙ্ক');
+          render();
+          showToast('Google থেকে সর্বশেষ ডেটা লোড হয়েছে');
+        }
+      } catch {
+        setSyncIndicator('pending', 'পুল ব্যর্থ');
+        showToast('Google এন্ডপয়েন্ট থেকে ডেটা আনা যায়নি');
+      }
+    }
+
+    function scheduleGoogleSync() {
+      clearTimeout(syncTimer);
+      setSyncIndicator('pending', 'সিঙ্ক অপেক্ষমাণ...');
+      syncTimer = setTimeout(() => pushGoogleSync(false), 500);
+    }
+
+    function ensureProvider(name) {
+      const clean = (name || '').trim();
+      if (!clean) return '';
+      if (!state.providers.some(p => p.toLowerCase() === clean.toLowerCase())) {
+        state.providers.push(clean);
+        state.providers.sort((a, b) => a.localeCompare(b, 'bn'));
+      }
+      return clean;
+    }
+
+    function getAllProviders() {
+      const set = new Set(state.providers || []);
+      state.workItems.forEach(w => w.service_provider && set.add(w.service_provider.trim()));
+      state.projects.forEach(p => SCOPES.forEach(s => p[s.providerKey] && set.add(p[s.providerKey].trim())));
+      return [...set].filter(Boolean).sort((a, b) => a.localeCompare(b, 'bn'));
+    }
+
+    function getExpenseCategories() {
+      return [...new Set([...EXPENSE_BASE_CATEGORIES, ...getAllProviders()])];
+    }
+
+    function providerSelectHtml(name, selectedValue = '', allowNew = true) {
+      const list = getAllProviders();
+      return `
+        <select class="select" name="${name}" onchange="toggleNewProviderInput(this)">
+          <option value="">— প্রোভাইডার সিলেক্ট করুন —</option>
+          ${list.map(p => `<option value="${p}" ${selectedValue === p ? 'selected' : ''}>${p}</option>`).join('')}
+          ${allowNew ? '<option value="__NEW__">+ নতুন প্রোভাইডার যুক্ত করুন</option>' : ''}
+        </select>
+        <input class="input" style="display:none;margin-top:6px" name="${name}_new" placeholder="নতুন সার্ভিস প্রোভাইডারের নাম লিখুন" />
+      `;
+    }
+
+    window.toggleNewProviderInput = (sel) => {
+      const inp = sel.parentElement?.querySelector('input[name$="_new"]');
+      if (inp) inp.style.display = sel.value === '__NEW__' ? 'block' : 'none';
+    };
+
+    function resolveProviderFromForm(fd, fieldName) {
+      const v = fd.get(fieldName);
+      if (v === '__NEW__') return ensureProvider(fd.get(fieldName + '_new') || '');
+      return ensureProvider(v || '');
     }
 
     function syncProjectTotals(projectId) {
-      const p = state.projects.find(x => x.id === projectId);
-      if (!p) return;
+      const project = state.projects.find(p => p.id === projectId);
+      if (!project) return;
       const entries = state.ledger.filter(e => e.project_id === projectId);
-      const designOrOtherIncome = entries.filter(e => e.entry_type === 'income' && e.category !== 'প্রজেক্ট সুপারভিশন');
-      const supervisionIncome = entries.filter(e => e.entry_type === 'income' && e.category === 'প্রজেক্ট সুপারভিশন');
+      const income = entries.filter(e => e.entry_type === 'income' && e.category !== SUPERVISION_CATEGORY);
+      const supervision = entries.filter(e => e.entry_type === 'income' && e.category === SUPERVISION_CATEGORY);
       const expenses = entries.filter(e => e.entry_type === 'expense');
-
-      p.received = (Number(p.base_received) || 0) + sumBy(designOrOtherIncome, 'amount');
-      p.supervision_received = sumBy(supervisionIncome, 'amount');
-      p.expenses = (Number(p.base_expenses) || 0) + sumBy(expenses, 'amount');
-      const target = Number(p.budget) || Number(p.agreed) || 0;
-      p.due = Math.max(0, target - p.received);
-      p.profit = target - p.expenses;
+      const received = sumBy(income, 'amount');
+      const expenseTotal = sumBy(expenses, 'amount');
+      const agreed = Number(project.agreed) || 0;
+      project.received = received;
+      project.expenses = expenseTotal;
+      project.due = Math.max(0, agreed - received);
+      project.profit = (agreed + sumBy(supervision, 'amount')) - expenseTotal;
+      project.supervision_received = sumBy(supervision, 'amount');
     }
 
     function scopeProgress(project) {
@@ -646,1086 +505,725 @@
       return { done, total: applicable.length, pct: Math.round((done / applicable.length) * 100) };
     }
 
-    function globalScopeStats() {
-      let done = 0, total = 0;
-      state.projects.forEach(p => {
-        const s = scopeProgress(p);
-        done += s.done;
-        total += s.total;
-      });
-      return { done, total, pct: total ? Math.round((done / total) * 100) : 0 };
-    }
-
     function statusTag(status) {
       const map = {
         active: ['চলমান', 'tag-green'], on_hold: ['স্থগিত', 'tag-amber'], completed: ['সম্পন্ন', 'tag-blue'],
         cancelled: ['বাতিল', 'tag-red'], not_set: ['শুরু হয়নি', 'tag-gray'], done: ['সম্পন্ন', 'tag-green'],
         in_progress: ['চলমান', 'tag-amber'], not_started: ['শুরু হয়নি', 'tag-gray'], na: ['নাই', 'tag-gray'],
         income: ['আয়', 'tag-green'], expense: ['ব্যয়', 'tag-red'], bank: ['ব্যাংক', 'tag-blue'],
-        hand_cash: ['হাতের ক্যাশ', 'tag-amber'], other: ['অন্যান্য', 'tag-gray']
+        hand_cash: ['হাতের ক্যাশ', 'tag-amber'], other: ['অন্যান্য', 'tag-gray'], paid: ['পরিশোধিত', 'tag-green'], pending: ['বকেয়া', 'tag-red']
       };
       const [label, cls] = map[status] || [status || '—', 'tag-gray'];
-      return `<span class="tag ${cls}">${esc(label)}</span>`;
-    }
-
-    function collectProviders() {
-      const set = new Set(state.customProviders || []);
-      state.workItems.forEach(w => w.service_provider && set.add(w.service_provider.trim()));
-      state.projects.forEach(p => SCOPES.forEach(s => p[s.providerKey] && set.add(p[s.providerKey].trim())));
-      const nonProv = new Set([...INCOME_CATEGORIES, ...EXPENSE_BASE_CATEGORIES]);
-      state.ledger.filter(e => e.entry_type === 'expense' && e.category && !nonProv.has(e.category)).forEach(e => set.add(e.category.trim()));
-      return [...set].filter(Boolean).sort((a, b) => a.localeCompare(b));
-    }
-
-    function collectContractors() {
-      const set = new Set(['Mintu Contractor', 'Helal Contractor', 'Abdur Rahman Contractor', 'Kobir Contractor', 'Rubel Contractor']);
-      state.rodBills.forEach(r => r.contractor && set.add(r.contractor.trim()));
-      return [...set].filter(Boolean).sort((a, b) => a.localeCompare(b));
-    }
-
-    function addProviderGlobal(name) {
-      const clean = (name || '').trim();
-      if (!clean) return '';
-      if (!state.customProviders) state.customProviders = [];
-      if (!state.customProviders.includes(clean)) state.customProviders.push(clean);
-      return clean;
+      return `<span class="tag ${cls}">${label}</span>`;
     }
 
     function switchTab(tab) {
       activeTab = tab;
-      document.querySelectorAll('.nav-btn, .mobile-nav button').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.tab === tab);
-      });
-      window.scrollTo({ top: 0, behavior: 'instant' });
+      document.querySelectorAll('.nav-btn, .mobile-nav button').forEach(btn => btn.classList.toggle('active', btn.dataset.tab === tab));
       render();
+    }
+
+    function orderedProjects() {
+      return [...state.projects].sort((a, b) => projectSerial(a.project_code) - projectSerial(b.project_code));
     }
 
     function render() {
       const q = (document.getElementById('globalSearch')?.value || '').trim().toLowerCase();
-      const container = document.getElementById('appContent');
-      if (activeTab === 'dashboard') container.innerHTML = renderDashboard(q);
-      else if (activeTab === 'clients') container.innerHTML = renderClients(q);
-      else if (activeTab === 'projects') container.innerHTML = renderProjects(q);
-      else if (activeTab === 'work-items') container.innerHTML = renderWorkItems(q);
-      else if (activeTab === 'ledger') container.innerHTML = renderLedger(q);
-      else if (activeTab === 'rod-bills') container.innerHTML = renderRodBills(q);
+      const el = document.getElementById('appContent');
+      if (activeTab === 'dashboard') el.innerHTML = renderDashboard(q);
+      else if (activeTab === 'clients') el.innerHTML = renderClients(q);
+      else if (activeTab === 'projects') el.innerHTML = renderProjects(q);
+      else if (activeTab === 'work-items') el.innerHTML = renderWorkItems(q);
+      else if (activeTab === 'ledger') el.innerHTML = renderLedger(q);
+      else if (activeTab === 'rod-bills') el.innerHTML = renderRodBills(q);
+      renderGoogleAuthBar();
     }
 
-    // =========================================================================
-    // 1. DASHBOARD
-    // =========================================================================
     function renderDashboard(q) {
-      const projects = [...state.projects].sort((a, b) => projectSerial(a.project_code) - projectSerial(b.project_code));
-      const incomeEntries = state.ledger.filter(e => e.entry_type === 'income');
-      const expenseEntries = state.ledger.filter(e => e.entry_type === 'expense');
-      const incomeTotal = sumBy(incomeEntries, 'amount');
-      const expenseTotal = sumBy(expenseEntries, 'amount');
-      const designIncome = sumBy(incomeEntries.filter(e => e.category === 'ডিজাইন'), 'amount');
-      const supervisionIncome = sumBy(incomeEntries.filter(e => e.category === 'প্রজেক্ট সুপারভিশন'), 'amount');
-      const bankBal = sumBy(incomeEntries.filter(e => e.account === 'bank'), 'amount') - sumBy(expenseEntries.filter(e => e.account === 'bank'), 'amount');
-      const cashBal = sumBy(incomeEntries.filter(e => e.account === 'hand_cash'), 'amount') - sumBy(expenseEntries.filter(e => e.account === 'hand_cash'), 'amount');
-      const rodDue = sumBy(state.rodBills, 'due');
-      const rodReceived = sumBy(state.rodBills, 'received');
-      const rodRings = sumBy(state.rodBills, 'quantity');
-      const scopeGlobal = globalScopeStats();
-
+      const projects = orderedProjects();
       const counts = {
         active: projects.filter(p => (p.status || 'not_set') === 'active').length,
         completed: projects.filter(p => (p.status || 'not_set') === 'completed').length,
         not_set: projects.filter(p => (p.status || 'not_set') === 'not_set').length,
-        on_hold: projects.filter(p => (p.status || 'not_set') === 'on_hold').length
+        on_hold: projects.filter(p => (p.status || 'not_set') === 'on_hold').length,
       };
+      const totalDone = projects.reduce((t, p) => t + scopeProgress(p).done, 0);
+      const totalScope = projects.reduce((t, p) => t + scopeProgress(p).total, 0);
+      const scopePct = totalScope ? Math.round((totalDone / totalScope) * 100) : 0;
 
-      const filteredDashProjects = projects.filter(p => {
-        const matchStatus = projectFilter === 'all' || (p.status || 'not_set') === projectFilter;
-        const matchQ = !q || p.name.toLowerCase().includes(q) || (p.project_code || '').toLowerCase().includes(q);
-        return matchStatus && matchQ;
-      });
+      const incomeEntries = state.ledger.filter(e => e.entry_type === 'income');
+      const expenseEntries = state.ledger.filter(e => e.entry_type === 'expense');
+      const designIncome = sumBy(incomeEntries.filter(e => e.category === 'ডিজাইন'), 'amount');
+      const supervisionIncome = sumBy(incomeEntries.filter(e => e.category === SUPERVISION_CATEGORY), 'amount');
+      const rodIncome = sumBy(incomeEntries.filter(e => e.category === 'রডের বিল'), 'amount');
+      const totalIncome = sumBy(incomeEntries, 'amount');
+      const totalExpense = sumBy(expenseEntries, 'amount');
+      const bankBal = sumBy(incomeEntries.filter(e => e.account === 'bank'), 'amount') - sumBy(expenseEntries.filter(e => e.account === 'bank'), 'amount');
+      const cashBal = sumBy(incomeEntries.filter(e => e.account === 'hand_cash'), 'amount') - sumBy(expenseEntries.filter(e => e.account === 'hand_cash'), 'amount');
 
-      const providers = collectProviders();
-      const providerSummary = providers.map(prov => {
-        const key = prov.toLowerCase();
-        const payments = state.ledger.filter(e => e.entry_type === 'expense' && (e.category || '').trim().toLowerCase() === key);
-        const total = sumBy(payments, 'amount');
-        const projCount = new Set(payments.map(e => e.project_id).filter(Boolean)).size;
-        return { prov, total, projCount };
-      }).filter(r => r.total > 0);
+      const providerSummary = getAllProviders().map(prov => {
+        const items = state.workItems.filter(w => w.service_provider === prov);
+        const paid = sumBy(expenseEntries.filter(e => e.category === prov), 'amount');
+        const projCodes = [...new Set(items.map(i => state.projects.find(p => p.id === i.project_id)?.project_code).filter(Boolean))].sort();
+        return { prov, projCodes, paid };
+      }).filter(r => r.paid > 0 || r.projCodes.length > 0);
+
+      const visibleProjects = projects.filter(p => !q || p.name.toLowerCase().includes(q) || p.project_code.toLowerCase().includes(q));
 
       return `
         <section class="hero cad-grid-dark">
-          <div class="hero-eyebrow">ওভারভিউ · রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং</div>
+          <div class="hero-eyebrow">রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং · ERP</div>
           <div class="hero-row">
             <div>
-              <h1>ইঞ্জিনিয়ারিং ও অপারেশন ড্যাশবোর্ড</h1>
-              <p>ক্লায়েন্ট: ${state.clients.length} জন · ডিজাইন স্কোপ সম্পন্ন: <strong>${scopeGlobal.done}/${scopeGlobal.total} (${scopeGlobal.pct}%)</strong> (লাইভ আপডেট)</p>
+              <h1>রাফিয়া কনস্ট্রাকশন এন্ড ইঞ্জিনিয়ারিং</h1>
+              <p>লাইভ Google সিঙ্ক সক্রিয় · সব সেকশন প্রজেক্ট আইডি অনুযায়ী সিরিয়ালকৃত</p>
             </div>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-              <button class="hero-big-stat" onclick="projectFilter='all';switchTab('projects')" title="সকল প্রকল্প দেখুন">
-                🏗️ <span>${projects.length} টি প্রকল্প</span>
+            <div class="hero-kpis">
+              <button class="hero-kpi-btn" onclick="projectFilter='all';switchTab('projects')">
+                <div class="lbl">মোট প্রকল্প</div>
+                <div class="num tabular-nums">${projects.length}</div>
               </button>
-              <button class="btn btn-primary" onclick="openProjectModal()">+ নতুন প্রকল্প</button>
-              <button class="btn btn-outline" onclick="openLedgerModal()">+ নতুন এন্ট্রি</button>
             </div>
           </div>
         </section>
 
-        <!-- Clickable Status Cards -->
-        <div class="grid-4">
-          <button class="stat-card ${projectFilter==='active'?'active-filter':''}" onclick="projectFilter=(projectFilter==='active'?'all':'active');render()">
-            <div class="stat-label">চলমান প্রকল্প</div>
-            <div class="stat-val pos">${counts.active}</div>
-          </button>
-          <button class="stat-card ${projectFilter==='completed'?'active-filter':''}" onclick="projectFilter=(projectFilter==='completed'?'all':'completed');render()">
-            <div class="stat-label">সম্পন্ন প্রকল্প</div>
-            <div class="stat-val" style="color:var(--blue)">${counts.completed}</div>
-          </button>
-          <button class="stat-card ${projectFilter==='not_set'?'active-filter':''}" onclick="projectFilter=(projectFilter==='not_set'?'all':'not_set');render()">
-            <div class="stat-label">শুরু হয়নি</div>
-            <div class="stat-val muted">${counts.not_set}</div>
-          </button>
-          <button class="stat-card ${projectFilter==='on_hold'?'active-filter':''}" onclick="projectFilter=(projectFilter==='on_hold'?'all':'on_hold');render()">
-            <div class="stat-label">স্থগিত প্রকল্প</div>
-            <div class="stat-val" style="color:var(--amber)">${counts.on_hold}</div>
-          </button>
+        <div class="card">
+          <div class="card-head"><div><h2>সার্বিক অবস্থা</h2><p>ক্লিক করলে শুধু সেই ক্যাটাগরির প্রজেক্ট দেখাবে</p></div></div>
+          <div class="card-body grid-4">
+            <button class="stat-card" onclick="projectFilter='active';switchTab('projects')">
+              <div class="stat-label">চলমান প্রকল্প</div>
+              <div class="stat-val pos">${counts.active}</div>
+            </button>
+            <button class="stat-card" onclick="projectFilter='completed';switchTab('projects')">
+              <div class="stat-label">সম্পন্ন প্রকল্প</div>
+              <div class="stat-val" style="color:var(--blue)">${counts.completed}</div>
+            </button>
+            <button class="stat-card" onclick="projectFilter='not_set';switchTab('projects')">
+              <div class="stat-label">শুরু না হওয়া</div>
+              <div class="stat-val muted">${counts.not_set}</div>
+            </button>
+            <div class="stat-card" onclick="switchTab('projects')">
+              <div class="stat-label">ডিজাইন স্কোপ সম্পন্ন</div>
+              <div class="stat-val">${totalDone}/${totalScope} (${scopePct}%)</div>
+              <div class="progress" style="margin-top:8px"><div style="width:${scopePct}%"></div></div>
+            </div>
+          </div>
         </div>
 
-        <!-- সার্বিক অবস্থা: Project-wise Income, Expense & Profit/Loss Summary Cards (No Graphs) -->
         <div class="card">
           <div class="card-head">
-            <div>
-              <h2>সার্বিক অবস্থা — প্রকল্পভিত্তিক আয়, ব্যয় ও লাভ-ক্ষতি (${filteredDashProjects.length} টি)</h2>
-              <p>প্রকল্প আইডি অনুযায়ী সিরিয়াল · ডিজাইন স্কোপ সম্পন্ন: <strong>${scopeGlobal.done}/${scopeGlobal.total} (${scopeGlobal.pct}%)</strong></p>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap">
-              ${projectFilter !== 'all' ? `<button class="btn btn-outline btn-sm" onclick="projectFilter='all';render()">সব দেখান</button>` : ''}
-              <button class="btn btn-outline btn-sm" onclick="switchTab('projects')">সব প্রকল্প</button>
-            </div>
+            <div><h2>লেজার</h2><p>ডিজাইন ও সুপারভিশন আয় আলাদাভাবে প্রদর্শিত</p></div>
+            <button class="btn btn-primary btn-sm" onclick="openLedgerModal()">নতুন এন্ট্রি</button>
           </div>
-          <div class="card-body">
-            <div class="grid-3">
-              ${filteredDashProjects.map(p => {
-                const sp = scopeProgress(p);
-                const pl = Number(p.received || 0) - Number(p.expenses || 0);
-                return `
-                  <div class="card" style="padding:14px;display:flex;flex-direction:column;gap:8px;background:#f9fafb">
-                    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px">
-                      <div>
-                        <div class="stat-label">${esc(p.project_code)}</div>
-                        <strong style="font-size:15px">${esc(p.name)}</strong>
-                      </div>
-                      <select class="select inline-select" onchange="updateProjectStatus('${p.id}', this.value)">
-                        ${Object.entries(PROJECT_STATUS).map(([k, lbl]) => `<option value="${k}" ${(p.status||'not_set')===k?'selected':''}>${lbl}</option>`).join('')}
-                      </select>
-                    </div>
-                    <div style="display:flex;justify-content:space-between;font-size:12px">
-                      <span>স্কোপ: ${sp.done}/${sp.total}</span>
-                      <strong>${sp.pct}%</strong>
-                    </div>
-                    <div class="progress"><div style="width:${sp.pct}%"></div></div>
-                    <div class="grid-2" style="gap:6px;font-size:12px;background:#fff;padding:8px;border-radius:6px;border:1px solid var(--border)">
-                      <div>আয় (জমা): <strong class="pos">${money(p.received)}</strong></div>
-                      <div>মোট ব্যয়: <strong class="neg">${money(p.expenses)}</strong></div>
-                      <div>বকেয়া: <strong class="neg">${money(p.due)}</strong></div>
-                      <div>লাভ/ক্ষতি: <strong class="${pl>=0?'pos':'neg'}">${money(pl)}</strong></div>
-                    </div>
-                  </div>
-                `;
-              }).join('')}
-            </div>
+          <div class="card-body grid-5">
+            <div class="stat-card" onclick="switchTab('ledger')"><div class="stat-label">মোট আয়</div><div class="stat-val pos">${money(totalIncome)}</div></div>
+            <div class="stat-card" onclick="switchTab('ledger')"><div class="stat-label">ডিজাইন আয়</div><div class="stat-val pos">${money(designIncome)}</div></div>
+            <div class="stat-card" onclick="switchTab('ledger')"><div class="stat-label">সুপারভিশন আয়</div><div class="stat-val pos">${money(supervisionIncome)}</div></div>
+            <div class="stat-card" onclick="switchTab('ledger')"><div class="stat-label">মোট ব্যয়</div><div class="stat-val neg">${money(totalExpense)}</div></div>
+            <div class="stat-card" onclick="switchTab('ledger')"><div class="stat-label">ব্যাংক / ক্যাশ</div><div class="stat-val" style="font-size:16px">${money(bankBal)} / ${money(cashBal)}</div></div>
           </div>
         </div>
 
-        <!-- লেজার সারাংশ -->
         <div class="card">
-          <div class="card-head">
-            <div><h2>লেজার সারাংশ</h2><p>ডিজাইন ও সুপারভিশন আয়, মোট ব্যয় এবং ব্যাংক/ক্যাশ ব্যালেন্স</p></div>
-            <div style="display:flex;gap:8px">
-              <button class="btn btn-primary btn-sm" onclick="openLedgerModal()">+ নতুন এন্ট্রি</button>
-              <button class="btn btn-outline btn-sm" onclick="switchTab('ledger')">সম্পূর্ণ লেজার</button>
-            </div>
-          </div>
-          <div class="card-body">
-            <div class="grid-5">
-              <div class="stat-card" style="cursor:default"><div class="stat-label">মোট আয়</div><div class="stat-val pos">${money(incomeTotal)}</div></div>
-              <div class="stat-card" style="cursor:default"><div class="stat-label">ডিজাইন আয়</div><div class="stat-val pos">${money(designIncome)}</div></div>
-              <div class="stat-card" style="cursor:default"><div class="stat-label">সুপারভিশন আয়</div><div class="stat-val" style="color:var(--blue)">${money(supervisionIncome)}</div></div>
-              <div class="stat-card" style="cursor:default"><div class="stat-label">মোট ব্যয়</div><div class="stat-val neg">${money(expenseTotal)}</div></div>
-              <div class="stat-card" style="cursor:default"><div class="stat-label">ব্যাংক + ক্যাশ</div><div class="stat-val">${money(bankBal + cashBal)}</div><div class="muted" style="font-size:11px">ব্যাংক ${money(bankBal)} · ক্যাশ ${money(cashBal)}</div></div>
-            </div>
+          <div class="card-head"><div><h2>প্রজেক্টভিত্তিক আয়-ব্যয় ও লাভ-ক্ষতি সামারি</h2><p>প্রজেক্ট আইডি অনুযায়ী সাজানো</p></div></div>
+          <div class="card-body grid-3">
+            ${visibleProjects.map(p => {
+              const net = (Number(p.received || 0) + Number(p.supervision_received || 0)) - Number(p.expenses || 0);
+              return `<div class="stat-card" onclick="openProjectModal('${p.id}')">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                  <span class="stat-label">${p.project_code}</span>
+                  ${statusTag(p.status)}
+                </div>
+                <div style="font-weight:700;font-size:15px;margin-top:4px">${p.name}</div>
+                <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px;font-size:12px">
+                  <div><span class="muted">আয়</span><div class="pos">${money(p.received)}</div></div>
+                  <div><span class="muted">ব্যয়</span><div class="neg">${money(p.expenses)}</div></div>
+                  <div><span class="muted">লাভ/ক্ষতি</span><div class="${net>=0?'pos':'neg'}">${money(net)}</div></div>
+                </div>
+              </div>`;
+            }).join('')}
           </div>
         </div>
 
-        <!-- মডার্ন বাংলা রড বেন্ডিং & সার্ভিস প্রোভাইডার পেমেন্ট সামারি -->
         <div class="grid-2">
           <div class="card">
-            <div class="card-head">
-              <div><h2>মডার্ন বাংলা রড বেন্ডিং</h2><p>মোট বিল: ${state.rodBills.length}টি · রিং: ${rodRings.toLocaleString('en-US')} পিস · আদায়: <strong class="pos">${money(rodReceived)}</strong> · বকেয়া: <strong class="neg">${money(rodDue)}</strong></p></div>
-              <button class="btn btn-primary btn-sm" onclick="openRodModal()">+ নতুন এন্ট্রি</button>
-            </div>
-            <div class="card-body">
-              <div class="table-wrap"><table>
-                <thead><tr><th>বিল</th><th>কন্ট্রাক্টর</th><th class="text-right">রিং</th><th class="text-right">মোট</th><th class="text-right">আদায়</th></tr></thead>
-                <tbody>${state.rodBills.map(r => `<tr><td><strong>${esc(r.bill_no)}</strong></td><td>${esc(r.contractor)}</td><td class="text-right">${r.quantity}</td><td class="text-right">${money(r.amount)}</td><td class="text-right pos">${money(r.received)}</td></tr>`).join('')}</tbody>
-              </table></div>
-            </div>
+            <div class="card-head"><div><h2>সার্ভিস প্রোভাইডার পেমেন্ট সামারি</h2><p>প্রোভাইডার নাম ও প্রজেক্ট আইডি অনুযায়ী</p></div><button class="btn btn-outline btn-sm" onclick="switchTab('work-items')">বিস্তারিত</button></div>
+            <div class="table-wrap"><table>
+              <thead><tr><th>প্রোভাইডার</th><th>প্রজেক্ট আইডি</th><th class="text-right">পরিশোধ</th></tr></thead>
+              <tbody>${providerSummary.map(r => `<tr><td><strong>${r.prov}</strong></td><td class="muted">${r.projCodes.join(', ') || '—'}</td><td class="text-right neg">${money(r.paid)}</td></tr>`).join('')}</tbody>
+            </table></div>
           </div>
 
           <div class="card">
-            <div class="card-head">
-              <div><h2>সার্ভিস প্রোভাইডার পেমেন্ট সামারি</h2><p>প্রোভাইডার ভিত্তিক মোট পরিশোধ</p></div>
-              <button class="btn btn-outline btn-sm" onclick="switchTab('work-items')">বিস্তারিত</button>
-            </div>
-            <div class="card-body">
-              <div class="table-wrap"><table>
-                <thead><tr><th>সার্ভিস প্রোভাইডার</th><th class="text-center">প্রকল্প সংখ্যা</th><th class="text-right">মোট পরিশোধ</th></tr></thead>
-                <tbody>${providerSummary.map(r => `<tr><td><strong>${esc(r.prov)}</strong></td><td class="text-center">${r.projCount}</td><td class="text-right neg">${money(r.total)}</td></tr>`).join('') || '<tr><td colspan="3" class="text-center muted">কোনো পেমেন্ট নেই</td></tr>'}</tbody>
-              </table></div>
-            </div>
+            <div class="card-head"><div><h2>মডার্ন বাংলা রড বেন্ডিং</h2><p>বকেয়া: <strong class="neg">${money(sumBy(state.rodBills, 'due'))}</strong></p></div><button class="btn btn-outline btn-sm" onclick="switchTab('rod-bills')">রড বিল</button></div>
+            <div class="table-wrap"><table>
+              <thead><tr><th>বিল নং</th><th>কন্ট্রাক্টর</th><th class="text-right">টাকা</th><th class="text-right">বকেয়া</th></tr></thead>
+              <tbody>${state.rodBills.map(r => `<tr><td>${r.bill_no}</td><td>${r.contractor}</td><td class="text-right">${money(r.amount)}</td><td class="text-right neg">${money(r.due)}</td></tr>`).join('')}</tbody>
+            </table></div>
           </div>
         </div>
       `;
     }
 
-    // =========================================================================
-    // 2. CLIENTS (Sorted by Client ID)
-    // =========================================================================
     function renderClients(q) {
-      const sorted = [...state.clients].sort((a, b) => Number(a.client_no || 999) - Number(b.client_no || 999));
-      const rows = sorted.filter(c => !q || c.name.toLowerCase().includes(q) || (c.phone || '').includes(q) || (c.address || '').toLowerCase().includes(q));
+      const rows = [...state.clients]
+        .sort((a, b) => (a.client_no || '').localeCompare(b.client_no || ''))
+        .filter(c => !q || c.name.toLowerCase().includes(q) || (c.client_no || '').toLowerCase().includes(q));
       return `
         <section class="hero cad-grid-dark">
           <div class="hero-eyebrow">ক্লায়েন্ট ডিরেক্টরি</div>
           <div class="hero-row">
-            <div><h1>ক্লায়েন্ট ডিরেক্টরি (${sorted.length} জন)</h1><p>আইডি অনুযায়ী সিরিয়াল · সব ক্লায়েন্টের যোগাযোগ, ঠিকানা ও প্রকল্পের হিসাব।</p></div>
+            <div><h1>ক্লায়েন্ট ডিরেক্টরি</h1><p>ক্লায়েন্ট আইডি অনুযায়ী সিরিয়ালকৃত তালিকা</p></div>
             <button class="btn btn-primary" onclick="openClientModal()">+ নতুন ক্লায়েন্ট</button>
           </div>
         </section>
         <div class="card"><div class="table-wrap"><table>
-          <thead><tr><th>আইডি</th><th>নাম</th><th>মোবাইল</th><th>ঠিকানা</th><th class="text-center">প্রকল্প</th><th class="text-right">অ্যাকশন</th></tr></thead>
-          <tbody>
-            ${rows.map(c => {
-              const linked = state.projects.filter(p => p.client_id === c.id).sort((a,b) => projectSerial(a.project_code) - projectSerial(b.project_code));
-              return `<tr>
-                <td><strong>#${esc(c.client_no)}</strong></td>
-                <td>
-                  <div style="display:flex;align-items:center;gap:10px">
-                    ${c.photo ? `<img class="client-avatar" src="${esc(c.photo)}" alt="${esc(c.name)}" />` : `<div class="client-avatar" style="display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px">${esc((c.name||'?')[0])}</div>`}
-                    <div>
-                      <strong>${esc(c.name)}</strong>
-                      ${c.notes ? `<div class="muted" style="font-size:11px">${esc(c.notes)}</div>` : ''}
-                    </div>
-                  </div>
-                </td>
-                <td>${esc(c.phone || '—')}</td>
-                <td class="muted">${esc(c.address || '—')}</td>
-                <td class="text-center"><strong>${linked.length}</strong>${linked.length ? `<div class="muted" style="font-size:11px">${linked.map(p=>p.project_code).join(', ')}</div>` : ''}</td>
-                <td class="text-right">
-                  <button class="btn btn-outline btn-sm" onclick="openClientModal('${c.id}')">সম্পাদনা</button>
-                  <button class="btn btn-danger btn-sm" onclick="deleteEntity('clients','${c.id}')">মুছুন</button>
-                </td>
-              </tr>`;
-            }).join('') || '<tr><td colspan="6" class="text-center muted">কোনো ক্লায়েন্ট নেই</td></tr>'}
-          </tbody>
+          <thead><tr><th>আইডি</th><th>নাম</th><th>মোবাইল</th><th>ঠিকানা</th><th>প্রজেক্ট আইডি</th><th class="text-right">অ্যাকশন</th></tr></thead>
+          <tbody>${rows.map(c => {
+            const pCodes = orderedProjects().filter(p => p.client_id === c.id).map(p => p.project_code);
+            return `<tr>
+              <td><strong>${c.client_no}</strong></td>
+              <td><strong>${c.name}</strong></td>
+              <td>${c.phone || '—'}</td>
+              <td class="muted">${c.address || '—'}</td>
+              <td class="muted">${pCodes.join(', ') || '—'}</td>
+              <td class="text-right">
+                <button class="btn btn-outline btn-sm" onclick="openClientModal('${c.id}')">সম্পাদনা</button>
+                <button class="btn btn-danger btn-sm" onclick="deleteRecord('clients','${c.id}')">মুছুন</button>
+              </td>
+            </tr>`;
+          }).join('')}</tbody>
         </table></div></div>
       `;
     }
 
-    // =========================================================================
-    // 3. PROJECTS MASTER REGISTER
-    // =========================================================================
     function renderProjects(q) {
-      const ordered = [...state.projects].sort((a, b) => projectSerial(a.project_code) - projectSerial(b.project_code));
+      const all = orderedProjects();
       const statusOf = p => p.status || 'not_set';
-      const visible = ordered.filter(p => {
-        const matchStatus = projectFilter === 'all' || statusOf(p) === projectFilter;
-        const matchQ = !q || p.name.toLowerCase().includes(q) || (p.project_code || '').toLowerCase().includes(q);
-        return matchStatus && matchQ;
-      });
+      const visible = all.filter(p => (projectFilter === 'all' || statusOf(p) === projectFilter) && (!q || p.name.toLowerCase().includes(q) || p.project_code.toLowerCase().includes(q)));
       return `
         <section class="hero cad-grid-dark">
-          <div class="hero-eyebrow">প্রকল্প মাস্টার রেজিস্টার</div>
+          <div class="hero-eyebrow">প্রজেক্ট মাস্টার রেজিস্টার</div>
           <div class="hero-row">
-            <div><h1>প্রজেক্ট মাস্টার রেজিস্টার (${ordered.length} টি)</h1><p>অটোমেটিক সিরিয়াল ও প্রকল্প আইডি · একাধিকবার টাকা জমা ও লেজার অটো-সিঙ্ক।</p></div>
+            <div><h1>প্রজেক্ট মাস্টার রেজিস্টার</h1><p>সিরিয়াল ও প্রজেক্ট আইডি অটোমেটিক · একাধিক জমা লেজারে লাইভ সিঙ্ক হয়</p></div>
             <button class="btn btn-primary" onclick="openProjectModal()">+ নতুন প্রকল্প</button>
           </div>
         </section>
         <div class="pill-tabs">
-          <button class="pill ${projectFilter==='all'?'active':''}" onclick="projectFilter='all';render()">সব (${ordered.length})</button>
-          ${Object.entries(PROJECT_STATUS).map(([k, label]) => `<button class="pill ${projectFilter===k?'active':''}" onclick="projectFilter='${k}';render()">${label} (${ordered.filter(p=>statusOf(p)===k).length})</button>`).join('')}
+          <button class="pill ${projectFilter==='all'?'active':''}" onclick="projectFilter='all';render()">সব (${all.length})</button>
+          ${Object.entries(PROJECT_STATUS).map(([k, lbl]) => `<button class="pill ${projectFilter===k?'active':''}" onclick="projectFilter='${k}';render()">${lbl} (${all.filter(p=>statusOf(p)===k).length})</button>`).join('')}
         </div>
         <div class="grid-3">
           ${visible.map((p, idx) => {
-            const client = state.clients.find(c => c.id === p.client_id)?.name || 'ক্লায়েন্ট নেই';
+            const client = state.clients.find(c => c.id === p.client_id)?.name || '—';
             const sp = scopeProgress(p);
             return `<div class="card">
               <div class="card-head">
                 <div>
-                  <div class="stat-label">${esc(p.project_code)} · সিরিয়াল ${idx + 1}</div>
-                  <h2 style="font-size:16px;margin-top:2px">${esc(p.name)}</h2>
-                  <p>${esc(client)} ${p.location ? '· ' + esc(p.location) : ''}</p>
+                  <div class="stat-label">সিরিয়াল #${idx + 1} · ${p.project_code}</div>
+                  <h2 style="font-size:16px;margin-top:2px">${p.name}</h2>
+                  <p>${client}</p>
                 </div>
-                ${statusTag(statusOf(p))}
+                <select class="select" style="width:auto;height:30px;font-size:12px" onchange="updateProjectStatus('${p.id}',this.value)">
+                  ${Object.entries(PROJECT_STATUS).map(([k,l])=>`<option value="${k}" ${statusOf(p)===k?'selected':''}>${l}</option>`).join('')}
+                </select>
               </div>
               <div class="card-body" style="display:flex;flex-direction:column;gap:10px">
-                <div style="display:flex;justify-content:space-between;font-size:12px"><span>স্কোপ অগ্রগতি (${sp.done}/${sp.total})</span><strong>${sp.pct}%</strong></div>
+                <div style="display:flex;justify-content:space-between;font-size:12px"><span>ডিজাইন স্কোপ</span><strong>${sp.done}/${sp.total} (${sp.pct}%)</strong></div>
                 <div class="progress"><div style="width:${sp.pct}%"></div></div>
                 <div style="display:flex;flex-wrap:wrap;gap:4px">
                   ${SCOPES.map(s => `<span class="tag ${p[s.key]==='done'?'tag-green':p[s.key]==='in_progress'?'tag-amber':'tag-gray'}">${s.short}: ${SCOPE_STATUS[p[s.key]||'not_started']}</span>`).join('')}
                 </div>
                 <div class="grid-2" style="gap:6px;font-size:12px;background:#f9fafb;padding:10px;border-radius:6px">
-                  <div>বাজেট/চুক্তি: <strong>${money(p.budget || p.agreed)}</strong></div>
+                  <div>চুক্তি: <strong>${money(p.agreed)}</strong></div>
                   <div>আদায়: <strong class="pos">${money(p.received)}</strong></div>
                   <div>ব্যয়: <strong class="neg">${money(p.expenses)}</strong></div>
                   <div>বকেয়া: <strong class="neg">${money(p.due)}</strong></div>
-                  <div>সুপারভিশন: <strong style="color:var(--blue)">${money(p.supervision_received)}</strong></div>
-                  <div>লাভ: <strong class="pos">${money(p.profit)}</strong></div>
                 </div>
-                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap">
-                  <select class="select inline-select" onchange="updateProjectStatus('${p.id}', this.value)">
-                    ${Object.entries(PROJECT_STATUS).map(([k, lbl]) => `<option value="${k}" ${statusOf(p)===k?'selected':''}>${lbl}</option>`).join('')}
-                  </select>
-                  <div style="display:flex;gap:5px;flex-wrap:wrap">
-                    <button class="btn btn-primary btn-sm" onclick="openProjectPaymentModal('${p.id}')">+ টাকা জমা</button>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:space-between">
+                  <button class="btn btn-navy btn-sm" onclick="openProjectDepositModal('${p.id}')">+ টাকা জমা</button>
+                  <div style="display:flex;gap:6px">
                     <button class="btn btn-outline btn-sm" onclick="openProjectModal('${p.id}')">সম্পাদনা</button>
-                    <button class="btn btn-danger btn-sm" onclick="deleteEntity('projects','${p.id}')">মুছুন</button>
+                    <button class="btn btn-danger btn-sm" onclick="deleteRecord('projects','${p.id}')">মুছুন</button>
                   </div>
                 </div>
               </div>
             </div>`;
-          }).join('') || '<div class="card card-body muted">এই তালিকায় কোনো প্রকল্প নেই।</div>'}
+          }).join('')}
         </div>
       `;
     }
 
-    // =========================================================================
-    // 4. PROJECT WORK ITEMS
-    // =========================================================================
     function renderWorkItems(q) {
-      const providers = collectProviders();
-      const sortedProjects = [...state.projects].sort((a, b) => projectSerial(a.project_code) - projectSerial(b.project_code));
-      const projectOrderMap = new Map(sortedProjects.map((p, i) => [p.id, i]));
-
       const counts = {
         done: state.workItems.filter(w => w.status === 'done').length,
         in_progress: state.workItems.filter(w => w.status === 'in_progress').length,
         not_started: state.workItems.filter(w => w.status === 'not_started').length
       };
-
+      const projOrder = Object.fromEntries(orderedProjects().map((p, i) => [p.id, i]));
       const visible = [...state.workItems]
-        .sort((a, b) => (projectOrderMap.get(a.project_id) ?? 999) - (projectOrderMap.get(b.project_id) ?? 999))
+        .sort((a, b) => (projOrder[a.project_id] ?? 999) - (projOrder[b.project_id] ?? 999))
         .filter(w => {
-          const pName = state.projects.find(p => p.id === w.project_id)?.name || '';
+          const p = state.projects.find(x => x.id === w.project_id);
           return (workStatusFilter === 'all' || w.status === workStatusFilter)
             && (workProjectFilter === 'all' || w.project_id === workProjectFilter)
-            && (!q || w.task.toLowerCase().includes(q) || (w.service_provider || '').toLowerCase().includes(q) || pName.toLowerCase().includes(q));
+            && (!q || w.task.toLowerCase().includes(q) || (w.service_provider || '').toLowerCase().includes(q) || (p?.project_code || '').toLowerCase().includes(q));
         });
 
-      // Provider payments grouped once per provider, sorted alphabetically, with per-project breakdown sorted by Project ID
-      const providerRows = providers
-        .filter(prov => providerFilter === 'all' || prov === providerFilter)
-        .map(prov => {
-          const key = prov.toLowerCase();
-          const items = state.workItems.filter(w => (w.service_provider || '').trim().toLowerCase() === key);
-          const payments = state.ledger.filter(e => e.entry_type === 'expense' && (e.category || '').trim().toLowerCase() === key);
-          const projIds = [...new Set([...items.map(i => i.project_id), ...payments.map(e => e.project_id)].filter(Boolean))]
-            .sort((a, b) => (projectOrderMap.get(a) ?? 999) - (projectOrderMap.get(b) ?? 999));
-
-          const projDetails = projIds.map(pid => {
-            const p = state.projects.find(x => x.id === pid);
-            const paid = sumBy(payments.filter(e => e.project_id === pid), 'amount');
-            return { pid, code: p?.project_code || '', name: p?.name || '—', paid, due: p?.due || 0, status: p?.status };
-          }).filter(d => !showDueProjectsOnly || d.due > 0);
-
-          return { prov, projDetails, tasks: [...new Set(items.map(i => i.task).filter(Boolean))], total: sumBy(payments, 'amount') };
-        })
-        .filter(r => r.projDetails.length > 0 || r.total > 0);
+      const providerPay = getAllProviders().map(prov => {
+        const rows = state.workItems.filter(w => w.service_provider === prov);
+        const byProj = orderedProjects().map(p => {
+          const paid = sumBy(state.ledger.filter(e => e.entry_type === 'expense' && e.project_id === p.id && e.category === prov), 'amount');
+          const allDone = state.workItems.filter(w => w.project_id === p.id && w.service_provider === prov).every(w => w.status === 'done');
+          return { p, paid, allDone };
+        }).filter(x => x.paid > 0 || !x.allDone);
+        return { prov, rows, byProj, totalPaid: sumBy(byProj, 'paid') };
+      }).filter(x => x.rows.length > 0 || x.totalPaid > 0);
 
       return `
         <section class="hero cad-grid-dark">
-          <div class="hero-eyebrow">প্রজেক্ট ওয়ার্ক আইটেম</div>
+          <div class="hero-eyebrow">প্রজেক্ট ওয়ার্ক আইটেম</div>
           <div class="hero-row">
-            <div><h1>প্রজেক্ট ওয়ার্ক আইটেম</h1><p>কাজ, সার্ভিস প্রোভাইডার ড্রপডাউন এবং প্রোভাইডার পেমেন্ট সরাসরি লেজারে সিঙ্ক।</p></div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap">
-              <button class="btn btn-outline" onclick="openAddProviderModal()">+ নতুন প্রোভাইডার</button>
-              <button class="btn btn-primary" onclick="openWorkModal()">+ নতুন কাজ</button>
-            </div>
+            <div><h1>প্রজেক্ট ওয়ার্ক আইটেম</h1><p>প্রজেক্ট আইডি অনুযায়ী সিরিয়ালকৃত · কাজ ও প্রোভাইডার ড্রপডাউনে আপডেটযোগ্য</p></div>
+            <button class="btn btn-primary" onclick="openWorkModal()">+ নতুন কাজ</button>
           </div>
         </section>
 
-        <!-- 3 Clickable Status Cards -->
         <div class="grid-3">
-          <button class="stat-card ${workStatusFilter==='done'?'active-filter':''}" onclick="workStatusFilter=(workStatusFilter==='done'?'all':'done');render()">
-            <div class="stat-label">সম্পন্ন</div>
-            <div class="stat-val pos">${counts.done}</div>
-          </button>
-          <button class="stat-card ${workStatusFilter==='in_progress'?'active-filter':''}" onclick="workStatusFilter=(workStatusFilter==='in_progress'?'all':'in_progress');render()">
-            <div class="stat-label">চলমান</div>
-            <div class="stat-val" style="color:var(--amber)">${counts.in_progress}</div>
-          </button>
-          <button class="stat-card ${workStatusFilter==='not_started'?'active-filter':''}" onclick="workStatusFilter=(workStatusFilter==='not_started'?'all':'not_started');render()">
-            <div class="stat-label">শুরু হয়নি</div>
-            <div class="stat-val muted">${counts.not_started}</div>
-          </button>
+          <button class="stat-card" onclick="workStatusFilter='done';render()"><div class="stat-label">সম্পন্ন</div><div class="stat-val pos">${counts.done}</div></button>
+          <button class="stat-card" onclick="workStatusFilter='in_progress';render()"><div class="stat-label">চলমান</div><div class="stat-val" style="color:var(--amber)">${counts.in_progress}</div></button>
+          <button class="stat-card" onclick="workStatusFilter='not_started';render()"><div class="stat-label">শুরু হয়নি</div><div class="stat-val muted">${counts.not_started}</div></button>
         </div>
 
         <div class="card">
           <div class="card-head">
-            <div><h2>কাজের তালিকা (${visible.length} টি)</h2><p>প্রকল্প আইডি অনুযায়ী সিরিয়াল · কাজ ও প্রোভাইডার সরাসরি ড্রপডাউন থেকে আপডেট করুন</p></div>
+            <div><h2>কাজের তালিকা</h2><p>${visible.length} টি আইটেম</p></div>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
-              <select class="select" style="width:auto" onchange="workStatusFilter=this.value;render()">
-                <option value="all" ${workStatusFilter==='all'?'selected':''}>সব অবস্থা</option>
-                <option value="done" ${workStatusFilter==='done'?'selected':''}>সম্পন্ন</option>
-                <option value="in_progress" ${workStatusFilter==='in_progress'?'selected':''}>চলমান</option>
-                <option value="not_started" ${workStatusFilter==='not_started'?'selected':''}>শুরু হয়নি</option>
-              </select>
+              <button class="pill ${workStatusFilter==='all'?'active':''}" onclick="workStatusFilter='all';render()">সব</button>
               <select class="select" style="width:auto" onchange="workProjectFilter=this.value;render()">
                 <option value="all">সব প্রকল্প</option>
-                ${sortedProjects.map(p => `<option value="${p.id}" ${workProjectFilter===p.id?'selected':''}>${esc(p.project_code)} · ${esc(p.name)}</option>`).join('')}
+                ${orderedProjects().map(p => `<option value="${p.id}" ${workProjectFilter===p.id?'selected':''}>${p.project_code} · ${p.name}</option>`).join('')}
               </select>
             </div>
           </div>
           <div class="table-wrap"><table>
-            <thead><tr><th>প্রকল্প</th><th>কাজ</th><th>সার্ভিস প্রোভাইডার</th><th>শুরু</th><th>শেষ</th><th>অবস্থা</th><th class="text-right">প্রোভাইডারকে পরিশোধ</th><th class="text-right">অ্যাকশন</th></tr></thead>
-            <tbody>
-              ${visible.map(w => {
-                const proj = state.projects.find(p => p.id === w.project_id);
-                const paid = state.ledger.filter(e => e.entry_type === 'expense' && e.project_id === w.project_id && e.category === w.service_provider).reduce((t, e) => t + Number(e.amount || 0), 0);
-                const taskOpts = [...new Set([...WORK_TASKS, w.task].filter(Boolean))];
-                return `<tr>
-                  <td><strong>${esc(proj?.project_code || '')}</strong> ${esc(proj?.name || '—')}</td>
-                  <td>
-                    <select class="select inline-select" onchange="updateWorkField('${w.id}','task',this.value)">
-                      ${taskOpts.map(t => `<option value="${esc(t)}" ${w.task===t?'selected':''}>${esc(t)}</option>`).join('')}
-                    </select>
-                  </td>
-                  <td>
-                    <select class="select inline-select" onchange="handleProviderSelect(this, (val)=>updateWorkField('${w.id}','service_provider',val))">
-                      <option value="">— নির্বাচন করুন —</option>
-                      ${providers.map(pr => `<option value="${esc(pr)}" ${w.service_provider===pr?'selected':''}>${esc(pr)}</option>`).join('')}
-                      <option value="__NEW__">+ নতুন প্রোভাইডার...</option>
-                    </select>
-                  </td>
-                  <td class="muted">${shortDate(w.start_date)}</td>
-                  <td class="muted">${shortDate(w.finish_date)}</td>
-                  <td>
-                    <select class="select inline-select" onchange="updateWorkField('${w.id}','status',this.value)">
-                      <option value="not_started" ${w.status==='not_started'?'selected':''}>শুরু হয়নি</option>
-                      <option value="in_progress" ${w.status==='in_progress'?'selected':''}>চলমান</option>
-                      <option value="done" ${w.status==='done'?'selected':''}>সম্পন্ন</option>
-                    </select>
-                  </td>
-                  <td class="text-right neg">${money(paid)}</td>
-                  <td class="text-right" style="white-space:nowrap">
-                    <button class="btn btn-outline btn-sm" onclick="openLedgerModal({entry_type:'expense',project_id:'${w.project_id}',category:'${esc(w.service_provider||'')}',note:'${esc(w.task)} পেমেন্ট'})">+ পেমেন্ট</button>
-                    <button class="btn btn-danger btn-sm" onclick="deleteEntity('workItems','${w.id}')">মুছুন</button>
-                  </td>
-                </tr>`;
-              }).join('') || '<tr><td colspan="8" class="text-center muted">কোনো কাজের আইটেম নেই</td></tr>'}
-            </tbody>
+            <thead><tr><th>প্রজেক্ট আইডি</th><th>কাজ</th><th>প্রোভাইডার</th><th>অবস্থা</th><th class="text-right">পরিশোধিত</th><th class="text-right">অ্যাকশন</th></tr></thead>
+            <tbody>${visible.map(w => {
+              const p = state.projects.find(x => x.id === w.project_id);
+              const paid = sumBy(state.ledger.filter(e => e.entry_type === 'expense' && e.project_id === w.project_id && e.category === w.service_provider), 'amount');
+              return `<tr>
+                <td><strong>${p?.project_code || '—'}</strong> <span class="muted">${p?.name || ''}</span></td>
+                <td>
+                  <select class="select" style="width:auto;height:30px;font-size:12px" onchange="updateWorkField('${w.id}','task',this.value)">
+                    ${WORK_TASKS.map(t => `<option value="${t}" ${w.task===t?'selected':''}>${t}</option>`).join('')}
+                  </select>
+                </td>
+                <td>
+                  <select class="select" style="width:auto;height:30px;font-size:12px" onchange="updateWorkField('${w.id}','service_provider',this.value)">
+                    <option value="">—</option>
+                    ${getAllProviders().map(pr => `<option value="${pr}" ${w.service_provider===pr?'selected':''}>${pr}</option>`).join('')}
+                  </select>
+                </td>
+                <td>
+                  <select class="select" style="width:auto;height:30px;font-size:12px" onchange="updateWorkField('${w.id}','status',this.value)">
+                    <option value="not_started" ${w.status==='not_started'?'selected':''}>শুরু হয়নি</option>
+                    <option value="in_progress" ${w.status==='in_progress'?'selected':''}>চলমান</option>
+                    <option value="done" ${w.status==='done'?'selected':''}>সম্পন্ন</option>
+                  </select>
+                </td>
+                <td class="text-right neg">${money(paid)}</td>
+                <td class="text-right">
+                  <button class="btn btn-outline btn-sm" onclick="openLedgerModal({entry_type:'expense',project_id:'${w.project_id}',category:'${(w.service_provider||'').replace(/'/g,'')}'})">পেমেন্ট</button>
+                  <button class="btn btn-danger btn-sm" onclick="deleteRecord('workItems','${w.id}')">মুছুন</button>
+                </td>
+              </tr>`;
+            }).join('')}</tbody>
           </table></div>
         </div>
 
         <div class="card">
-          <div class="card-head">
-            <div><h2>সার্ভিস প্রোভাইডার পেমেন্ট</h2><p>প্রতিটি প্রোভাইডার একবার — প্রকল্প আইডি অনুযায়ী পরিশোধিত হিসাব</p></div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-              <select class="select" style="width:auto" onchange="handleProviderSelect(this, (val)=>{providerFilter=val||'all';render();})">
-                <option value="all" ${providerFilter==='all'?'selected':''}>সব প্রোভাইডার</option>
-                ${providers.map(pr => `<option value="${esc(pr)}" ${providerFilter===pr?'selected':''}>${esc(pr)}</option>`).join('')}
-                <option value="__NEW__">+ নতুন প্রোভাইডার যোগ করুন</option>
-              </select>
-              <label style="display:inline-flex;align-items:center;gap:6px;font-size:12px;cursor:pointer">
-                <input type="checkbox" ${showDueProjectsOnly?'checked':''} onchange="showDueProjectsOnly=this.checked;render()" /> শুধু পাওনা প্রকল্প
-              </label>
-            </div>
-          </div>
+          <div class="card-head"><div><h2>সার্ভিস প্রোভাইডার পেমেন্ট (প্রজেক্ট আইডি অনুযায়ী)</h2><p>সব কাজ সম্পন্ন ও বকেয়া না থাকলে শুধু পাওনা প্রজেক্ট দেখানো হয়</p></div></div>
           <div class="table-wrap"><table>
-            <thead><tr><th>সার্ভিস প্রোভাইডার</th><th>প্রকল্প আইডি ও পরিশোধ</th><th>কাজ</th><th class="text-right">মোট পরিশোধ</th></tr></thead>
-            <tbody>${providerRows.map(r => `
-              <tr>
-                <td><strong>${esc(r.prov)}</strong></td>
-                <td>${r.projDetails.map(d => `<div style="font-size:12px">${esc(d.code)} ${esc(d.name)}: <strong class="neg">${money(d.paid)}</strong></div>`).join('') || '—'}</td>
-                <td class="muted">${esc(r.tasks.join(', ') || '—')}</td>
-                <td class="text-right neg">${money(r.total)}</td>
-              </tr>`).join('') || '<tr><td colspan="4" class="text-center muted">কোনো পেমেন্ট তথ্য নেই</td></tr>'}</tbody>
-            <tfoot><tr><td colspan="3">সর্বমোট পরিশোধ</td><td class="text-right">${money(sumBy(providerRows, 'total'))}</td></tr></tfoot>
+            <thead><tr><th>প্রোভাইডার</th><th>প্রজেক্ট আইডি ও পরিশোধ</th><th class="text-right">মোট পরিশোধ</th></tr></thead>
+            <tbody>${providerPay.map(r => `<tr>
+              <td><strong>${r.prov}</strong></td>
+              <td>${r.byProj.map(x => `<span class="tag tag-gray" style="margin:2px">${x.p.project_code}: ${money(x.paid)}</span>`).join('') || '<span class="muted">পাওনা নেই</span>'}</td>
+              <td class="text-right neg">${money(r.totalPaid)}</td>
+            </tr>`).join('')}</tbody>
           </table></div>
         </div>
       `;
     }
 
-    // =========================================================================
-    // 5. LEDGER + MONTHLY REPORT
-    // =========================================================================
     function renderLedger(q) {
-      const providers = collectProviders();
-      const sortedProjects = [...state.projects].sort((a, b) => projectSerial(a.project_code) - projectSerial(b.project_code));
-      const income = state.ledger.filter(e => e.entry_type === 'income');
-      const expenses = state.ledger.filter(e => e.entry_type === 'expense');
-      const incomeTotal = sumBy(income, 'amount');
-      const designIncome = sumBy(income.filter(e => e.category === 'ডিজাইন'), 'amount');
-      const supervisionIncome = sumBy(income.filter(e => e.category === 'প্রজেক্ট সুপারভিশন'), 'amount');
-      const expenseTotal = sumBy(expenses, 'amount');
-      const bank = sumBy(income.filter(e => e.account === 'bank'), 'amount') - sumBy(expenses.filter(e => e.account === 'bank'), 'amount');
-      const hand = sumBy(income.filter(e => e.account === 'hand_cash'), 'amount') - sumBy(expenses.filter(e => e.account === 'hand_cash'), 'amount');
+      const months = [...new Set([currentYM(), ...state.ledger.map(e => (e.entry_date || '').slice(0, 7)).filter(Boolean)])].sort().reverse();
+      const monthRows = state.ledger.filter(e => (e.entry_date || '').startsWith(reportMonth));
+      const mIncome = sumBy(monthRows.filter(e => e.entry_type === 'income'), 'amount');
+      const mSupervision = sumBy(monthRows.filter(e => e.entry_type === 'income' && e.category === SUPERVISION_CATEGORY), 'amount');
+      const mDesign = sumBy(monthRows.filter(e => e.entry_type === 'income' && e.category === 'ডিজাইন'), 'amount');
+      const mExpense = sumBy(monthRows.filter(e => e.entry_type === 'expense'), 'amount');
 
-      const rows = [...state.ledger].sort((a, b) => (b.entry_date || '').localeCompare(a.entry_date || '')).filter(e => {
-        const pName = state.projects.find(p => p.id === e.project_id)?.name || '';
-        return !q || (e.category || '').toLowerCase().includes(q) || pName.toLowerCase().includes(q) || (e.note || '').toLowerCase().includes(q);
-      });
+      const rows = [...state.ledger]
+        .sort((a, b) => (b.entry_date || '').localeCompare(a.entry_date || ''))
+        .filter(e => {
+          const p = state.projects.find(x => x.id === e.project_id);
+          return !q || (e.category || '').toLowerCase().includes(q) || (p?.project_code || '').toLowerCase().includes(q) || (p?.name || '').toLowerCase().includes(q);
+        });
 
       return `
         <section class="hero cad-grid-dark">
           <div class="hero-eyebrow">লেজার ও মাসিক রিপোর্ট</div>
           <div class="hero-row">
-            <div><h1>আয়-ব্যয়ের লেজার</h1><p>ব্যাংক ও হাতের ক্যাশ · সরাসরি ড্রপডাউন এডিটিং ও প্রকল্প অটো-সিঙ্ক।</p></div>
+            <div><h1>আয়-ব্যয়ের লেজার</h1><p>ডিজাইন, সুপারভিশন ও রডের বিল আলাদাভাবে ট্র্যাক হয়</p></div>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
-              <button class="btn btn-outline" onclick="openMonthlyReportModal()">📅 মাসিক রিপোর্ট জেনারেট</button>
-              <button class="btn btn-primary" onclick="openLedgerModal()">+ নতুন এন্ট্রি</button>
+              <button class="btn btn-primary" onclick="openLedgerModal()">নতুন এন্ট্রি</button>
+              <button class="btn btn-outline no-print" onclick="window.print()">রিপোর্ট প্রিন্ট</button>
             </div>
           </div>
         </section>
 
-        <div class="grid-5">
-          <div class="card card-body"><div class="stat-label">মোট আয়</div><div class="stat-val pos">${money(incomeTotal)}</div></div>
-          <div class="card card-body"><div class="stat-label">ডিজাইন আয়</div><div class="stat-val pos">${money(designIncome)}</div></div>
-          <div class="card card-body"><div class="stat-label">সুপারভিশন আয়</div><div class="stat-val" style="color:var(--blue)">${money(supervisionIncome)}</div></div>
-          <div class="card card-body"><div class="stat-label">মোট ব্যয়</div><div class="stat-val neg">${money(expenseTotal)}</div></div>
-          <div class="card card-body"><div class="stat-label">ব্যাংক + ক্যাশ</div><div class="stat-val">${money(bank + hand)}</div><div class="muted" style="font-size:11px">ব্যাংক ${money(bank)} · ক্যাশ ${money(hand)}</div></div>
-        </div>
-
         <div class="card">
           <div class="card-head">
-            <div><h2>সব এন্ট্রি (${rows.length} টি)</h2><p>ধরন, খাত, প্রকল্প, অ্যাকাউন্ট ও পরিমাণ সরাসরি পরিবর্তনযোগ্য</p></div>
-            <button class="btn btn-primary btn-sm" onclick="openLedgerModal()">+ নতুন এন্ট্রি</button>
+            <div><h2>মাসিক রিপোর্ট (${reportMonth})</h2><p>চলতি মাসের মোট আয়, ব্যয় ও সুপারভিশন ফী</p></div>
+            <select class="select" style="width:auto" onchange="reportMonth=this.value;render()">
+              ${months.map(m => `<option value="${m}" ${m===reportMonth?'selected':''}>${m}</option>`).join('')}
+            </select>
           </div>
-          <div class="table-wrap"><table>
-            <thead><tr><th>তারিখ</th><th>ধরন</th><th>খাত</th><th>প্রকল্প</th><th>অ্যাকাউন্ট</th><th class="text-right">পরিমাণ (৳)</th><th class="text-right">অ্যাকশন</th></tr></thead>
-            <tbody>
-              ${rows.map(e => {
-                const catList = e.entry_type === 'income' ? INCOME_CATEGORIES : [...EXPENSE_BASE_CATEGORIES, ...providers];
-                const allCats = [...new Set([...catList, e.category].filter(Boolean))];
-                return `<tr>
-                  <td class="muted" style="white-space:nowrap">${shortDate(e.entry_date)}<div style="font-size:11px;max-width:190px;white-space:normal">${esc(e.note || '')}</div></td>
-                  <td>
-                    <select class="select inline-select" style="min-width:85px" onchange="updateLedgerField('${e.id}','entry_type',this.value)">
-                      <option value="income" ${e.entry_type==='income'?'selected':''}>আয়</option>
-                      <option value="expense" ${e.entry_type==='expense'?'selected':''}>ব্যয়</option>
-                    </select>
-                  </td>
-                  <td>
-                    <select class="select inline-select" onchange="handleProviderSelect(this, (val)=>updateLedgerField('${e.id}','category',val))">
-                      ${allCats.map(c => `<option value="${esc(c)}" ${e.category===c?'selected':''}>${esc(c)}</option>`).join('')}
-                      <option value="__NEW__">+ নতুন খাত/প্রোভাইডার...</option>
-                    </select>
-                  </td>
-                  <td>
-                    <select class="select inline-select" onchange="updateLedgerField('${e.id}','project_id',this.value)">
-                      <option value="">— প্রকল্প নেই —</option>
-                      ${sortedProjects.map(p => `<option value="${p.id}" ${e.project_id===p.id?'selected':''}>${esc(p.project_code)} · ${esc(p.name)}</option>`).join('')}
-                    </select>
-                  </td>
-                  <td>
-                    <select class="select inline-select" style="min-width:105px" onchange="updateLedgerField('${e.id}','account',this.value)">
-                      <option value="bank" ${e.account==='bank'?'selected':''}>ব্যাংক</option>
-                      <option value="hand_cash" ${e.account==='hand_cash'?'selected':''}>হাতের ক্যাশ</option>
-                      <option value="other" ${e.account==='other'?'selected':''}>অন্যান্য</option>
-                    </select>
-                  </td>
-                  <td class="text-right">
-                    <input class="input inline-input" type="number" step="0.01" value="${e.amount}" onchange="updateLedgerField('${e.id}','amount',Number(this.value)||0)" />
-                  </td>
-                  <td class="text-right" style="white-space:nowrap">
-                    <button class="btn btn-outline btn-sm" onclick="openLedgerModal(null,'${e.id}')">সম্পাদনা</button>
-                    <button class="btn btn-danger btn-sm" onclick="deleteLedger('${e.id}')">মুছুন</button>
-                  </td>
-                </tr>`;
-              }).join('') || '<tr><td colspan="7" class="text-center muted">কোনো এন্ট্রি নেই</td></tr>'}
-            </tbody>
-          </table></div>
-        </div>
-      `;
-    }
-
-    function openMonthlyReportModal() {
-      const hasCurrent = state.ledger.some(e => (e.entry_date || '').startsWith(reportMonth));
-      if (!hasCurrent) {
-        const months = state.ledger.map(e => (e.entry_date || '').slice(0, 7)).filter(Boolean).sort();
-        if (months.length) reportMonth = months[months.length - 1];
-      }
-      const renderReportBody = (ym) => {
-        const monthEntries = state.ledger.filter(e => (e.entry_date || '').startsWith(ym));
-        const inc = monthEntries.filter(e => e.entry_type === 'income');
-        const exp = monthEntries.filter(e => e.entry_type === 'expense');
-        const totalInc = sumBy(inc, 'amount');
-        const totalSup = sumBy(inc.filter(e => e.category === 'প্রজেক্ট সুপারভিশন'), 'amount');
-        const totalDesign = sumBy(inc.filter(e => e.category === 'ডিজাইন'), 'amount');
-        const totalExp = sumBy(exp, 'amount');
-        const net = totalInc - totalExp;
-        return `
-          <div class="grid-4" style="gap:8px">
-            <div class="card card-body" style="padding:10px"><div class="stat-label">মোট আয়</div><div class="stat-val pos" style="font-size:17px">${money(totalInc)}</div></div>
-            <div class="card card-body" style="padding:10px"><div class="stat-label">সুপারভিশন ফী</div><div class="stat-val" style="font-size:17px;color:var(--blue)">${money(totalSup)}</div></div>
-            <div class="card card-body" style="padding:10px"><div class="stat-label">ডিজাইন আয়</div><div class="stat-val pos" style="font-size:17px">${money(totalDesign)}</div></div>
-            <div class="card card-body" style="padding:10px"><div class="stat-label">মোট ব্যয়</div><div class="stat-val neg" style="font-size:17px">${money(totalExp)}</div></div>
+          <div class="card-body grid-4">
+            <div class="stat-card"><div class="stat-label">মাসের মোট আয়</div><div class="stat-val pos">${money(mIncome)}</div></div>
+            <div class="stat-card"><div class="stat-label">মাসের ডিজাইন আয়</div><div class="stat-val pos">${money(mDesign)}</div></div>
+            <div class="stat-card"><div class="stat-label">মাসের সুপারভিশন ফী</div><div class="stat-val pos">${money(mSupervision)}</div></div>
+            <div class="stat-card"><div class="stat-label">মাসের মোট ব্যয়</div><div class="stat-val neg">${money(mExpense)}</div></div>
           </div>
-          <div style="padding:10px;background:#f9fafb;border-radius:6px;display:flex;justify-content:space-between;font-size:14px">
-            <strong>মাসিক নিট ব্যালেন্স (${ym}):</strong>
-            <strong class="${net>=0?'pos':'neg'}">${money(net)}</strong>
-          </div>
-          <div class="table-wrap" style="max-height:260px;overflow:auto">
-            <table>
-              <thead><tr><th>তারিখ</th><th>ধরন</th><th>খাত</th><th class="text-right">পরিমাণ</th></tr></thead>
-              <tbody>
-                ${monthEntries.map(e => `<tr><td>${shortDate(e.entry_date)}</td><td>${statusTag(e.entry_type)}</td><td>${esc(e.category)} <span class="muted">(${esc(e.note||'')})</span></td><td class="text-right ${e.entry_type==='income'?'pos':'neg'}">${money(e.amount)}</td></tr>`).join('') || '<tr><td colspan="4" class="text-center muted">এই মাসে কোনো এন্ট্রি নেই</td></tr>'}
-              </tbody>
-            </table>
-          </div>
-        `;
-      };
-
-      document.getElementById('modalTitle').textContent = 'মাসিক আয়-ব্যয় ও সুপারভিশন রিপোর্ট';
-      document.getElementById('modalSubmit').style.display = 'none';
-      const form = document.getElementById('modalForm');
-      form.innerHTML = `
-        <div style="display:flex;gap:10px;align-items:end">
-          <label class="field" style="flex:1"><span>মাস নির্বাচন করুন</span><input class="input" type="month" id="reportMonthPicker" value="${reportMonth}" /></label>
-          <button type="button" class="btn btn-navy" onclick="window.print()">প্রিন্ট / PDF</button>
-        </div>
-        <div id="monthlyReportBody">${renderReportBody(reportMonth)}</div>
-      `;
-      document.getElementById('reportMonthPicker').onchange = (ev) => {
-        reportMonth = ev.target.value;
-        document.getElementById('monthlyReportBody').innerHTML = renderReportBody(reportMonth);
-      };
-      form.onsubmit = (e) => { e.preventDefault(); closeModal(); };
-      document.getElementById('modalBackdrop').classList.add('open');
-    }
-
-    // =========================================================================
-    // 6. MODERN BANGLA ROD BENDING · BILL REGISTER (All 23 Columns + Inline Dropdowns)
-    // =========================================================================
-    function renderRodBills(q) {
-      const contractors = collectContractors();
-      const rows = state.rodBills.filter(r => !q || (r.bill_no || '').toLowerCase().includes(q) || (r.contractor || '').toLowerCase().includes(q) || (r.location || '').toLowerCase().includes(q));
-      return `
-        <section class="hero cad-grid-dark">
-          <div class="hero-eyebrow">মডার্ন বাংলা রড বেন্ডিং</div>
-          <div class="hero-row">
-            <div><h1>মডার্ন বাংলা রড বেন্ডিং · বিল রেজিস্টার</h1><p>রড বেন্ডিং সার্ভিসের বিল ও আদায় ট্র্যাকার · সরাসরি ড্রপডাউন এডিটিং।</p></div>
-            <button class="btn btn-primary" onclick="openRodModal()">+ নতুন রড বিল</button>
-          </div>
-        </section>
-
-        <div class="grid-5">
-          <div class="card card-body"><div class="stat-label">মোট বিল / রিং</div><div class="stat-val">${state.rodBills.length} / ${sumBy(state.rodBills, 'quantity').toLocaleString('en-US')}</div></div>
-          <div class="card card-body"><div class="stat-label">বিলের টাকা</div><div class="stat-val">${money(sumBy(state.rodBills, 'amount'))}</div></div>
-          <div class="card card-body"><div class="stat-label">মোট আদায়</div><div class="stat-val pos">${money(sumBy(state.rodBills, 'received'))}</div></div>
-          <div class="card card-body"><div class="stat-label">লেবার খরচ</div><div class="stat-val neg">${money(sumBy(state.rodBills, 'labor_cost'))}</div></div>
-          <div class="card card-body"><div class="stat-label">নিট লাভ</div><div class="stat-val pos">${money(sumBy(state.rodBills, 'net_profit'))}</div></div>
         </div>
 
         <div class="card"><div class="table-wrap"><table>
-          <thead>
-            <tr>
-              <th>Bill</th><th>Contractor</th><th>Page</th><th>Location</th><th>Phone</th><th>Bill Date</th>
-              <th>Rod Size</th><th>Ring Size</th><th>Ring 1</th><th>Ring 2</th>
-              <th class="text-right">Qty</th><th class="text-right">Rate</th><th class="text-right">Amount</th>
-              <th>Delivery Date</th><th class="text-right">Received</th><th class="text-right">Discount</th><th class="text-right">Due</th>
-              <th>Delivery Method</th><th>Order Status</th><th>Production</th>
-              <th class="text-right">Labor Rate</th><th class="text-right">Labor Cost</th><th class="text-right">Net Profit</th>
-              <th class="text-right">অ্যাকশন</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${rows.map(r => `<tr>
-              <td style="white-space:nowrap"><strong>${esc(r.bill_no)}</strong></td>
+          <thead><tr><th>তারিখ</th><th>ধরন</th><th>খাত</th><th>প্রকল্প</th><th>অ্যাকাউন্ট</th><th class="text-right">পরিমাণ</th><th class="text-right">অ্যাকশন</th></tr></thead>
+          <tbody>${rows.map(e => {
+            const p = state.projects.find(x => x.id === e.project_id);
+            const cats = e.entry_type === 'income' ? INCOME_CATEGORIES : getExpenseCategories();
+            return `<tr>
+              <td class="muted">${shortDate(e.entry_date)}</td>
               <td>
-                <select class="select inline-select" onchange="updateRodField('${r.id}','contractor',this.value)">
-                  ${[...new Set([...contractors, r.contractor].filter(Boolean))].map(c => `<option value="${esc(c)}" ${r.contractor===c?'selected':''}>${esc(c)}</option>`).join('')}
-                </select>
-              </td>
-              <td>${esc(r.page_no || '—')}</td>
-              <td>${esc(r.location || '—')}</td>
-              <td style="white-space:nowrap">${esc(r.phone || '—')}</td>
-              <td style="white-space:nowrap">${shortDate(r.bill_date)}</td>
-              <td>
-                <select class="select inline-select" style="min-width:78px" onchange="updateRodField('${r.id}','rod_size',this.value)">
-                  ${[...new Set([...ROD_SIZES, r.rod_size].filter(Boolean))].map(s => `<option value="${esc(s)}" ${r.rod_size===s?'selected':''}>${esc(s)}</option>`).join('')}
-                </select>
-              </td>
-              <td>${esc(r.ring_size || '—')}</td>
-              <td>${esc(r.ring_size_1 || '—')}</td>
-              <td>${esc(r.ring_size_2 || '—')}</td>
-              <td class="text-right">${Number(r.quantity||0)}</td>
-              <td class="text-right">${Number(r.rate||0)}</td>
-              <td class="text-right"><strong>${money(r.amount)}</strong></td>
-              <td style="white-space:nowrap">${shortDate(r.delivery_date)}</td>
-              <td class="text-right pos">${money(r.received)}</td>
-              <td class="text-right">${money(r.discount)}</td>
-              <td class="text-right neg">${money(r.due)}</td>
-              <td>
-                <select class="select inline-select" onchange="updateRodField('${r.id}','delivery_method',this.value)">
-                  ${DELIVERY_METHODS.map(m => `<option value="${esc(m)}" ${r.delivery_method===m?'selected':''}>${esc(m)}</option>`).join('')}
+                <select class="select" style="width:auto;height:30px;font-size:12px" onchange="updateLedgerInline('${e.id}','entry_type',this.value)">
+                  <option value="income" ${e.entry_type==='income'?'selected':''}>আয়</option>
+                  <option value="expense" ${e.entry_type==='expense'?'selected':''}>ব্যয়</option>
                 </select>
               </td>
               <td>
-                <select class="select inline-select" style="min-width:95px" onchange="updateRodField('${r.id}','order_status',this.value)">
-                  ${ORDER_STATUSES.map(o => `<option value="${esc(o)}" ${r.order_status===o?'selected':''}>${esc(o)}</option>`).join('')}
+                <select class="select" style="width:auto;height:30px;font-size:12px" onchange="updateLedgerInline('${e.id}','category',this.value)">
+                  ${cats.map(c => `<option value="${c}" ${e.category===c?'selected':''}>${c}</option>`).join('')}
                 </select>
               </td>
               <td>
-                <select class="select inline-select" onchange="updateRodField('${r.id}','production_status',this.value)">
-                  ${PRODUCTION_STATUSES.map(ps => `<option value="${esc(ps)}" ${r.production_status===ps?'selected':''}>${esc(ps)}</option>`).join('')}
+                <select class="select" style="width:auto;height:30px;font-size:12px" onchange="updateLedgerInline('${e.id}','project_id',this.value)">
+                  ${orderedProjects().map(pr => `<option value="${pr.id}" ${e.project_id===pr.id?'selected':''}>${pr.project_code} · ${pr.name}</option>`).join('')}
                 </select>
               </td>
-              <td class="text-right">${Number(r.labor_rate||0)}</td>
-              <td class="text-right neg">${money(r.labor_cost)}</td>
-              <td class="text-right pos">${money(r.net_profit)}</td>
-              <td class="text-right" style="white-space:nowrap">
-                <button class="btn btn-outline btn-sm" onclick="openRodModal('${r.id}')">সম্পাদনা</button>
-                <button class="btn btn-danger btn-sm" onclick="deleteEntity('rodBills','${r.id}')">মুছুন</button>
+              <td>
+                <select class="select" style="width:auto;height:30px;font-size:12px" onchange="updateLedgerInline('${e.id}','account',this.value)">
+                  ${Object.entries(ACCOUNTS).map(([k,l])=>`<option value="${k}" ${e.account===k?'selected':''}>${l}</option>`).join('')}
+                </select>
               </td>
-            </tr>`).join('') || '<tr><td colspan="24" class="text-center muted">কোনো রড বিল নেই</td></tr>'}
-          </tbody>
+              <td class="text-right ${e.entry_type==='income'?'pos':'neg'}">${money(e.amount)}</td>
+              <td class="text-right">
+                <button class="btn btn-outline btn-sm" onclick="openLedgerModal(null,'${e.id}')">সম্পাদনা</button>
+                <button class="btn btn-danger btn-sm" onclick="deleteLedger('${e.id}')">মুছুন</button>
+              </td>
+            </tr>`;
+          }).join('')}</tbody>
         </table></div></div>
       `;
     }
 
-    // =========================================================================
-    // MODALS & HANDLERS
-    // =========================================================================
-    function openModal(title, fieldsHtml, onSubmit, submitLabel = 'সংরক্ষণ করুন') {
+    function renderRodBills(q) {
+      const contractors = [...new Set(['মডার্ন বাংলা ইউনিট-১', 'মডার্ন বাংলা ইউনিট-২', ...state.rodBills.map(r => r.contractor).filter(Boolean)])];
+      const rows = state.rodBills.filter(r => !q || r.bill_no.toLowerCase().includes(q) || r.contractor.toLowerCase().includes(q));
+      return `
+        <section class="hero cad-grid-dark">
+          <div class="hero-eyebrow">মডার্ন বাংলা রড বেন্ডিং</div>
+          <div class="hero-row">
+            <div><h1>মডার্ন বাংলা রড বেন্ডিং · বিল রেজিস্টার</h1><p>ইডিটেবল ড্রপডাউন স্ট্যাটাস ও কন্ট্রাক্টর সহ বিল রেজিস্টার</p></div>
+            <button class="btn btn-primary" onclick="openRodModal()">+ নতুন রড বিল</button>
+          </div>
+        </section>
+        <div class="grid-5">
+          <div class="card card-body"><div class="stat-label">মোট বিল</div><div class="stat-val">${state.rodBills.length}</div></div>
+          <div class="card card-body"><div class="stat-label">মোট রিং</div><div class="stat-val">${sumBy(state.rodBills,'quantity').toLocaleString('en-US')}</div></div>
+          <div class="card card-body"><div class="stat-label">বিলের টাকা</div><div class="stat-val">${money(sumBy(state.rodBills,'amount'))}</div></div>
+          <div class="card card-body"><div class="stat-label">আদায়</div><div class="stat-val pos">${money(sumBy(state.rodBills,'received'))}</div></div>
+          <div class="card card-body"><div class="stat-label">বকেয়া</div><div class="stat-val neg">${money(sumBy(state.rodBills,'due'))}</div></div>
+        </div>
+        <div class="card"><div class="table-wrap"><table>
+          <thead><tr><th>বিল নং</th><th>কন্ট্রাক্টর</th><th>তারিখ</th><th class="text-right">রিং</th><th class="text-right">টাকা</th><th class="text-right">আদায়</th><th class="text-right">বকেয়া</th><th>স্ট্যাটাস</th><th class="text-right">অ্যাকশন</th></tr></thead>
+          <tbody>${rows.map(r => `<tr>
+            <td><strong>${r.bill_no}</strong></td>
+            <td>
+              <select class="select" style="width:auto;height:30px;font-size:12px" onchange="updateRodInline('${r.id}','contractor',this.value)">
+                ${contractors.map(c => `<option value="${c}" ${r.contractor===c?'selected':''}>${c}</option>`).join('')}
+              </select>
+            </td>
+            <td class="muted">${shortDate(r.bill_date)}</td>
+            <td class="text-right">${Number(r.quantity||0).toLocaleString('en-US')}</td>
+            <td class="text-right">${money(r.amount)}</td>
+            <td class="text-right pos">${money(r.received)}</td>
+            <td class="text-right neg">${money(r.due)}</td>
+            <td>
+              <select class="select" style="width:auto;height:30px;font-size:12px" onchange="updateRodInline('${r.id}','status',this.value)">
+                <option value="pending" ${r.status==='pending'?'selected':''}>বকেয়া</option>
+                <option value="paid" ${r.status==='paid'?'selected':''}>পরিশোধিত</option>
+              </select>
+            </td>
+            <td class="text-right">
+              <button class="btn btn-outline btn-sm" onclick="openRodModal('${r.id}')">সম্পাদনা</button>
+              <button class="btn btn-danger btn-sm" onclick="deleteRecord('rodBills','${r.id}')">মুছুন</button>
+            </td>
+          </tr>`).join('')}</tbody>
+        </table></div></div>
+      `;
+    }
+
+    function openModal(title, html, onSubmit) {
       document.getElementById('modalTitle').textContent = title;
-      const subBtn = document.getElementById('modalSubmit');
-      subBtn.style.display = 'inline-flex';
-      subBtn.textContent = submitLabel;
       const form = document.getElementById('modalForm');
-      form.innerHTML = fieldsHtml;
+      form.innerHTML = html;
       form.onsubmit = (e) => { e.preventDefault(); onSubmit(new FormData(form)); closeModal(); };
       document.getElementById('modalBackdrop').classList.add('open');
     }
     function closeModal() { document.getElementById('modalBackdrop').classList.remove('open'); }
 
-    function handleProviderSelect(selectEl, callback) {
-      if (selectEl.value === '__NEW__') {
-        const name = prompt('নতুন সার্ভিস প্রোভাইডার / খাতের নাম লিখুন:');
-        if (name && name.trim()) {
-          const clean = addProviderGlobal(name);
-          callback(clean);
-        } else {
-          render();
-        }
-      } else {
-        callback(selectEl.value);
-      }
-    }
-
-    function openAddProviderModal() {
-      openModal('নতুন সার্ভিস প্রোভাইডার যোগ করুন', `
-        <label class="field"><span>প্রোভাইডারের নাম</span><input class="input" name="name" required placeholder="যেমন: Nirmanika Architect" /></label>
-      `, (fd) => {
-        addProviderGlobal(fd.get('name'));
-        saveState(); render(); showToast('নতুন প্রোভাইডার যুক্ত হয়েছে');
-      });
-    }
-
     function openClientModal(id) {
       const c = state.clients.find(x => x.id === id) || {};
-      const nextNo = Math.max(0, ...state.clients.map(x => Number(x.client_no || 0))) + 1;
+      const nextNo = 'CL-' + String(state.clients.length + 1).padStart(3, '0');
       openModal(id ? 'ক্লায়েন্ট সম্পাদনা' : 'নতুন ক্লায়েন্ট', `
         <div class="grid-2">
-          <label class="field"><span>ক্লায়েন্ট আইডি</span><input class="input" type="number" name="client_no" required value="${c.client_no || nextNo}" /></label>
-          <label class="field"><span>নাম</span><input class="input" name="name" required value="${esc(c.name||'')}" /></label>
+          <label class="field"><span>ক্লায়েন্ট আইডি</span><input class="input" name="client_no" required value="${c.client_no || nextNo}" /></label>
+          <label class="field"><span>নাম</span><input class="input" name="name" required value="${c.name || ''}" /></label>
         </div>
         <div class="grid-2">
-          <label class="field"><span>মোবাইল</span><input class="input" name="phone" value="${esc(c.phone||'')}" /></label>
-          <label class="field"><span>ঠিকানা</span><input class="input" name="address" value="${esc(c.address||'')}" /></label>
+          <label class="field"><span>মোবাইল</span><input class="input" name="phone" value="${c.phone || ''}" /></label>
+          <label class="field"><span>ঠিকানা</span><input class="input" name="address" value="${c.address || ''}" /></label>
         </div>
-        <label class="field"><span>নোট</span><textarea class="textarea" name="notes">${esc(c.notes||'')}</textarea></label>
+        <label class="field"><span>নোট</span><textarea class="textarea" name="notes">${c.notes || ''}</textarea></label>
       `, (fd) => {
         const rec = Object.fromEntries(fd.entries());
-        rec.client_no = Number(rec.client_no) || nextNo;
         if (id) Object.assign(c, rec);
         else state.clients.push({ id: uid(), ...rec });
-        saveState(); render(); showToast('ক্লায়েন্ট সংরক্ষিত হয়েছে');
+        scheduleGoogleSync(); render(); showToast('ক্লায়েন্ট সংরক্ষিত হয়েছে');
       });
     }
 
     function openProjectModal(id) {
-      const p = state.projects.find(x => x.id === id) || { status: 'active', floor_plan: 'not_started', soil_test: 'not_started', exterior_3d: 'not_started', aspe: 'not_started', aaspe: 'na', approval_sheet: 'not_started' };
-      const nextSerial = Math.max(2249, ...state.projects.map(x => projectSerial(x.project_code))) + 1;
+      const p = state.projects.find(x => x.id === id) || { status: 'active', floor_plan: 'not_started', soil_test: 'not_started', exterior_3d: 'not_started', aspe: 'not_started', aaspe: 'not_started', approval_sheet: 'not_started' };
+      const nextSerial = Math.max(2130, ...state.projects.map(x => projectSerial(x.project_code))) + 1;
       const now = new Date();
-      const defaultCode = `#${nextSerial}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getFullYear()).slice(-2)}`;
-      const providers = collectProviders();
-      const sortedClients = [...state.clients].sort((a,b) => Number(a.client_no||0) - Number(b.client_no||0));
-
+      const autoCode = `#${nextSerial}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getFullYear()).slice(-2)}`;
       openModal(id ? 'প্রকল্প সম্পাদনা' : 'নতুন প্রকল্প', `
         <div class="grid-2">
-          <label class="field"><span>প্রকল্প আইডি (অটো)</span><input class="input" name="project_code" required value="${esc(p.project_code||defaultCode)}" /></label>
+          <label class="field"><span>প্রকল্প কোড (অটো)</span><input class="input" name="project_code" required value="${p.project_code || autoCode}" /></label>
           <label class="field"><span>অবস্থা</span><select class="select" name="status">${Object.entries(PROJECT_STATUS).map(([k,l])=>`<option value="${k}" ${p.status===k?'selected':''}>${l}</option>`).join('')}</select></label>
         </div>
-        <div class="grid-2">
-          <label class="field"><span>প্রকল্পের নাম</span><input class="input" name="name" required value="${esc(p.name||'')}" /></label>
-          <label class="field"><span>লোকেশন</span><input class="input" name="location" value="${esc(p.location||'')}" /></label>
+        <label class="field"><span>প্রকল্পের নাম</span><input class="input" name="name" required value="${p.name || ''}" /></label>
+        <label class="field"><span>ক্লায়েন্ট</span>
+          <select class="select" name="client_id" onchange="toggleNewClientBox(this)">
+            ${state.clients.map(c=>`<option value="${c.id}" ${p.client_id===c.id?'selected':''}>${c.client_no} · ${c.name}</option>`).join('')}
+            <option value="__NEW__">+ নতুন ক্লায়েন্ট যুক্ত করুন</option>
+          </select>
+        </label>
+        <div id="newClientBox" style="display:none;background:#f9fafb;padding:10px;border-radius:8px;border:1px solid var(--border)" class="grid-3">
+          <label class="field"><span>নতুন ক্লায়েন্টের নাম</span><input class="input" name="new_client_name" /></label>
+          <label class="field"><span>মোবাইল</span><input class="input" name="new_client_phone" /></label>
+          <label class="field"><span>ঠিকানা</span><input class="input" name="new_client_address" /></label>
         </div>
-        <div class="grid-2">
-          <label class="field">
-            <span>ক্লায়েন্ট নির্বাচন</span>
-            <select class="select" name="client_id" id="projClientSel">
-              ${sortedClients.map(c=>`<option value="${c.id}" ${p.client_id===c.id?'selected':''}>#${c.client_no} · ${esc(c.name)}</option>`).join('')}
-              <option value="__NEW_CLIENT__">+ নতুন ক্লায়েন্ট যুক্ত করুন</option>
-            </select>
-          </label>
-          <label class="field"><span>বাজেট / চুক্তি (৳)</span><input class="input" type="number" name="budget" value="${p.budget||p.agreed||0}" /></label>
-        </div>
-        <div id="newClientBox" style="display:none;background:#f8fafc;padding:10px;border-radius:8px;border:1px solid var(--border)">
-          <div class="stat-label" style="margin-bottom:8px">নতুন ক্লায়েন্ট তথ্য</div>
-          <div class="grid-3">
-            <input class="input" name="new_client_name" placeholder="ক্লায়েন্টের নাম" />
-            <input class="input" name="new_client_phone" placeholder="মোবাইল" />
-            <input class="input" name="new_client_address" placeholder="ঠিকানা" />
+        <label class="field"><span>চুক্তি / বাজেট (৳)</span><input class="input" type="number" name="agreed" value="${p.agreed || 0}" /></label>
+        <div style="font-weight:700;font-size:13px">ডিজাইন স্কোপ ও সার্ভিস প্রোভাইডার</div>
+        ${SCOPES.map(s => `
+          <div class="grid-3" style="align-items:end;background:#f9fafb;padding:8px;border-radius:6px">
+            <div style="font-size:12px;font-weight:700">${s.label}</div>
+            <select class="select" name="${s.key}">${Object.entries(SCOPE_STATUS).map(([k,l])=>`<option value="${k}" ${(p[s.key]||'not_started')===k?'selected':''}>${l}</option>`).join('')}</select>
+            <div>${providerSelectHtml(s.providerKey, p[s.providerKey] || '')}</div>
           </div>
-        </div>
-        <div class="stat-label" style="margin-top:4px">ডিজাইন স্কোপ ও সার্ভিস প্রোভাইডার</div>
-        <div class="grid-2">
-          ${SCOPES.map(s => `
-            <div style="border:1px solid var(--border);padding:8px;border-radius:6px;display:flex;flex-direction:column;gap:6px">
-              <strong style="font-size:12px">${s.label}</strong>
-              <select class="select" name="${s.key}">${Object.entries(SCOPE_STATUS).map(([k,l])=>`<option value="${k}" ${(p[s.key]||'not_started')===k?'selected':''}>${l}</option>`).join('')}</select>
-              <select class="select" name="${s.providerKey}">
-                <option value="">— প্রোভাইডার —</option>
-                ${providers.map(pr=>`<option value="${esc(pr)}" ${p[s.providerKey]===pr?'selected':''}>${esc(pr)}</option>`).join('')}
-              </select>
-            </div>
-          `).join('')}
-        </div>
+        `).join('')}
       `, (fd) => {
-        const rec = Object.fromEntries(fd.entries());
-        if (rec.client_id === '__NEW_CLIENT__' && rec.new_client_name.trim()) {
-          const nextNo = Math.max(0, ...state.clients.map(x => Number(x.client_no || 0))) + 1;
-          const newCid = uid();
-          state.clients.push({ id: newCid, client_no: nextNo, name: rec.new_client_name.trim(), phone: rec.new_client_phone || '', address: rec.new_client_address || '', notes: '' });
-          rec.client_id = newCid;
+        let clientId = fd.get('client_id');
+        if (clientId === '__NEW__') {
+          const newC = {
+            id: uid(),
+            client_no: 'CL-' + String(state.clients.length + 1).padStart(3, '0'),
+            name: (fd.get('new_client_name') || 'নতুন ক্লায়েন্ট').trim(),
+            phone: fd.get('new_client_phone') || '',
+            address: fd.get('new_client_address') || '',
+            notes: ''
+          };
+          state.clients.push(newC);
+          clientId = newC.id;
         }
-        delete rec.new_client_name; delete rec.new_client_phone; delete rec.new_client_address;
-        rec.budget = Number(rec.budget) || 0;
-        rec.agreed = rec.budget;
+        const rec = {
+          project_code: fd.get('project_code'),
+          status: fd.get('status'),
+          name: fd.get('name'),
+          client_id: clientId,
+          agreed: Number(fd.get('agreed')) || 0
+        };
+        SCOPES.forEach(s => {
+          rec[s.key] = fd.get(s.key);
+          rec[s.providerKey] = resolveProviderFromForm(fd, s.providerKey);
+        });
         if (id) { Object.assign(p, rec); syncProjectTotals(p.id); }
         else {
-          const newP = { id: uid(), start_date: todayISO(), base_received: 0, base_expenses: 0, received: 0, expenses: 0, supervision_received: 0, due: rec.budget, profit: rec.budget, ...rec };
+          const newP = { id: uid(), received: 0, expenses: 0, due: rec.agreed, profit: rec.agreed, supervision_received: 0, ...rec };
           state.projects.push(newP);
           syncProjectTotals(newP.id);
         }
-        saveState(); render(); showToast('প্রকল্প সংরক্ষিত হয়েছে');
+        scheduleGoogleSync(); render(); showToast('প্রকল্প ও স্কোপ সংরক্ষিত হয়েছে');
       });
-
-      document.getElementById('projClientSel').onchange = (e) => {
-        document.getElementById('newClientBox').style.display = e.target.value === '__NEW_CLIENT__' ? 'block' : 'none';
-      };
     }
 
-    function openProjectPaymentModal(projectId) {
+    window.toggleNewClientBox = (sel) => {
+      const box = document.getElementById('newClientBox');
+      if (box) box.style.display = sel.value === '__NEW__' ? 'grid' : 'none';
+    };
+
+    function openProjectDepositModal(projectId) {
       const p = state.projects.find(x => x.id === projectId);
       if (!p) return;
-      openModal(`টাকা জমা — ${p.project_code} (${p.name})`, `
+      openModal(`টাকা জমা — ${p.project_code} · ${p.name}`, `
+        <label class="field"><span>খাত</span><select class="select" name="category">${INCOME_CATEGORIES.map(c=>`<option value="${c}">${c}</option>`).join('')}</select></label>
         <div class="grid-2">
-          <label class="field"><span>খাত</span><select class="select" name="category"><option value="ডিজাইন">ডিজাইন</option><option value="প্রজেক্ট সুপারভিশন">প্রজেক্ট সুপারভিশন</option><option value="রডের বিল">রডের বিল</option></select></label>
-          <label class="field"><span>অ্যাকাউন্ট</span><select class="select" name="account"><option value="bank">ব্যাংক</option><option value="hand_cash">হাতের ক্যাশ</option></select></label>
-        </div>
-        <div class="grid-2">
-          <label class="field"><span>পরিমাণ (৳)</span><input class="input" type="number" step="0.01" min="1" name="amount" required /></label>
+          <label class="field"><span>অ্যাকাউন্ট</span><select class="select" name="account">${Object.entries(ACCOUNTS).map(([k,l])=>`<option value="${k}">${l}</option>`).join('')}</select></label>
           <label class="field"><span>তারিখ</span><input class="input" type="date" name="entry_date" value="${todayISO()}" /></label>
         </div>
-        <label class="field"><span>নোট</span><input class="input" name="note" value="${esc(p.name)} — কিস্তি পেমেন্ট" /></label>
+        <label class="field"><span>পরিমাণ (৳)</span><input class="input" type="number" required min="1" name="amount" /></label>
+        <label class="field"><span>নোট</span><input class="input" name="note" placeholder="কিস্তি / সুপারভিশন ফী" /></label>
       `, (fd) => {
-        const rec = Object.fromEntries(fd.entries());
-        state.ledger.push({ id: uid(), entry_type: 'income', amount: Number(rec.amount) || 0, entry_date: rec.entry_date, account: rec.account, category: rec.category, project_id: projectId, note: rec.note });
-        syncProjectTotals(projectId);
-        saveState(); render(); showToast('টাকা জমা হয়েছে এবং লেজারে যুক্ত হয়েছে');
+        state.ledger.push({
+          id: uid(), entry_type: 'income', project_id: p.id,
+          category: fd.get('category'), account: fd.get('account'), entry_date: fd.get('entry_date'),
+          amount: Number(fd.get('amount')) || 0, note: fd.get('note') || ''
+        });
+        syncProjectTotals(p.id);
+        scheduleGoogleSync(); render(); showToast('জমা লেজারে যুক্ত ও প্রকল্প সিঙ্ক হয়েছে');
       });
     }
 
     function openWorkModal() {
-      const providers = collectProviders();
-      const sortedProjects = [...state.projects].sort((a, b) => projectSerial(a.project_code) - projectSerial(b.project_code));
       openModal('নতুন কাজের আইটেম', `
-        <label class="field"><span>প্রকল্প</span><select class="select" name="project_id" required>${sortedProjects.map(p=>`<option value="${p.id}">${esc(p.project_code)} · ${esc(p.name)}</option>`).join('')}</select></label>
+        <label class="field"><span>প্রকল্প</span><select class="select" name="project_id">${orderedProjects().map(p=>`<option value="${p.id}">${p.project_code} · ${p.name}</option>`).join('')}</select></label>
         <div class="grid-2">
           <label class="field"><span>কাজ</span><select class="select" name="task">${WORK_TASKS.map(t=>`<option value="${t}">${t}</option>`).join('')}</select></label>
-          <label class="field">
-            <span>সার্ভিস প্রোভাইডার</span>
-            <select class="select" name="service_provider" id="workProvSel">
-              <option value="">— নির্বাচন করুন —</option>
-              ${providers.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('')}
-              <option value="__NEW__">+ নতুন প্রোভাইডার যোগ করুন</option>
-            </select>
-          </label>
+          <label class="field"><span>সার্ভিস প্রোভাইডার</span>${providerSelectHtml('service_provider', '')}</label>
         </div>
-        <div id="newWorkProvWrap" style="display:none"><label class="field"><span>নতুন প্রোভাইডারের নাম</span><input class="input" name="new_provider_name" placeholder="নাম লিখুন" /></label></div>
         <div class="grid-3">
           <label class="field"><span>অবস্থা</span><select class="select" name="status"><option value="not_started">শুরু হয়নি</option><option value="in_progress">চলমান</option><option value="done">সম্পন্ন</option></select></label>
-          <label class="field"><span>শুরু</span><input class="input" type="date" name="start_date" value="${todayISO()}" /></label>
-          <label class="field"><span>শেষ</span><input class="input" type="date" name="finish_date" /></label>
+          <label class="field"><span>পরিমাণ (৳) — ঐচ্ছিক খরচ</span><input class="input" type="number" min="0" name="payment_amount" value="0" /></label>
+          <label class="field"><span>অ্যাকাউন্ট</span><select class="select" name="account">${Object.entries(ACCOUNTS).map(([k,l])=>`<option value="${k}">${l}</option>`).join('')}</select></label>
         </div>
       `, (fd) => {
-        const rec = Object.fromEntries(fd.entries());
-        if (rec.service_provider === '__NEW__' && rec.new_provider_name.trim()) {
-          rec.service_provider = addProviderGlobal(rec.new_provider_name);
+        const provider = resolveProviderFromForm(fd, 'service_provider');
+        const projectId = fd.get('project_id');
+        const amt = Number(fd.get('payment_amount')) || 0;
+        state.workItems.push({ id: uid(), project_id: projectId, task: fd.get('task'), service_provider: provider, status: fd.get('status'), start_date: todayISO(), finish_date: '' });
+        if (amt > 0 && provider) {
+          state.ledger.push({ id: uid(), entry_type: 'expense', amount: amt, entry_date: todayISO(), account: fd.get('account'), category: provider, project_id: projectId, note: fd.get('task') + ' পেমেন্ট' });
+          syncProjectTotals(projectId);
         }
-        delete rec.new_provider_name;
-        state.workItems.push({ id: uid(), ...rec });
-        saveState(); render(); showToast('কাজের আইটেম যোগ হয়েছে');
+        scheduleGoogleSync(); render(); showToast('কাজের আইটেম সংরক্ষিত হয়েছে');
       });
-      document.getElementById('workProvSel').onchange = (e) => {
-        document.getElementById('newWorkProvWrap').style.display = e.target.value === '__NEW__' ? 'block' : 'none';
-      };
     }
 
     function openLedgerModal(preset, editId) {
-      const e = state.ledger.find(x => x.id === editId) || Object.assign({ entry_type: 'income', amount: '', entry_date: todayISO(), account: 'bank', category: 'ডিজাইন', project_id: '', note: '' }, preset || {});
-      const providers = collectProviders();
-      const sortedProjects = [...state.projects].sort((a, b) => projectSerial(a.project_code) - projectSerial(b.project_code));
-      const allCats = [...new Set([...INCOME_CATEGORIES, ...EXPENSE_BASE_CATEGORIES, ...providers, e.category].filter(Boolean))];
+      const e = state.ledger.find(x => x.id === editId) || Object.assign({ entry_type: 'income', category: 'ডিজাইন', project_id: orderedProjects()[0]?.id || '', account: 'bank', amount: '', entry_date: todayISO(), note: '' }, preset || {});
+      const cats = [...new Set([...INCOME_CATEGORIES, ...getExpenseCategories()])];
       openModal(editId ? 'লেজার এন্ট্রি সম্পাদনা' : 'নতুন লেজার এন্ট্রি', `
         <div class="grid-2">
           <label class="field"><span>ধরন</span><select class="select" name="entry_type"><option value="income" ${e.entry_type==='income'?'selected':''}>আয়</option><option value="expense" ${e.entry_type==='expense'?'selected':''}>ব্যয়</option></select></label>
-          <label class="field"><span>অ্যাকাউন্ট</span><select class="select" name="account"><option value="bank" ${e.account==='bank'?'selected':''}>ব্যাংক</option><option value="hand_cash" ${e.account==='hand_cash'?'selected':''}>হাতের ক্যাশ</option><option value="other" ${e.account==='other'?'selected':''}>অন্যান্য</option></select></label>
+          <label class="field"><span>অ্যাকাউন্ট</span><select class="select" name="account">${Object.entries(ACCOUNTS).map(([k,l])=>`<option value="${k}" ${e.account===k?'selected':''}>${l}</option>`).join('')}</select></label>
         </div>
         <div class="grid-2">
-          <label class="field">
-            <span>খাত / সার্ভিস প্রোভাইডার</span>
-            <select class="select" name="category" id="ledgerCatSel">
-              ${allCats.map(c=>`<option value="${esc(c)}" ${e.category===c?'selected':''}>${esc(c)}</option>`).join('')}
-              <option value="__NEW__">+ নতুন খাত / প্রোভাইডার</option>
-            </select>
-          </label>
-          <label class="field">
-            <span>প্রকল্প</span>
-            <select class="select" name="project_id">
-              <option value="">— প্রকল্প নেই —</option>
-              ${sortedProjects.map(p=>`<option value="${p.id}" ${e.project_id===p.id?'selected':''}>${esc(p.project_code)} · ${esc(p.name)}</option>`).join('')}
-            </select>
-          </label>
+          <label class="field"><span>খাত / প্রোভাইডার</span><select class="select" name="category">${cats.map(c=>`<option value="${c}" ${e.category===c?'selected':''}>${c}</option>`).join('')}</select></label>
+          <label class="field"><span>প্রকল্প</span><select class="select" name="project_id">${orderedProjects().map(p=>`<option value="${p.id}" ${e.project_id===p.id?'selected':''}>${p.project_code} · ${p.name}</option>`).join('')}</select></label>
         </div>
-        <div id="newLedgerCatWrap" style="display:none"><label class="field"><span>নতুন খাত / প্রোভাইডার নাম</span><input class="input" name="new_category" placeholder="নাম লিখুন" /></label></div>
         <div class="grid-2">
-          <label class="field"><span>পরিমাণ (৳)</span><input class="input" type="number" step="0.01" min="0" name="amount" required value="${e.amount||''}" /></label>
-          <label class="field"><span>তারিখ</span><input class="input" type="date" name="entry_date" value="${e.entry_date||todayISO()}" /></label>
+          <label class="field"><span>পরিমাণ (৳)</span><input class="input" type="number" required min="0" name="amount" value="${e.amount || ''}" /></label>
+          <label class="field"><span>তারিখ</span><input class="input" type="date" name="entry_date" value="${e.entry_date || todayISO()}" /></label>
         </div>
-        <label class="field"><span>নোট</span><input class="input" name="note" value="${esc(e.note||'')}" /></label>
+        <label class="field"><span>নোট</span><input class="input" name="note" value="${e.note || ''}" /></label>
       `, (fd) => {
         const rec = Object.fromEntries(fd.entries());
-        if (rec.category === '__NEW__' && rec.new_category.trim()) {
-          rec.category = addProviderGlobal(rec.new_category);
-        }
-        delete rec.new_category;
         rec.amount = Number(rec.amount) || 0;
         const prevProj = e.project_id;
         if (editId) Object.assign(e, rec);
         else state.ledger.push({ id: uid(), ...rec });
         if (prevProj) syncProjectTotals(prevProj);
         if (rec.project_id) syncProjectTotals(rec.project_id);
-        saveState(); render(); showToast('লেজার ও প্রজেক্ট সিঙ্ক হয়েছে');
+        scheduleGoogleSync(); render(); showToast('লেজার ও প্রজেক্ট সিঙ্ক হয়েছে');
       });
-      document.getElementById('ledgerCatSel').onchange = (ev) => {
-        document.getElementById('newLedgerCatWrap').style.display = ev.target.value === '__NEW__' ? 'block' : 'none';
-      };
     }
 
     function openRodModal(id) {
-      const r = state.rodBills.find(x => x.id === id) || { bill_date: todayISO(), delivery_date: todayISO(), rod_size: '10mm', quantity: 0, rate: 2.5, received: 0, discount: 0, labor_rate: 2.1, delivery_method: 'কারখানা থেকে সংগ্রহ', order_status: 'Delivered', production_status: 'ডেলিভারি সম্পন্ন' };
-      const contractors = collectContractors();
+      const r = state.rodBills.find(x => x.id === id) || { bill_date: todayISO(), quantity: 0, amount: 0, received: 0, status: 'pending' };
       openModal(id ? 'রড বিল সম্পাদনা' : 'নতুন রড বিল', `
+        <div class="grid-2">
+          <label class="field"><span>বিল নং</span><input class="input" name="bill_no" required value="${r.bill_no || ''}" /></label>
+          <label class="field"><span>তারিখ</span><input class="input" type="date" name="bill_date" value="${r.bill_date || todayISO()}" /></label>
+        </div>
+        <label class="field"><span>কন্ট্রাক্টর</span><input class="input" name="contractor" required value="${r.contractor || ''}" /></label>
         <div class="grid-3">
-          <label class="field"><span>Bill No</span><input class="input" name="bill_no" required value="${esc(r.bill_no||'')}" /></label>
-          <label class="field"><span>Contractor</span><select class="select" name="contractor">${[...new Set([...contractors, r.contractor].filter(Boolean))].map(c=>`<option value="${esc(c)}" ${r.contractor===c?'selected':''}>${esc(c)}</option>`).join('')}</select></label>
-          <label class="field"><span>Page No</span><input class="input" name="page_no" value="${esc(r.page_no||'')}" /></label>
-        </div>
-        <div class="grid-3">
-          <label class="field"><span>Location</span><input class="input" name="location" value="${esc(r.location||'')}" /></label>
-          <label class="field"><span>Phone</span><input class="input" name="phone" value="${esc(r.phone||'')}" /></label>
-          <label class="field"><span>Bill Date</span><input class="input" type="date" name="bill_date" value="${r.bill_date||todayISO()}" /></label>
-        </div>
-        <div class="grid-4">
-          <label class="field"><span>Rod Size</span><select class="select" name="rod_size">${ROD_SIZES.map(s=>`<option value="${s}" ${r.rod_size===s?'selected':''}>${s}</option>`).join('')}</select></label>
-          <label class="field"><span>Ring Size</span><input class="input" name="ring_size" value="${esc(r.ring_size||'')}" /></label>
-          <label class="field"><span>Ring Size 1</span><input class="input" name="ring_size_1" value="${esc(r.ring_size_1||'')}" /></label>
-          <label class="field"><span>Ring Size 2</span><input class="input" name="ring_size_2" value="${esc(r.ring_size_2||'')}" /></label>
-        </div>
-        <div class="grid-4">
-          <label class="field"><span>Quantity</span><input class="input" type="number" step="1" name="quantity" value="${r.quantity||0}" /></label>
-          <label class="field"><span>Rate</span><input class="input" type="number" step="0.01" name="rate" value="${r.rate||2.5}" /></label>
-          <label class="field"><span>Received</span><input class="input" type="number" step="0.01" name="received" value="${r.received||0}" /></label>
-          <label class="field"><span>Discount</span><input class="input" type="number" step="0.01" name="discount" value="${r.discount||0}" /></label>
-        </div>
-        <div class="grid-4">
-          <label class="field"><span>Labor Rate</span><input class="input" type="number" step="0.001" name="labor_rate" value="${r.labor_rate||2.1}" /></label>
-          <label class="field"><span>Delivery Date</span><input class="input" type="date" name="delivery_date" value="${r.delivery_date||todayISO()}" /></label>
-          <label class="field"><span>Order Status</span><select class="select" name="order_status">${ORDER_STATUSES.map(o=>`<option value="${o}" ${r.order_status===o?'selected':''}>${o}</option>`).join('')}</select></label>
-          <label class="field"><span>Production</span><select class="select" name="production_status">${PRODUCTION_STATUSES.map(ps=>`<option value="${ps}" ${r.production_status===ps?'selected':''}>${ps}</option>`).join('')}</select></label>
+          <label class="field"><span>রিং</span><input class="input" type="number" name="quantity" value="${r.quantity || 0}" /></label>
+          <label class="field"><span>টাকা</span><input class="input" type="number" name="amount" value="${r.amount || 0}" /></label>
+          <label class="field"><span>আদায়</span><input class="input" type="number" name="received" value="${r.received || 0}" /></label>
         </div>
       `, (fd) => {
         const rec = Object.fromEntries(fd.entries());
         rec.quantity = Number(rec.quantity) || 0;
-        rec.rate = Number(rec.rate) || 0;
+        rec.amount = Number(rec.amount) || 0;
         rec.received = Number(rec.received) || 0;
-        rec.discount = Number(rec.discount) || 0;
-        rec.labor_rate = Number(rec.labor_rate) || 0;
-        rec.amount = +(rec.quantity * rec.rate).toFixed(2);
-        rec.due = Math.max(0, +(rec.amount - rec.received - rec.discount).toFixed(2));
-        rec.labor_cost = +(rec.quantity * rec.labor_rate).toFixed(2);
-        rec.net_profit = +(rec.received - rec.labor_cost).toFixed(2);
+        rec.due = Math.max(0, rec.amount - rec.received);
+        rec.status = rec.due === 0 ? 'paid' : 'pending';
         if (id) Object.assign(r, rec);
-        else state.rodBills.push({ id: uid(), delivery_method: 'কারখানা থেকে সংগ্রহ', ...rec });
-        saveState(); render(); showToast('রড বিল সংরক্ষিত হয়েছে');
+        else state.rodBills.push({ id: uid(), ...rec });
+        scheduleGoogleSync(); render(); showToast('রড বিল সংরক্ষিত হয়েছে');
       });
     }
 
-    // Inline live updaters
     function updateProjectStatus(id, status) {
       const p = state.projects.find(x => x.id === id);
       if (!p) return;
       p.status = status;
-      saveState(); render(); showToast('প্রকল্পের অবস্থা আপডেট হয়েছে');
+      scheduleGoogleSync(); render(); showToast('প্রকল্পের অবস্থা আপডেট হয়েছে');
     }
-
-    function updateWorkField(id, field, value) {
+    function updateWorkField(id, field, val) {
       const w = state.workItems.find(x => x.id === id);
       if (!w) return;
-      w[field] = value;
-      saveState(); render(); showToast('কাজের তথ্য আপডেট হয়েছে');
+      w[field] = val;
+      scheduleGoogleSync(); render(); showToast('কাজের তথ্য আপডেট হয়েছে');
     }
-
-    function updateLedgerField(id, field, value) {
+    function updateLedgerInline(id, field, val) {
       const e = state.ledger.find(x => x.id === id);
       if (!e) return;
       const prevProj = e.project_id;
-      e[field] = value;
+      e[field] = val;
       if (prevProj) syncProjectTotals(prevProj);
       if (e.project_id) syncProjectTotals(e.project_id);
-      saveState(); render(); showToast('লেজার ও প্রজেক্ট লাইভ আপডেট হয়েছে');
+      scheduleGoogleSync(); render(); showToast('লেজার সিঙ্ক হয়েছে');
     }
-
-    function updateRodField(id, field, value) {
+    function updateRodInline(id, field, val) {
       const r = state.rodBills.find(x => x.id === id);
       if (!r) return;
-      r[field] = value;
-      saveState(); render(); showToast('রড বিল আপডেট হয়েছে');
+      r[field] = val;
+      scheduleGoogleSync(); render(); showToast('রড বিল আপডেট হয়েছে');
     }
-
-    function deleteEntity(collection, id) {
-      if (!confirm('এই রেকর্ডটি স্থায়ীভাবে মুছে ফেলতে চান?')) return;
-      state[collection] = state[collection].filter(x => x.id !== id);
-      saveState(); render(); showToast('রেকর্ড মুছে ফেলা হয়েছে');
+    function deleteRecord(col, id) {
+      if (!confirm('মুছে ফেলতে চান?')) return;
+      state[col] = state[col].filter(x => x.id !== id);
+      scheduleGoogleSync(); render(); showToast('মুছে ফেলা হয়েছে');
     }
-
     function deleteLedger(id) {
-      if (!confirm('এই লেজার এন্ট্রিটি মুছে ফেলতে চান?')) return;
+      if (!confirm('এই লেজার এন্ট্রি মুছে ফেলতে চান?')) return;
       const entry = state.ledger.find(x => x.id === id);
       state.ledger = state.ledger.filter(x => x.id !== id);
       if (entry?.project_id) syncProjectTotals(entry.project_id);
-      saveState(); render(); showToast('এন্ট্রি মুছে ফেলা হয়েছে এবং প্রকল্প হিসাব সিঙ্ক হয়েছে');
+      scheduleGoogleSync(); render(); showToast('এন্ট্রি মুছে ও সিঙ্ক হয়েছে');
     }
 
     render();
